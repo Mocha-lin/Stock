@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-11-28T20:38:03.923585+00:00",
+  "generated_at": "2026-11-29T03:30:08.150295+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 69,
@@ -80,6 +80,44 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "625d783f4145af83",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed",
+      "summary": "",
+      "original_title": "Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&leadSource=article-gifting",
+      "source": "Bloomberg",
+      "domain": "bloomberg.com",
+      "published_at": "2026-11-27T23:41:26Z",
+      "importance": 75,
+      "impact": "neutral",
+      "timeframe": "short_to_mid_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "e34b65941d66251a",
@@ -340,6 +378,41 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "b66aad0924f3779c",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Samsung revamps memory R&D in custom HBM push",
+      "summary": "Samsung Electronics is streamlining its memory development operations and setting up a dedicated logic design team as it seeks to expand its presence in the market for customized high-bandwidth memory (HBM) used in AI accelerators.",
+      "original_title": "Samsung revamps memory R&D in custom HBM push",
+      "url": "https://www.digitimes.com/news/a20261127VL206/samsung-development-hbm-lsi-design.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-11-27T02:23:43Z",
+      "importance": 68,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "48d4e779dde73211",
@@ -643,7 +716,7 @@
       "id": "d764c5e26b0bbd66",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
+      "theme": "半導體先進製程",
       "title": "Weekly news roundup: TSMC to comply with new US rules; Musk approaches Korean firms for equipment",
       "summary": "This week's coverage highlighted intensifying investment, supply constraints, and geopolitical pressures across the semiconductor industry. TSMC will comply with expanded US export controls affecting Chinese-designed advanced logic chips, while Taiwan supplie…",
       "original_title": "Weekly news roundup: TSMC to comply with new US rules; Musk approaches Korean firms for equipment",
@@ -655,14 +728,17 @@
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "HBM",
-        "記憶體"
+        "半導體",
+        "CoWoS",
+        "先進製程"
       ],
       "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
       ],
       "related_models": [
         "003",
@@ -672,7 +748,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "3e943e560b5b5f6d",
@@ -789,32 +865,32 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "861a5265fddc2462",
+      "id": "db19f089ec5bdb62",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Rapidus reportedly struggles to produce working SRAM on its 2nm node, putting 2027 mass production at risk",
-      "summary": "Japan's semiconductor startup has demonstrated functioning GAA transistors, but integrating them into working memory cells appears to be a considerably greater challenge.",
-      "original_title": "Rapidus reportedly struggles to produce working SRAM on its 2nm node, putting 2027 mass production at risk",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-reportedly-struggles-to-produce-working-sram-on-its-2nm-node-putting-2027-mass-production-at-risk-company-faces-significant-challenges-using-euv-to-develop-gaa-transistors",
-      "source": "Tom's Hardware UK",
-      "domain": "tomshardware.com",
-      "published_at": "2026-11-21T15:30:00Z",
-      "importance": 62,
-      "impact": "negative",
+      "theme": "AI伺服器",
+      "title": "Chinese Data Center Tied to Alice Huang Found Using Nvidia's Powerful AI Chips",
+      "summary": "Friday Nvidia's stock showed a 30.95% drop over the last month, and a 37% drop from its October 2nd high of $239.24. But it managed a 4.83% gain for the week — after some bad news hit Friday morning... \n\nA Chinese data center with ties to Alice Huang (the sus…",
+      "original_title": "Chinese Data Center Tied to Alice Huang Found Using Nvidia's Powerful AI Chips",
+      "url": "https://hardware.slashdot.org/story/26/11/28/0022257/chinese-data-center-tied-to-alice-huang-found-using-nvidias-powerful-ai-chips",
+      "source": "Slashdot.org",
+      "domain": "hardware.slashdot.org",
+      "published_at": "2026-11-28T00:25:00Z",
+      "importance": 60,
+      "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
+        "AI",
+        "伺服器",
+        "資料中心"
       ],
       "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
       ],
       "related_models": [
         "003",
@@ -824,7 +900,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「半導體先進製程」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "e14b5bd9059b75ea",
@@ -1081,44 +1157,6 @@
       "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "0d1fec813879f54c",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Trump’s new tariff plan would bring back much of what the Supreme Court struck down",
-      "summary": "A new wave of tariffs from the White House would move overall rates almost exactly back to where they stood in early 2026, according to one initial analysis of the new duties.The Yale Budget Lab says the newly unveiled plans, if enacted, would return the US t…",
-      "original_title": "Trump’s new tariff plan would bring back much of what the Supreme Court struck down",
-      "url": "https://finance.yahoo.com/economy/article/trumps-new-tariffs-would-put-rates-right-back-where-they-were-before-the-supreme-court-stepped-in-213855620.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-11-25T21:38:55Z",
-      "importance": 60,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "a9d87147afb92a39",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1193,6 +1231,82 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "e08d96d2377900b8",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+      "summary": "The discount retailer has collapsed into administration after its US owners failed to secure a rescue deal.",
+      "original_title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "published_at": "2026-11-28T01:12:28Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "c0675e38f629ec09",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
+      "summary": "Voters will decide on Saturday whether to scrap the country's 'nuclear-free homeland' policy.",
+      "original_title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
+      "url": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai",
+      "source": "Al Jazeera English",
+      "domain": "aljazeera.com",
+      "published_at": "2026-11-27T23:09:04Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "6f58ef185742e366",
@@ -1420,6 +1534,44 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "3c532a3c0a234f65",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Trump to visit Arizona manufacturer of semiconductor chips",
+      "summary": "President Trump will visit the Phoenix TSMC facility, one of the largest manufacturers of advanced chips, including Nvidia's.",
+      "original_title": "Trump to visit Arizona manufacturer of semiconductor chips",
+      "url": "https://www.cbsnews.com/news/trump-visit-tsmc-semiconductor-facility-phoenix-nvidia/",
+      "source": "CBS News",
+      "domain": "cbsnews.com",
+      "published_at": "2026-11-26T21:46:05Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "28675bb7289e4c85",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1534,67 +1686,32 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "9acd23d416916dbc",
+      "id": "0d1fec813879f54c",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "SpaceX被曝下调Blackwell芯片租金最高约35%，并低价转租Anthropic退还的H200芯片",
-      "summary": "半导体研究机构SemiAnalysis本周在发给机构客户的报告中披露了两项变化：一是SpaceX下调了英伟达Blackwell GPU小规模集群的租金，二是AI大模型公司Anthropic决定不再续租SpaceX的一批H200。SemiAnalysis在报告中称，SpaceX已将小规模Blackwell集群的租金，从每块GPU每小时约15至15.5美元下调至10至12美元，降幅在20%至35%之间，与其给Anthropic、谷歌等大客户的大批量价格基本持平。（财联社）",
-      "original_title": "SpaceX被曝下调Blackwell芯片租金最高约35%，并低价转租Anthropic退还的H200芯片",
-      "url": "https://36kr.com/newsflashes/4085801660656260?f=rss",
-      "source": "36kr.com",
-      "domain": "36kr.com",
-      "published_at": "2026-11-25T23:44:14Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "b3daaf04b753272d",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "The $2 trillion chip rally is unraveling. History offers a warning.",
-      "summary": "The biggest one-day rescue in stock market history is coming undone. Jensen Huang returned to Nvidia, and Wall Street's AI doubts are back with a vengeance.Monday was supposed to be the start of the comeback. Nvidia's (NVDA) board brought Huang back at the Wh…",
-      "original_title": "The $2 trillion chip rally is unraveling. History offers a warning.",
-      "url": "https://finance.yahoo.com/markets/article/the-2-trillion-chip-rally-is-getting-wiped-out--heres-what-history-says-comes-next-145306996.html",
+      "theme": "總體風險",
+      "title": "Trump’s new tariff plan would bring back much of what the Supreme Court struck down",
+      "summary": "A new wave of tariffs from the White House would move overall rates almost exactly back to where they stood in early 2026, according to one initial analysis of the new duties.The Yale Budget Lab says the newly unveiled plans, if enacted, would return the US t…",
+      "original_title": "Trump’s new tariff plan would bring back much of what the Supreme Court struck down",
+      "url": "https://finance.yahoo.com/economy/article/trumps-new-tariffs-would-put-rates-right-back-where-they-were-before-the-supreme-court-stepped-in-213855620.html",
       "source": "Yahoo Entertainment",
       "domain": "finance.yahoo.com",
-      "published_at": "2026-11-25T21:28:53Z",
+      "published_at": "2026-11-25T21:38:55Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "negative",
       "timeframe": "short_term",
       "tags": [
-        "HBM",
-        "記憶體"
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
       ],
       "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
       ],
       "related_models": [
         "003",
@@ -1604,7 +1721,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "6f321ecc42f0d581",
@@ -1791,19 +1908,19 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "16398e8f4cd61202",
+      "id": "9acd23d416916dbc",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "AI伺服器",
-      "title": "Gretchen Rubin’s Gifts for Second Semester College Students",
-      "summary": "Winter break is a great chance to restock a college student’s supplies before they return to campus. Here are my recommendations for some fun and practical gifts. This post includes products that I love myself. It also includes affiliate links (i.e., I receiv…",
-      "original_title": "Gretchen Rubin’s Gifts for Second Semester College Students",
-      "url": "https://gretchenrubin.com/articles/gretchen-rubins-gifts-for-second-semester-college-students/",
-      "source": "Gretchenrubin.com",
-      "domain": "gretchenrubin.com",
-      "published_at": "2026-11-22T10:37:07Z",
-      "importance": 55,
-      "impact": "positive",
+      "title": "SpaceX被曝下调Blackwell芯片租金最高约35%，并低价转租Anthropic退还的H200芯片",
+      "summary": "半导体研究机构SemiAnalysis本周在发给机构客户的报告中披露了两项变化：一是SpaceX下调了英伟达Blackwell GPU小规模集群的租金，二是AI大模型公司Anthropic决定不再续租SpaceX的一批H200。SemiAnalysis在报告中称，SpaceX已将小规模Blackwell集群的租金，从每块GPU每小时约15至15.5美元下调至10至12美元，降幅在20%至35%之间，与其给Anthropic、谷歌等大客户的大批量价格基本持平。（财联社）",
+      "original_title": "SpaceX被曝下调Blackwell芯片租金最高约35%，并低价转租Anthropic退还的H200芯片",
+      "url": "https://36kr.com/newsflashes/4085801660656260?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-11-25T23:44:14Z",
+      "importance": 50,
+      "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
         "AI",
@@ -1826,7 +1943,42 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "b3daaf04b753272d",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "The $2 trillion chip rally is unraveling. History offers a warning.",
+      "summary": "The biggest one-day rescue in stock market history is coming undone. Jensen Huang returned to Nvidia, and Wall Street's AI doubts are back with a vengeance.Monday was supposed to be the start of the comeback. Nvidia's (NVDA) board brought Huang back at the Wh…",
+      "original_title": "The $2 trillion chip rally is unraveling. History offers a warning.",
+      "url": "https://finance.yahoo.com/markets/article/the-2-trillion-chip-rally-is-getting-wiped-out--heres-what-history-says-comes-next-145306996.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-11-25T21:28:53Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "1d0cba0175130f71",
@@ -2247,44 +2399,6 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "dd0deac9cd222d72",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Dogwoof Moves Into Microdrama Game With Tattle TV Deal",
-      "summary": "EXCLUSIVE: Dogwoof is getting into the microdrama game. The Naza UK distributor has struck a deal with Brit microdrama outfit Tattle TV to repurpose some of its docs for vertical video. The deal begins with two docs, 2017’s The Family I Had, directed by Katie…",
-      "original_title": "Dogwoof Moves Into Microdrama Game With Tattle TV Deal",
-      "url": "https://deadline.com/2026/11/dogwoof-tattle-tv-microdrama-family-i-had-fear-of-13-1237231454/",
-      "source": "Deadline",
-      "domain": "deadline.com",
-      "published_at": "2026-11-23T09:58:31Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "afe74eddc58b1b76",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2448,7 +2562,7 @@
       "source": "TechRadar",
       "domain": "techradar.com",
       "published_at": "2026-11-22T00:25:00Z",
-      "importance": 50,
+      "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -2472,118 +2586,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "8f96a6041df9e322",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "MRAM Basics: How Magnetic Memory Is Replacing Embedded Flash",
-      "summary": "Learn about magnetoresistive random-access memory technology and what changes it brings for embedded products, including firmware updates and data logging.",
-      "original_title": "MRAM Basics: How Magnetic Memory Is Replacing Embedded Flash",
-      "url": "https://www.allaboutcircuits.com/technical-articles/mram-basics-how-magnetic-memory-is-replacing-embedded-flash/",
-      "source": "All About Circuits",
-      "domain": "allaboutcircuits.com",
-      "published_at": "2026-11-21T10:14:11Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "ba989215b8864d29",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "SoftBank từng tính mua SK Hynix với giá khoảng 1.000 tỉ USD, nay nói không còn xem xét",
-      "summary": "Báo The Information ngày 20/11, dẫn người am hiểu vụ việc, viết rằng CEO SoftBank Group Masayoshi Son gần đây đã tiếp cận các định chế phố Wall để hỏi về việc tài trợ một thương vụ mua lại có thể lên tới 1.",
-      "original_title": "SoftBank từng tính mua SK Hynix với giá khoảng 1.000 tỉ USD, nay nói không còn xem xét",
-      "url": "https://tinhte.vn/thread/softbank-tung-tinh-mua-sk-hynix-voi-gia-khoang-1-000-ti-usd-nay-noi-khong-con-xem-xet.4194684/",
-      "source": "Tinhte.vn",
-      "domain": "tinhte.vn",
-      "published_at": "2026-11-21T09:39:54Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "5e72d85e9f186a21",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Forget the iPhone Duo and Z Fold 8 – this foldable has it all",
-      "summary": "With a 6,000mAh battery, a lightweight frame, and a 3.5x telephoto, Xiaomi solves the hardware compromises of a passport-style foldable.",
-      "original_title": "Forget the iPhone Duo and Z Fold 8 – this foldable has it all",
-      "url": "https://www.androidcentral.com/phones/xiaomi/xiaomi-18-fold-review-foldables-can-have-almost-everything",
-      "source": "Android Central",
-      "domain": "androidcentral.com",
-      "published_at": "2026-11-21T04:47:56Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     }
   ]
 }
