@@ -1,11 +1,11 @@
 {
   "id": "4749",
   "name": "新應材",
-  "lastUpdated": "2026-11-29 23:57:39",
+  "lastUpdated": "2026-12-01 03:52:31",
   "basicInfo": {
-    "price": "587.00",
-    "change": "3.00",
-    "changePercent": "0.51%"
+    "price": "645.00",
+    "change": "58.00",
+    "changePercent": "9.88%"
   },
   "status": "⚡ BUY",
   "themes": [],
@@ -675,6 +675,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-11-30",
+        "foreign_lots": 307.124,
+        "it_lots": -0.168,
+        "dealer_lots": 19.569,
+        "sum_lots": 326.52500000000003,
+        "pct_float": 0.03446799841237671
+      },
+      {
         "date": "2026-11-27",
         "foreign_lots": 103.793,
         "it_lots": 0.0,
@@ -785,14 +793,6 @@
         "dealer_lots": -30.763,
         "sum_lots": 84.365,
         "pct_float": 0.00890557441561951
-      },
-      {
-        "date": "2026-11-09",
-        "foreign_lots": 194.842,
-        "it_lots": 0.166,
-        "dealer_lots": 33.475,
-        "sum_lots": 228.483,
-        "pct_float": 0.02411867906364005
       }
     ],
     "c_score_data": {
@@ -800,7 +800,7 @@
       "dataset": "structure_c_score",
       "stock_id": "4749",
       "ticker": "4749.TWO",
-      "asof": "2026-11-27",
+      "asof": "2026-11-30",
       "c_score": 1.922254208231809,
       "benchmark_pe": 126.67648660923766,
       "source": [
@@ -1078,12 +1078,12 @@
       },
       {
         "year": 2023,
-        "return_pct": 115.29725784010819,
+        "return_pct": 115.29729174945716,
         "period": "01/03~12/29"
       },
       {
         "year": 2022,
-        "return_pct": 16.38441536493842,
+        "return_pct": 16.384424967064714,
         "period": "02/16~12/30"
       }
     ],
@@ -1981,27 +1981,6 @@
     ],
     "facilities_data": [],
     "kline_data": [
-      {
-        "date": "2026-06-05",
-        "symbol": "4749.TWO",
-        "open": 1015.0,
-        "high": 1025.0,
-        "low": 985.0,
-        "close": 1015.0,
-        "volume": 965292.0,
-        "adjclose": 1006.2216186523438,
-        "dividends": 0.0,
-        "MA5": 1045.0,
-        "MA20": 1082.7,
-        "MA60": 979.2,
-        "bb_mid": 1082.7,
-        "bb_up": 1205.663571841433,
-        "bb_dn": 959.7364281585672,
-        "DIF": 10.847343248471134,
-        "DEA": 25.13965418155377,
-        "HIST": -28.58462186616527,
-        "volume_lot": 965.292
-      },
       {
         "date": "2026-06-08",
         "symbol": "4749.TWO",
@@ -4500,6 +4479,27 @@
         "DEA": -25.71960255909807,
         "HIST": -12.286821930021103,
         "volume_lot": 462.582
+      },
+      {
+        "date": "2026-11-30",
+        "symbol": "4749.TWO",
+        "open": 610.0,
+        "high": 645.0,
+        "low": 610.0,
+        "close": null,
+        "volume": 970070.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -31.863013524108624,
+        "DEA": -26.948284752100182,
+        "HIST": -9.829457544016876,
+        "volume_lot": 970.07
       }
     ],
     "valuation": {

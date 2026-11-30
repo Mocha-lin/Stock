@@ -1,11 +1,11 @@
 {
   "id": "6781",
   "name": "AES-KY",
-  "lastUpdated": "2026-11-29 23:57:39",
+  "lastUpdated": "2026-12-01 03:52:31",
   "basicInfo": {
-    "price": "652.00",
-    "change": "-16.00",
-    "changePercent": "-2.40%"
+    "price": "691.00",
+    "change": "39.00",
+    "changePercent": "5.98%"
   },
   "status": null,
   "themes": [],
@@ -568,6 +568,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-11-30",
+        "foreign_lots": 57.645,
+        "it_lots": 0.0,
+        "dealer_lots": 4.796,
+        "sum_lots": 62.441,
+        "pct_float": 0.0073099832823687524
+      },
+      {
         "date": "2026-11-27",
         "foreign_lots": -31.049,
         "it_lots": 0.0,
@@ -678,14 +686,6 @@
         "dealer_lots": -7.67,
         "sum_lots": 55.911,
         "pct_float": 0.00654551457056292
-      },
-      {
-        "date": "2026-11-09",
-        "foreign_lots": -27.843,
-        "it_lots": 2.0,
-        "dealer_lots": -3.044,
-        "sum_lots": -28.887,
-        "pct_float": -0.0033818082202044515
       }
     ],
     "returns_table": [
@@ -720,7 +720,7 @@
       "dataset": "structure_c_score",
       "stock_id": "6781",
       "ticker": "6781.TW",
-      "asof": "2026-11-27",
+      "asof": "2026-11-30",
       "c_score": 0.9620165376880023,
       "benchmark_pe": 108.3298969072165,
       "source": [
@@ -996,14 +996,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 1599.7916666666667,
+          "avg_price": 1604.1304347826087,
           "eps": 7.12,
           "revenue_q": 10.75911,
-          "pe_ratio": 224.68984082397006,
+          "pe_ratio": 225.29921836834393,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 2.0741258621931,
+          "deviation": 2.0797510641158508,
           "theo_price": 771.3088659793815
         }
       ],
@@ -1017,27 +1017,6 @@
       "stock_name": "AES-KY"
     },
     "kline_data": [
-      {
-        "date": "2026-06-05",
-        "symbol": "6781.TW",
-        "open": 1160.0,
-        "high": 1160.0,
-        "low": 1100.0,
-        "close": 1135.0,
-        "volume": 933958.0,
-        "adjclose": 1116.391845703125,
-        "dividends": 0.0,
-        "MA5": 1166.0,
-        "MA20": 1190.0,
-        "MA60": 1101.9833333333331,
-        "bb_mid": 1190.0,
-        "bb_up": 1303.841995766067,
-        "bb_dn": 1076.158004233933,
-        "DIF": 7.895811596046542,
-        "DEA": 17.483447101710006,
-        "HIST": -19.175271011326927,
-        "volume_lot": 933.958
-      },
       {
         "date": "2026-06-08",
         "symbol": "6781.TW",
@@ -3536,6 +3515,27 @@
         "DEA": -72.36631358872094,
         "HIST": 4.459052180137462,
         "volume_lot": 240.061
+      },
+      {
+        "date": "2026-11-30",
+        "symbol": "6781.TW",
+        "open": 664.0,
+        "high": 691.0,
+        "low": 664.0,
+        "close": null,
+        "volume": 330204.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -70.13678749865221,
+        "DEA": -71.92040837070721,
+        "HIST": 3.5672417441099924,
+        "volume_lot": 330.204
       }
     ]
   }

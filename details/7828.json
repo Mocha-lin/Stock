@@ -1,11 +1,11 @@
 {
   "id": "7828",
   "name": "創新服務",
-  "lastUpdated": "2026-11-29 23:57:39",
+  "lastUpdated": "2026-12-01 03:52:31",
   "basicInfo": {
-    "price": "1220.00",
-    "change": "-65.00",
-    "changePercent": "-5.06%"
+    "price": "1340.00",
+    "change": "120.00",
+    "changePercent": "9.84%"
   },
   "status": null,
   "themes": [],
@@ -501,6 +501,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-11-30",
+        "foreign_lots": 3.0,
+        "it_lots": 0.0,
+        "dealer_lots": 9.54,
+        "sum_lots": 12.54,
+        "pct_float": 0.00309385940456776
+      },
+      {
         "date": "2026-11-27",
         "foreign_lots": -14.342,
         "it_lots": 0.0,
@@ -611,14 +619,6 @@
         "dealer_lots": 2.308,
         "sum_lots": 5.308,
         "pct_float": 0.001309585783049894
-      },
-      {
-        "date": "2026-11-09",
-        "foreign_lots": -1.0,
-        "it_lots": 0.0,
-        "dealer_lots": 12.296000000000001,
-        "sum_lots": 11.296000000000001,
-        "pct_float": 0.0027869406566186144
       }
     ],
     "returns_table": [
@@ -638,7 +638,7 @@
       "dataset": "structure_c_score",
       "stock_id": "7828",
       "ticker": "7828.TWO",
-      "asof": "2026-11-27",
+      "asof": "2026-11-30",
       "c_score": 5.3624523563918185,
       "benchmark_pe": 82.16608632809934,
       "source": [
@@ -779,27 +779,6 @@
       "stock_name": "創新服務"
     },
     "kline_data": [
-      {
-        "date": "2026-06-05",
-        "symbol": "7828.TWO",
-        "open": 1550.0,
-        "high": 1600.0,
-        "low": 1445.0,
-        "close": 1565.0,
-        "volume": 140286.0,
-        "adjclose": 1565.0,
-        "dividends": 0.0,
-        "MA5": 1543.0,
-        "MA20": 1331.25,
-        "MA60": 1307.5166666666669,
-        "bb_mid": 1331.25,
-        "bb_up": 1670.187678637236,
-        "bb_dn": 992.312321362764,
-        "DIF": 79.63866747888142,
-        "DEA": 41.91884404537008,
-        "HIST": 75.43964686702267,
-        "volume_lot": 140.286
-      },
       {
         "date": "2026-06-08",
         "symbol": "7828.TWO",
@@ -3298,6 +3277,27 @@
         "DEA": -74.92901964468648,
         "HIST": 35.18646187056467,
         "volume_lot": 90.017
+      },
+      {
+        "date": "2026-11-30",
+        "symbol": "7828.TWO",
+        "open": 1295.0,
+        "high": 1340.0,
+        "low": 1275.0,
+        "close": null,
+        "volume": 85302.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -57.33578870940414,
+        "DEA": -71.41037345763002,
+        "HIST": 28.149169496451748,
+        "volume_lot": 85.302
       }
     ]
   }

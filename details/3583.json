@@ -1,11 +1,11 @@
 {
   "id": "3583",
   "name": "辛耘",
-  "lastUpdated": "2026-11-29 23:57:39",
+  "lastUpdated": "2026-12-01 03:52:31",
   "basicInfo": {
-    "price": "404.50",
-    "change": "-5.00",
-    "changePercent": "-1.22%"
+    "price": "432.00",
+    "change": "27.50",
+    "changePercent": "6.80%"
   },
   "status": null,
   "themes": [],
@@ -568,6 +568,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-11-30",
+        "foreign_lots": 83.891,
+        "it_lots": 0.0,
+        "dealer_lots": 3.1660000000000004,
+        "sum_lots": 87.057,
+        "pct_float": 0.010381391555080152
+      },
+      {
         "date": "2026-11-27",
         "foreign_lots": -44.087,
         "it_lots": 0.0,
@@ -678,14 +686,6 @@
         "dealer_lots": 14.463000000000001,
         "sum_lots": -77.52800000000002,
         "pct_float": -0.009245075346982486
-      },
-      {
-        "date": "2026-11-09",
-        "foreign_lots": 204.164,
-        "it_lots": -222.0,
-        "dealer_lots": -7.147,
-        "sum_lots": -24.98300000000001,
-        "pct_float": -0.0029791780697769
       }
     ],
     "returns_table": [
@@ -701,17 +701,17 @@
       },
       {
         "year": 2024,
-        "return_pct": 90.03327079912127,
+        "return_pct": 90.03325655591716,
         "period": "01/02~12/31"
       },
       {
         "year": 2023,
-        "return_pct": 201.07157344378354,
+        "return_pct": 201.07162905417897,
         "period": "01/03~12/29"
       },
       {
         "year": 2022,
-        "return_pct": -30.49971362290469,
+        "return_pct": -30.499708209988807,
         "period": "01/03~12/30"
       }
     ],
@@ -720,7 +720,7 @@
       "dataset": "structure_c_score",
       "stock_id": "3583",
       "ticker": "3583.TW",
-      "asof": "2026-11-27",
+      "asof": "2026-11-30",
       "c_score": 1.0343906731476125,
       "benchmark_pe": 92.02211107270091,
       "source": [
@@ -996,14 +996,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 82.77916622161865,
+          "avg_price": 82.94782555621603,
           "eps": 1.53,
           "revenue_q": 4.89543,
-          "pe_ratio": 54.10403021020827,
+          "pe_ratio": 54.21426506942224,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.5879459792816975,
+          "deviation": 0.5891438963684602,
           "theo_price": 140.7938299412324
         }
       ],
@@ -1017,27 +1017,6 @@
       "stock_name": "辛耘"
     },
     "kline_data": [
-      {
-        "date": "2026-06-05",
-        "symbol": "3583.TW",
-        "open": 862.0,
-        "high": 896.0,
-        "low": 845.0,
-        "close": 868.0,
-        "volume": 2122895.0,
-        "adjclose": 860.0048828125,
-        "dividends": 0.0,
-        "MA5": 859.4,
-        "MA20": 882.3,
-        "MA60": 702.4166666666666,
-        "bb_mid": 882.3,
-        "bb_up": 953.5491403456948,
-        "bb_dn": 811.050859654305,
-        "DIF": 26.64490134083644,
-        "DEA": 38.85750179143604,
-        "HIST": -24.42520090119919,
-        "volume_lot": 2122.895
-      },
       {
         "date": "2026-06-08",
         "symbol": "3583.TW",
@@ -3536,6 +3515,27 @@
         "DEA": -59.4333323613269,
         "HIST": 4.888630862493301,
         "volume_lot": 261.419
+      },
+      {
+        "date": "2026-11-30",
+        "symbol": "3583.TW",
+        "open": 419.0,
+        "high": 438.0,
+        "low": 419.0,
+        "close": null,
+        "volume": 540924.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -56.989016930080254,
+        "DEA": -58.94446927507758,
+        "HIST": 3.910904689994652,
+        "volume_lot": 540.924
       }
     ]
   }

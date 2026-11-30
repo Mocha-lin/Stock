@@ -1,11 +1,11 @@
 {
   "id": "3055",
   "name": "蔚華科",
-  "lastUpdated": "2026-11-29 23:57:39",
+  "lastUpdated": "2026-12-01 03:52:31",
   "basicInfo": {
-    "price": "103.50",
-    "change": "-3.00",
-    "changePercent": "-2.82%"
+    "price": "113.50",
+    "change": "10.00",
+    "changePercent": "9.66%"
   },
   "status": null,
   "themes": [],
@@ -568,6 +568,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-11-30",
+        "foreign_lots": 272.734,
+        "it_lots": 0.0,
+        "dealer_lots": -13.961999999999998,
+        "sum_lots": 258.772,
+        "pct_float": 0.02250682540276182
+      },
+      {
         "date": "2026-11-27",
         "foreign_lots": 0.375,
         "it_lots": 0.0,
@@ -678,14 +686,6 @@
         "dealer_lots": 16.648,
         "sum_lots": 129.834,
         "pct_float": 0.01129237772766056
-      },
-      {
-        "date": "2026-11-09",
-        "foreign_lots": -290.84,
-        "it_lots": 0.0,
-        "dealer_lots": 2.7079999999999997,
-        "sum_lots": -288.13199999999995,
-        "pct_float": -0.025060426232160236
       }
     ],
     "returns_table": [
@@ -711,7 +711,7 @@
       },
       {
         "year": 2022,
-        "return_pct": -24.065699627539004,
+        "return_pct": -24.065690226027126,
         "period": "01/03~12/30"
       }
     ],
@@ -720,7 +720,7 @@
       "dataset": "structure_c_score",
       "stock_id": "3055",
       "ticker": "3055.TW",
-      "asof": "2026-11-27",
+      "asof": "2026-11-30",
       "c_score": 16.43465168789911,
       "benchmark_pe": 25.278280554493804,
       "source": [
@@ -996,14 +996,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 28.810416618982952,
+          "avg_price": 28.81086954863175,
           "eps": -0.41,
           "revenue_q": 4.92033,
-          "pe_ratio": -70.2693088267877,
+          "pe_ratio": -70.27041353324817,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": -2.779829453799447,
+          "deviation": -2.779873155603377,
           "theo_price": -10.36409502734246
         }
       ],
@@ -1017,27 +1017,6 @@
       "stock_name": "蔚華科"
     },
     "kline_data": [
-      {
-        "date": "2026-06-05",
-        "symbol": "3055.TW",
-        "open": 102.5,
-        "high": 103.5,
-        "low": 98.0,
-        "close": 99.5,
-        "volume": 1413202.0,
-        "adjclose": 99.18512725830078,
-        "dividends": 0.0,
-        "MA5": 102.8,
-        "MA20": 109.65,
-        "MA60": 81.14666665395102,
-        "bb_mid": 109.65,
-        "bb_up": 123.61101715492258,
-        "bb_dn": 95.68898284507743,
-        "DIF": 4.420118498767408,
-        "DEA": 7.5133446662068,
-        "HIST": -6.186452334878783,
-        "volume_lot": 1413.202
-      },
       {
         "date": "2026-06-08",
         "symbol": "3055.TW",
@@ -3536,6 +3515,27 @@
         "DEA": -12.22802447877781,
         "HIST": -0.6929150807605744,
         "volume_lot": 714.1
+      },
+      {
+        "date": "2026-11-30",
+        "symbol": "3055.TW",
+        "open": 108.5,
+        "high": 113.5,
+        "low": 108.0,
+        "close": null,
+        "volume": 786023.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -12.574482019158095,
+        "DEA": -12.297315986853867,
+        "HIST": -0.5543320646084595,
+        "volume_lot": 786.023
       }
     ]
   }

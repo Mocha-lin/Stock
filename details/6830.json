@@ -1,11 +1,11 @@
 {
   "id": "6830",
   "name": "汎銓",
-  "lastUpdated": "2026-11-29 23:57:39",
+  "lastUpdated": "2026-12-01 03:52:31",
   "basicInfo": {
-    "price": "327.50",
-    "change": "-12.00",
-    "changePercent": "-3.53%"
+    "price": "360.00",
+    "change": "32.50",
+    "changePercent": "9.92%"
   },
   "status": "⚡ BUY",
   "themes": [],
@@ -675,6 +675,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-11-30",
+        "foreign_lots": 185.876,
+        "it_lots": 0.0,
+        "dealer_lots": 5.84,
+        "sum_lots": 191.716,
+        "pct_float": 0.02750679003754787
+      },
+      {
         "date": "2026-11-27",
         "foreign_lots": -20.536,
         "it_lots": 0.0,
@@ -785,14 +793,6 @@
         "dealer_lots": -4.978,
         "sum_lots": 176.19799999999998,
         "pct_float": 0.02528031771493177
-      },
-      {
-        "date": "2026-11-09",
-        "foreign_lots": 210.789,
-        "it_lots": 0.0,
-        "dealer_lots": 3.994,
-        "sum_lots": 214.783,
-        "pct_float": 0.03081636840240065
       }
     ],
     "c_score_data": {
@@ -800,7 +800,7 @@
       "dataset": "structure_c_score",
       "stock_id": "6830",
       "ticker": "6830.TW",
-      "asof": "2026-11-27",
+      "asof": "2026-11-30",
       "c_score": 4.058403713736255,
       "benchmark_pe": 99.36921912331749,
       "source": [
@@ -1076,14 +1076,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 163.47916666666666,
+          "avg_price": 163.43478260869566,
           "eps": 4.14,
           "revenue_q": 1.37148,
-          "pe_ratio": 39.487721417069245,
+          "pe_ratio": 39.477000630119726,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.39738383541149563,
+          "deviation": 0.3972759470025487,
           "theo_price": 411.3885671705344
         }
       ],
@@ -1114,7 +1114,7 @@
       },
       {
         "year": 2023,
-        "return_pct": 44.37980712348937,
+        "return_pct": 44.37981883966533,
         "period": "01/03~12/29"
       },
       {
@@ -2025,27 +2025,6 @@
     ],
     "facilities_data": [],
     "kline_data": [
-      {
-        "date": "2026-06-05",
-        "symbol": "6830.TW",
-        "open": 670.0,
-        "high": 675.0,
-        "low": 620.0,
-        "close": 624.0,
-        "volume": 2317173.0,
-        "adjclose": 624.0,
-        "dividends": 0.0,
-        "MA5": 671.6,
-        "MA20": 714.55,
-        "MA60": 664.3,
-        "bb_mid": 714.55,
-        "bb_up": 797.3955792423413,
-        "bb_dn": 631.7044207576586,
-        "DIF": -17.794562201194367,
-        "DEA": -4.645280559667628,
-        "HIST": -26.298563283053475,
-        "volume_lot": 2317.173
-      },
       {
         "date": "2026-06-08",
         "symbol": "6830.TW",
@@ -4544,6 +4523,27 @@
         "DEA": -36.25397721024925,
         "HIST": -13.942164820015408,
         "volume_lot": 504.172
+      },
+      {
+        "date": "2026-11-30",
+        "symbol": "6830.TW",
+        "open": 348.0,
+        "high": 360.0,
+        "low": 344.5,
+        "close": null,
+        "volume": 531939.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -43.22505962025696,
+        "DEA": -37.6481936922508,
+        "HIST": -11.153731856012314,
+        "volume_lot": 531.939
       }
     ],
     "valuation": {

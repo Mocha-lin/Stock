@@ -1,11 +1,11 @@
 {
   "id": "7734",
   "name": "印能科技",
-  "lastUpdated": "2026-11-29 23:57:39",
+  "lastUpdated": "2026-12-01 03:52:31",
   "basicInfo": {
-    "price": "1460.00",
-    "change": "-30.00",
-    "changePercent": "-2.01%"
+    "price": "1605.00",
+    "change": "145.00",
+    "changePercent": "9.93%"
   },
   "status": null,
   "themes": [],
@@ -568,6 +568,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-11-30",
+        "foreign_lots": 18.567,
+        "it_lots": -40.0,
+        "dealer_lots": 4.7,
+        "sum_lots": -16.733,
+        "pct_float": -0.005976071428571429
+      },
+      {
         "date": "2026-11-27",
         "foreign_lots": -21.814,
         "it_lots": 0.0,
@@ -678,14 +686,6 @@
         "dealer_lots": -0.04000000000000001,
         "sum_lots": -6.844,
         "pct_float": -0.0024442857142857144
-      },
-      {
-        "date": "2026-11-09",
-        "foreign_lots": -19.291,
-        "it_lots": -9.0,
-        "dealer_lots": 8.089,
-        "sum_lots": -20.201999999999998,
-        "pct_float": -0.007214999999999999
       }
     ],
     "returns_table": [
@@ -710,7 +710,7 @@
       "dataset": "structure_c_score",
       "stock_id": "7734",
       "ticker": "7734.TWO",
-      "asof": "2026-11-27",
+      "asof": "2026-11-30",
       "c_score": 1.34037160804248,
       "benchmark_pe": 105.20571452639611,
       "source": [
@@ -923,28 +923,6 @@
       "stock_name": "印能科技"
     },
     "kline_data": [
-      {
-        "date": "2026-06-05",
-        "symbol": "7734.TWO",
-        "open": 3150.0,
-        "high": 3205.0,
-        "low": 2960.0,
-        "close": 3055.0,
-        "volume": 115043.0,
-        "adjclose": 3035.989501953125,
-        "dividends": 0.0,
-        "splits": 0.0,
-        "MA5": 3210.0,
-        "MA20": 3569.25,
-        "MA60": 2889.6666666666665,
-        "bb_mid": 3569.25,
-        "bb_up": 4208.110509031511,
-        "bb_dn": 2930.3894909684886,
-        "DIF": -2.105228069597615,
-        "DEA": 104.42052959567408,
-        "HIST": -213.0515153305434,
-        "volume_lot": 115.043
-      },
       {
         "date": "2026-06-08",
         "symbol": "7734.TWO",
@@ -3562,6 +3540,28 @@
         "DEA": -245.7514846436715,
         "HIST": 32.32887976039393,
         "volume_lot": 147.225
+      },
+      {
+        "date": "2026-11-30",
+        "symbol": "7734.TWO",
+        "open": 1545.0,
+        "high": 1605.0,
+        "low": 1530.0,
+        "close": null,
+        "volume": 154263.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "splits": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -229.58704476347447,
+        "DEA": -242.5185966676321,
+        "HIST": 25.863103808315145,
+        "volume_lot": 154.263
       }
     ]
   }
