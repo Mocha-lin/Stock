@@ -1,21 +1,12 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-11-29T21:00:07.104378+00:00
+> 更新時間：2026-11-30T03:57:48.531107+00:00
 
 ### 🚀 Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027
-- **題材**: `光通訊與矽光子` | **重要性**: `88`
+- **題材**: `半導體先進製程` | **重要性**: `83`
 - **來源**: Digitimes (2026-11-26T22:32:19Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Taiwan-based precision motion-control maker Hiwin Mikrosystem posted third-quarter 2026 revenue of NT$1.218 billion (approx. US$37 million), up 77% year-over-year, as it moves into co-packaged optics (CPO) testing, silicon photonics (SiPh), advanced packaging…
 - [原文連結](https://www.digitimes.com/news/a20261126PD202/hiwin-technologies-cpo-profit-revenue-2026-testing.html)
-
----
-
-### ⚖️ ASE, SPIL to overtake Amkor in 2027 as server CPUs shift beyond TSMC CoWoS
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-11-23T02:19:30Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Global advanced packaging capacity remains in short supply, with TSMC's fully booked CoWoS lines prioritising AI accelerator customers. Server CPU packaging orders are consequently shifting towards outsourced semiconductor assembly and test (OSAT) providers, …
-- [原文連結](https://www.digitimes.com/news/a20261123PD215/packaging-spil-amkor-tsmc-ase.html)
 
 ---
 
@@ -55,12 +46,12 @@
 
 ---
 
-### ⚖️ Microsoft, Google turn to Intel EMIB as CSPs seek alternatives to TSMC CoWoS
+### ⚖️ ASE, SPIL to overtake Amkor in 2027 as server CPUs shift beyond TSMC CoWoS
 - **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-11-23T01:50:47Z)
+- **來源**: Digitimes (2026-11-23T02:19:30Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Intel and Microsoft jointly announced on November 18, US time, that Microsoft will adopt Intel Foundry's embedded multi-die interconnect bridge (EMIB) advanced packaging technology for its custom Azure chips, becoming the first company to publicly confirm its…
-- [原文連結](https://www.digitimes.com/news/a20261123PD209/intel-microsoft-cowos-google-tsmc.html)
+- **摘要**: Global advanced packaging capacity remains in short supply, with TSMC's fully booked CoWoS lines prioritising AI accelerator customers. Server CPU packaging orders are consequently shifting towards outsourced semiconductor assembly and test (OSAT) providers, …
+- [原文連結](https://www.digitimes.com/news/a20261123PD215/packaging-spil-amkor-tsmc-ase.html)
 
 ---
 
@@ -79,15 +70,6 @@
 - **AI 判讀**: 屬「總體風險」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: American consumers helped foot the bill for President Donald Trump’s tariffs as retailers passed higher import costs on through price increases. Now the refunds are flowing back, and they are showing up in retailers’ profits rather than in shoppers’ bank acco…
 - [原文連結](https://finance.yahoo.com/economy/policy/articles/shoppers-helped-pay-trump-tariffs-083100398.html)
-
----
-
-### ⚖️ Samsung revamps memory R&D in custom HBM push
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-11-27T02:23:43Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics is streamlining its memory development operations and setting up a dedicated logic design team as it seeks to expand its presence in the market for customized high-bandwidth memory (HBM) used in AI accelerators.
-- [原文連結](https://www.digitimes.com/news/a20261127VL206/samsung-development-hbm-lsi-design.html)
 
 ---
 
@@ -127,21 +109,21 @@
 
 ---
 
+### ⚖️ Microsoft, Google turn to Intel EMIB as CSPs seek alternatives to TSMC CoWoS
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-11-23T01:50:47Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Intel and Microsoft jointly announced on November 18, US time, that Microsoft will adopt Intel Foundry's embedded multi-die interconnect bridge (EMIB) advanced packaging technology for its custom Azure chips, becoming the first company to publicly confirm its…
+- [原文連結](https://www.digitimes.com/news/a20261123PD209/intel-microsoft-cowos-google-tsmc.html)
+
+---
+
 ### ⚠️ AI server makers hike prices up to 45% months after contracts are signed as RAM shortage triples memory-heavy CPU node costs
 - **題材**: `AI伺服器` | **重要性**: `67`
 - **來源**: Tom's Hardware UK (2026-11-23T12:30:00Z)
 - **AI 判讀**: 屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: AI server OEMs are hiking prices post-contract up to 45% — financial firms building datacenters still pay up as "the compute is valuable"
 - [原文連結](https://www.tomshardware.com/tech-industry/big-tech/ai-server-makers-hike-prices-up-to-45-percent-months-after-contracts-are-signed-as-ram-shortage-triples-memory-heavy-cpu-node-costs-financial-firms-still-pay-up-as-the-compute-is-valuable)
-
----
-
-### 🚀 SpaceX secures $44 billion funding deal to snap up a hoard of Nvidia Vera Rubin chips
-- **題材**: `AI伺服器` | **重要性**: `65`
-- **來源**: TechRadar (2026-11-27T02:10:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: SpaceX secures $44 billion through Apollo and Goldman Sachs to acquire Nvidia Vera Rubin processors, with deliveries expected during 2027.
-- [原文連結](https://www.techradar.com/pro/spacex-secures-usd44-billion-funding-deal-to-snap-up-nvidia-vera-rubin-chips)
 
 ---
 
@@ -154,6 +136,15 @@
 
 ---
 
+### ⚖️ Samsung revamps memory R&D in custom HBM push
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-11-27T02:23:43Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics is streamlining its memory development operations and setting up a dedicated logic design team as it seeks to expand its presence in the market for customized high-bandwidth memory (HBM) used in AI accelerators.
+- [原文連結](https://www.digitimes.com/news/a20261127VL206/samsung-development-hbm-lsi-design.html)
+
+---
+
 ### ⚠️ Trump engineered a risky comeback for Jensen Huang
 - **題材**: `AI伺服器` | **重要性**: `63`
 - **來源**: The Verge (2026-11-23T22:34:20Z)
@@ -163,21 +154,36 @@
 
 ---
 
-### ⚖️ Weekly news roundup: TSMC to comply with new US rules; Musk approaches Korean firms for equipment
-- **題材**: `半導體先進製程` | **重要性**: `63`
-- **來源**: Digitimes (2026-11-23T02:17:01Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: This week's coverage highlighted intensifying investment, supply constraints, and geopolitical pressures across the semiconductor industry. TSMC will comply with expanded US export controls affecting Chinese-designed advanced logic chips, while Taiwan supplie…
-- [原文連結](https://www.digitimes.com/news/a20261123VL200/weekly-news-roundup-tsmc-sk-hynix-chips-equipment-investment.html)
-
----
-
 ### ⚖️ China’s AI hardware push is moving beyond GPUs to the PCBs underneath them — Beijing races to corner the market on copper foil and micro-drill bits as board complexity explodes
 - **題材**: `AI伺服器` | **重要性**: `62`
 - **來源**: Tom's Hardware UK (2026-11-27T17:00:00Z)
 - **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: AI hardware bottlenecks are expanding beyond GPUs to the PCBs underneath them. As AI servers like Rubin Ultra push PCB layers toward 78 layers using denser laminates, drill bits are wearing out 10 times faster than normal, while high-speed signalling stretche…
 - [原文連結](https://www.tomshardware.com/tech-industry/manufacturing/chinas-ai-hardware-push-is-moving-beyond-gpus-to-the-pcbs-underneath-them-beijing-races-to-corner-the-market-on-copper-foil-and-micro-drill-bits-as-board-complexity-explodes)
+
+---
+
+### ⚖️ Chinese Data Center Tied to Alice Huang Found Using Nvidia's Powerful AI Chips
+- **題材**: `AI伺服器` | **重要性**: `60`
+- **來源**: Slashdot.org (2026-11-28T00:25:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Friday Nvidia's stock showed a 30.95% drop over the last month, and a 37% drop from its October 2nd high of $239.24. But it managed a 4.83% gain for the week — after some bad news hit Friday morning... 
+
+A Chinese data center with ties to Alice Huang (the sus…
+- [原文連結](https://hardware.slashdot.org/story/26/11/28/0022257/chinese-data-center-tied-to-alice-huang-found-using-nvidias-powerful-ai-chips)
+
+---
+
+### ⚖️ This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: Electrek (2026-11-27T14:48:15Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Elon Musk says Tesla’s cars don’t need the next-generation AI5 chip, so it’s going to Optimus first. A new report from Taiwan’s chip supply chain gives a more practical reason: Tesla won’t have enough AI5 chips for its cars until 2028.
+
+
+
+According to Commerc…
+- [原文連結](https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/)
 
 ---
 
