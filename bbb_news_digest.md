@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-11-30T09:16:01.671772+00:00
+> 更新時間：2026-11-30T21:59:52.655618+00:00
 
 ### 🚀 Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -100,15 +100,6 @@
 
 ---
 
-### ⚠️ AI server makers hike prices up to 45% months after contracts are signed as RAM shortage triples memory-heavy CPU node costs
-- **題材**: `AI伺服器` | **重要性**: `67`
-- **來源**: Tom's Hardware UK (2026-11-23T12:30:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: AI server OEMs are hiking prices post-contract up to 45% — financial firms building datacenters still pay up as "the compute is valuable"
-- [原文連結](https://www.tomshardware.com/tech-industry/big-tech/ai-server-makers-hike-prices-up-to-45-percent-months-after-contracts-are-signed-as-ram-shortage-triples-memory-heavy-cpu-node-costs-financial-firms-still-pay-up-as-the-compute-is-valuable)
-
----
-
 ### 🚀 Shoppers helped pay Trump's tariffs. Refunds are boosting retailers' profits.
 - **題材**: `總體風險` | **重要性**: `65`
 - **來源**: Yahoo Entertainment (2026-11-27T08:31:00Z)
@@ -154,15 +145,6 @@
 
 ---
 
-### ⚖️ China’s AI hardware push is moving beyond GPUs to the PCBs underneath them — Beijing races to corner the market on copper foil and micro-drill bits as board complexity explodes
-- **題材**: `AI伺服器` | **重要性**: `62`
-- **來源**: Tom's Hardware UK (2026-11-27T17:00:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: AI hardware bottlenecks are expanding beyond GPUs to the PCBs underneath them. As AI servers like Rubin Ultra push PCB layers toward 78 layers using denser laminates, drill bits are wearing out 10 times faster than normal, while high-speed signalling stretche…
-- [原文連結](https://www.tomshardware.com/tech-industry/manufacturing/chinas-ai-hardware-push-is-moving-beyond-gpus-to-the-pcbs-underneath-them-beijing-races-to-corner-the-market-on-copper-foil-and-micro-drill-bits-as-board-complexity-explodes)
-
----
-
 ### 🚀 Harsh winter in Europe could drive energy prices 'even higher', agency boss warns
 - **題材**: `總體風險` | **重要性**: `60`
 - **來源**: BBC News (2026-11-29T06:00:15Z)
@@ -180,6 +162,15 @@
 
 A Chinese data center with ties to Alice Huang (the sus…
 - [原文連結](https://hardware.slashdot.org/story/26/11/28/0022257/chinese-data-center-tied-to-alice-huang-found-using-nvidias-powerful-ai-chips)
+
+---
+
+### 🚀 SpaceX secures $44 billion funding deal to snap up a hoard of Nvidia Vera Rubin chips
+- **題材**: `AI伺服器` | **重要性**: `60`
+- **來源**: TechRadar (2026-11-27T02:10:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SpaceX secures $44 billion through Apollo and Goldman Sachs to acquire Nvidia Vera Rubin processors, with deliveries expected during 2027.
+- [原文連結](https://www.techradar.com/pro/spacex-secures-usd44-billion-funding-deal-to-snap-up-nvidia-vera-rubin-chips)
 
 ---
 
