@@ -1,10 +1,10 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-01T03:17:40.825416+00:00
+> 更新時間：2026-12-01T11:30:25.627166+00:00
 
 ### 🚀 Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027
-- **題材**: `半導體先進製程` | **重要性**: `83`
+- **題材**: `光通訊與矽光子` | **重要性**: `83`
 - **來源**: Digitimes (2026-11-26T22:32:19Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Taiwan-based precision motion-control maker Hiwin Mikrosystem posted third-quarter 2026 revenue of NT$1.218 billion (approx. US$37 million), up 77% year-over-year, as it moves into co-packaged optics (CPO) testing, silicon photonics (SiPh), advanced packaging…
 - [原文連結](https://www.digitimes.com/news/a20261126PD202/hiwin-technologies-cpo-profit-revenue-2026-testing.html)
 
@@ -16,15 +16,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: This week's coverage (November 23 to November 29) highlights how AI-driven demand is encouraging memory makers and customers to sign multi-year agreements, deposits, and capacity commitments; Intel reported improved 18A yields and outlined its 14A roadmap, wh…
 - [原文連結](https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html)
-
----
-
-### ⚖️ Micron steps up HBM investment in Taiwan, Singapore
-- **題材**: `HBM記憶體` | **重要性**: `73`
-- **來源**: Digitimes (2026-11-24T04:22:45Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Micron Technology is stepping up investment in high-bandwidth memory (HBM) production in Taiwan and Singapore as it seeks to narrow the capacity gap with South Korean rivals Samsung Electronics and SK Hynix.
-- [原文連結](https://www.digitimes.com/news/a20261124VL216/micron-hbm-investment-taiwan-production.html)
 
 ---
 
@@ -73,21 +64,12 @@
 
 ---
 
-### ⚖️ TSMC eyes US$22.6 billion Texas campus for 2nm chips
-- **題材**: `半導體先進製程` | **重要性**: `68`
-- **來源**: Digitimes (2026-11-24T09:31:50Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: TSMC is considering a US$22.6 billion semiconductor manufacturing campus in Texas, including about US$14 billion in machinery and equipment investment, as the chipmaker weighs Texas against Arizona for its next major US expansion.
-- [原文連結](https://www.digitimes.com/news/a20261124VL226/tsmc-texas-arizona-investment-manufacturing.html)
-
----
-
-### 🚀 Analysis: Samsung, SK Hynix look beyond Nvidia as Huang returns
+### ⚖️ Micron steps up HBM investment in Taiwan, Singapore
 - **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-11-24T06:27:18Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Jensen Huang's return as Nvidia CEO has eased concerns among South Korean memory chipmakers over high-bandwidth memory (HBM) supply agreements and next-generation chip development, but growing demand for AI processors from Google, Amazon, and other technology…
-- [原文連結](https://www.digitimes.com/news/a20261124VL217/nvidia-samsung-jensen-huang-sk-hynix-ceo.html)
+- **來源**: Digitimes (2026-11-24T04:22:45Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Micron Technology is stepping up investment in high-bandwidth memory (HBM) production in Taiwan and Singapore as it seeks to narrow the capacity gap with South Korean rivals Samsung Electronics and SK Hynix.
+- [原文連結](https://www.digitimes.com/news/a20261124VL216/micron-hbm-investment-taiwan-production.html)
 
 ---
 
@@ -142,6 +124,24 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Huawei Technologies and ChangXin Memory Technologies (CXMT) are set to present new memory chip designs in February 2027 as they seek to compete with South Korean rivals in customized high-bandwidth memory (HBM) and advanced DRAM manufacturing.
 - [原文連結](https://www.digitimes.com/news/a20261125VL226/huawei-cxmt-dram-hbm-design.html)
+
+---
+
+### ⚖️ TSMC eyes US$22.6 billion Texas campus for 2nm chips
+- **題材**: `半導體先進製程` | **重要性**: `63`
+- **來源**: Digitimes (2026-11-24T09:31:50Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: TSMC is considering a US$22.6 billion semiconductor manufacturing campus in Texas, including about US$14 billion in machinery and equipment investment, as the chipmaker weighs Texas against Arizona for its next major US expansion.
+- [原文連結](https://www.digitimes.com/news/a20261124VL226/tsmc-texas-arizona-investment-manufacturing.html)
+
+---
+
+### 🚀 Analysis: Samsung, SK Hynix look beyond Nvidia as Huang returns
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-11-24T06:27:18Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Jensen Huang's return as Nvidia CEO has eased concerns among South Korean memory chipmakers over high-bandwidth memory (HBM) supply agreements and next-generation chip development, but growing demand for AI processors from Google, Amazon, and other technology…
+- [原文連結](https://www.digitimes.com/news/a20261124VL217/nvidia-samsung-jensen-huang-sk-hynix-ceo.html)
 
 ---
 
