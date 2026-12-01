@@ -1,21 +1,21 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-11-30T21:59:52.655618+00:00
+> 更新時間：2026-12-01T03:17:40.825416+00:00
 
 ### 🚀 Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027
-- **題材**: `光通訊與矽光子` | **重要性**: `83`
+- **題材**: `半導體先進製程` | **重要性**: `83`
 - **來源**: Digitimes (2026-11-26T22:32:19Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Taiwan-based precision motion-control maker Hiwin Mikrosystem posted third-quarter 2026 revenue of NT$1.218 billion (approx. US$37 million), up 77% year-over-year, as it moves into co-packaged optics (CPO) testing, silicon photonics (SiPh), advanced packaging…
 - [原文連結](https://www.digitimes.com/news/a20261126PD202/hiwin-technologies-cpo-profit-revenue-2026-testing.html)
 
 ---
 
-### ⚖️ Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed
-- **題材**: `AI伺服器` | **重要性**: `75`
-- **來源**: Bloomberg (2026-11-27T23:41:26Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: 
-- [原文連結](https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&leadSource=article-gifting)
+### ⚖️ Weekly news roundup: Memory giants strike multi-year deals; Intel 18A hits 70% yield
+- **題材**: `半導體先進製程` | **重要性**: `78`
+- **來源**: Digitimes (2026-11-30T02:20:40Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: This week's coverage (November 23 to November 29) highlights how AI-driven demand is encouraging memory makers and customers to sign multi-year agreements, deposits, and capacity commitments; Intel reported improved 18A yields and outlined its 14A roadmap, wh…
+- [原文連結](https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html)
 
 ---
 
@@ -28,30 +28,30 @@
 
 ---
 
-### 🚀 Winbond, NCKU launch chip R&D center focused on AI, advanced packaging
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-11-24T01:03:56Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Taiwanese memory chipmaker Winbond Electronics will invest NT$10 million (approx. US$303,000) a year in a joint research center with National Cheng Kung University (NCKU), focusing on AI-driven chip design, advanced packaging and next-generation semiconductor…
-- [原文連結](https://www.digitimes.com/news/a20261123PD233/packaging-winbond-talent-design-management.html)
-
----
-
-### ⚖️ ASE, SPIL to overtake Amkor in 2027 as server CPUs shift beyond TSMC CoWoS
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-11-23T02:19:30Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Global advanced packaging capacity remains in short supply, with TSMC's fully booked CoWoS lines prioritising AI accelerator customers. Server CPU packaging orders are consequently shifting towards outsourced semiconductor assembly and test (OSAT) providers, …
-- [原文連結](https://www.digitimes.com/news/a20261123PD215/packaging-spil-amkor-tsmc-ase.html)
-
----
-
 ### 🚀 China's memory giants have a record year as Huawei ships HBM without a named source
 - **題材**: `HBM記憶體` | **重要性**: `72`
 - **來源**: Tom's Hardware UK (2026-11-25T13:00:00Z)
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: China's memory output comes from CXMT and YMTC, a few smaller fabs, and Chinese Samsung and SK hynix plants, but no Chinese maker has HBM in volume yet.
 - [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache)
+
+---
+
+### ⚖️ Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed
+- **題材**: `AI伺服器` | **重要性**: `70`
+- **來源**: Bloomberg (2026-11-27T23:41:26Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: 
+- [原文連結](https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&leadSource=article-gifting)
+
+---
+
+### ⚖️ SK Hynix targets TSMC 3nm talent for customized HBM expansion
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-11-30T01:51:41Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SK Hynix launched a November 2026 recruitment campaign focused on high-bandwidth memory (HBM), high-bandwidth flash memory (HBF), and artificial intelligence research, seeking engineers with advanced semiconductor process experience, including TSMC 3nm expert…
+- [原文連結](https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html)
 
 ---
 
@@ -91,12 +91,21 @@
 
 ---
 
-### ⚖️ Microsoft, Google turn to Intel EMIB as CSPs seek alternatives to TSMC CoWoS
+### ⚖️ Samsung cuts executive promotions by 19%, favors chip division
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-11-24T03:15:02Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics cut annual executive promotions by nearly a fifth. However, its semiconductor division saw more promotions, rewarding engineers behind its high-bandwidth memory (HBM) business and foundry specialists responsible for securing orders and imp…
+- [原文連結](https://www.digitimes.com/news/a20261124VL212/samsung-hbm-development-business-sales.html)
+
+---
+
+### 🚀 Winbond, NCKU launch chip R&D center focused on AI, advanced packaging
 - **題材**: `半導體先進製程` | **重要性**: `68`
-- **來源**: Digitimes (2026-11-23T01:50:47Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Intel and Microsoft jointly announced on November 18, US time, that Microsoft will adopt Intel Foundry's embedded multi-die interconnect bridge (EMIB) advanced packaging technology for its custom Azure chips, becoming the first company to publicly confirm its…
-- [原文連結](https://www.digitimes.com/news/a20261123PD209/intel-microsoft-cowos-google-tsmc.html)
+- **來源**: Digitimes (2026-11-24T01:03:56Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Taiwanese memory chipmaker Winbond Electronics will invest NT$10 million (approx. US$303,000) a year in a joint research center with National Cheng Kung University (NCKU), focusing on AI-driven chip design, advanced packaging and next-generation semiconductor…
+- [原文連結](https://www.digitimes.com/news/a20261123PD233/packaging-winbond-talent-design-management.html)
 
 ---
 
@@ -127,21 +136,28 @@
 
 ---
 
-### ⚠️ Trump engineered a risky comeback for Jensen Huang
-- **題材**: `AI伺服器` | **重要性**: `63`
-- **來源**: The Verge (2026-11-23T22:34:20Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: After Nvidia's board accepted Jensen Huang's resignation as CEO, following reports that Huang had an affair with an alleged Chinese spy, President Donald Trump, too, appeared to submit to the new reality. Appearing on Stephen A. Smith's radio show shortly aft…
-- [原文連結](https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated)
+### ⚖️ Huawei, CXMT take aim at Korean rivals with new memory designs
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-11-25T08:32:31Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Huawei Technologies and ChangXin Memory Technologies (CXMT) are set to present new memory chip designs in February 2027 as they seek to compete with South Korean rivals in customized high-bandwidth memory (HBM) and advanced DRAM manufacturing.
+- [原文連結](https://www.digitimes.com/news/a20261125VL226/huawei-cxmt-dram-hbm-design.html)
 
 ---
 
-### ⚖️ Apple enters silicon photonics race with optical packaging hires for custom chips
-- **題材**: `光通訊與矽光子` | **重要性**: `63`
-- **來源**: Digitimes (2026-11-23T04:29:40Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Apple has stepped up recruitment for silicon photonics and optical packaging specialists, sparking speculation that the tech giant is accelerating plans to integrate the technology into its next-generation data center chips. As AI-driven data centers face mou…
-- [原文連結](https://www.digitimes.com/news/a20261123PD222/apple-photonics-silicon-packaging-chips.html)
+### ⚖️ Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: Blognone.com (2026-11-30T02:23:49Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว
+
+ 
+ Body
+
+ Microsoft Azure เปิดบริการให้เช่าใช้ VM ที่เป็น ซีพียู Azure Cobalt 200 ของไมโครซอฟท์เอง และมีประสิทธิภาพดีขึ้นจาก Cobalt 100 รุ่นก่อนถึง 50%
+
+Cobalt 200 พัฒนาอยู่บนสถาปัตยกรรม Arm…
+- [原文連結](https://www.blognone.com/node/152277)
 
 ---
 
@@ -151,17 +167,6 @@
 - **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: The International Energy Agency's Dr Fatih Birol say it is "impossible" to imagine the energy system will return to how it was pre-war.
 - [原文連結](https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo)
-
----
-
-### ⚖️ Chinese Data Center Tied to Alice Huang Found Using Nvidia's Powerful AI Chips
-- **題材**: `AI伺服器` | **重要性**: `60`
-- **來源**: Slashdot.org (2026-11-28T00:25:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Friday Nvidia's stock showed a 30.95% drop over the last month, and a 37% drop from its October 2nd high of $239.24. But it managed a 4.83% gain for the week — after some bad news hit Friday morning... 
-
-A Chinese data center with ties to Alice Huang (the sus…
-- [原文連結](https://hardware.slashdot.org/story/26/11/28/0022257/chinese-data-center-tied-to-alice-huang-found-using-nvidias-powerful-ai-chips)
 
 ---
 
