@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-01T11:30:25.627166+00:00
+> 更新時間：2026-12-01T16:51:30.309124+00:00
 
 ### 🚀 Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
