@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-02T11:23:39.627506+00:00
+> 更新時間：2026-12-02T18:00:16.500456+00:00
 
 ### 🚀 Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -7,6 +7,15 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Taiwan-based precision motion-control maker Hiwin Mikrosystem posted third-quarter 2026 revenue of NT$1.218 billion (approx. US$37 million), up 77% year-over-year, as it moves into co-packaged optics (CPO) testing, silicon photonics (SiPh), advanced packaging…
 - [原文連結](https://www.digitimes.com/news/a20261126PD202/hiwin-technologies-cpo-profit-revenue-2026-testing.html)
+
+---
+
+### ⚖️ TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives
+- **題材**: `半導體先進製程` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-01T16:30:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Taiwan Semiconductor Manufacturing Co. (TSMC) could capture 71.3% of global chip foundry revenue in 2027, according to a DIGITIMES forecast. Yet even as TSMC extends its lead in chip manufacturing, tight supplies of its Chip-on-Wafer-on-Substrate (CoWoS) adva…
+- [原文連結](https://www.digitimes.com/news/a20261201VL217/tsmc-taiwan-2027-packaging-chipmakers.html)
 
 ---
 
@@ -46,30 +55,12 @@
 
 ---
 
-### ⚖️ Samsung's average HBM price could jump 150% in 2027
-- **題材**: `HBM記憶體` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-01T04:37:32Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Samsung Electronics has completed pricing negotiations for its 2027 HBM4 supply, South Korea's KB Securities said on December 1, reiterating its forecast that the company's average selling price (ASP) for high-bandwidth memory (HBM) will rise about 150% year-…
-- [原文連結](https://www.digitimes.com/news/a20261201VL212/samsung-hbm-hbm4-price-2027.html)
-
----
-
 ### ⚖️ Bigger chips, bigger bets: Ibiden's JPY2 trillion ambition raises the stakes in Asia's AI substrate race
 - **題材**: `HBM記憶體` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-01T03:19:26Z)
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: The race toward leading-edge semiconductor manufacturing has long been centered on advanced wafer fabrication, high-bandwidth memory (HBM), and advanced packaging — technologies the industry has traditionally regarded as among the most sophisticated.
 - [原文連結](https://www.digitimes.com/news/a20261130VL212/substrate-manufacturing-ibiden-asia-chips.html)
-
----
-
-### 🚀 China's memory giants have a record year as Huawei ships HBM without a named source
-- **題材**: `HBM記憶體` | **重要性**: `72`
-- **來源**: Tom's Hardware UK (2026-11-25T13:00:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: China's memory output comes from CXMT and YMTC, a few smaller fabs, and Chinese Samsung and SK hynix plants, but no Chinese maker has HBM in volume yet.
-- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache)
 
 ---
 
@@ -127,6 +118,15 @@
 
 ---
 
+### 🚀 China's memory giants have a record year as Huawei ships HBM without a named source
+- **題材**: `HBM記憶體` | **重要性**: `67`
+- **來源**: Tom's Hardware UK (2026-11-25T13:00:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: China's memory output comes from CXMT and YMTC, a few smaller fabs, and Chinese Samsung and SK hynix plants, but no Chinese maker has HBM in volume yet.
+- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache)
+
+---
+
 ### ⚠️ Toy Prices Are Rising Faster Than Inflation. What Gives?
 - **題材**: `總體風險` | **重要性**: `65`
 - **來源**: CNET (2026-12-01T00:28:49Z)
@@ -142,15 +142,6 @@
 - **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: American consumers helped foot the bill for President Donald Trump’s tariffs as retailers passed higher import costs on through price increases. Now the refunds are flowing back, and they are showing up in retailers’ profits rather than in shoppers’ bank acco…
 - [原文連結](https://finance.yahoo.com/economy/policy/articles/shoppers-helped-pay-trump-tariffs-083100398.html)
-
----
-
-### ⚠️ U.S. proposes new tariffs of up to 20% on China, the EU and 12 other nations
-- **題材**: `總體風險` | **重要性**: `65`
-- **來源**: Yahoo Entertainment (2026-11-25T13:18:02Z)
-- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: The Trump administration proposed new tariffs of up to 20% on China, the European Union, and 12 other major US trading partners to take effect next year, following an 8-month investigation into excess manufacturing capacity.The duties could be a shock to the …
-- [原文連結](https://finance.yahoo.com/markets/article/us-announces-new-tariffs-of-up-to-20-on-china-the-eu-and-12-other-nations-131802359.html)
 
 ---
 
@@ -178,6 +169,22 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: TSMC filed a Jobs, Energy, Technology and Innovation (JETI) application with the Texas Comptroller on November 23rd for a proposed $22.6 billion advanced semiconductor campus on more than 3,200 acres in Brazos County near College Station. This is only a few m…
 - [原文連結](https://www.nextbigfuture.com/2026/11/tsmc-moves-ahead-on-a-22-6-billion-texas-semiconductor-campus.html)
+
+---
+
+### ⚖️ Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: Blognone.com (2026-11-30T02:23:49Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว
+
+ 
+ Body
+
+ Microsoft Azure เปิดบริการให้เช่าใช้ VM ที่เป็น ซีพียู Azure Cobalt 200 ของไมโครซอฟท์เอง และมีประสิทธิภาพดีขึ้นจาก Cobalt 100 รุ่นก่อนถึง 50%
+
+Cobalt 200 พัฒนาอยู่บนสถาปัตยกรรม Arm…
+- [原文連結](https://www.blognone.com/node/152277)
 
 ---
 

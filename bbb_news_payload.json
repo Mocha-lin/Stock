@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-02T11:23:39.627506+00:00",
+  "generated_at": "2026-12-02T18:00:16.500456+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 72,
@@ -42,6 +42,44 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "dd01e98f1fad9022",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
+      "summary": "Taiwan Semiconductor Manufacturing Co. (TSMC) could capture 71.3% of global chip foundry revenue in 2027, according to a DIGITIMES forecast. Yet even as TSMC extends its lead in chip manufacturing, tight supplies of its Chip-on-Wafer-on-Substrate (CoWoS) adva…",
+      "original_title": "TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
+      "url": "https://www.digitimes.com/news/a20261201VL217/tsmc-taiwan-2027-packaging-chipmakers.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-01T16:30:00Z",
+      "importance": 78,
+      "impact": "neutral",
+      "timeframe": "short_to_mid_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "fdb75edf77602f64",
@@ -196,41 +234,6 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
-      "id": "615adc911805a5a9",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Samsung's average HBM price could jump 150% in 2027",
-      "summary": "Samsung Electronics has completed pricing negotiations for its 2027 HBM4 supply, South Korea's KB Securities said on December 1, reiterating its forecast that the company's average selling price (ASP) for high-bandwidth memory (HBM) will rise about 150% year-…",
-      "original_title": "Samsung's average HBM price could jump 150% in 2027",
-      "url": "https://www.digitimes.com/news/a20261201VL212/samsung-hbm-hbm4-price-2027.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-01T04:37:32Z",
-      "importance": 73,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
       "id": "ca9ce39bcbfb05d5",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -264,41 +267,6 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "228ca3775ba6b64a",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "China's memory giants have a record year as Huawei ships HBM without a named source",
-      "summary": "China's memory output comes from CXMT and YMTC, a few smaller fabs, and Chinese Samsung and SK hynix plants, but no Chinese maker has HBM in volume yet.",
-      "original_title": "China's memory giants have a record year as Huawei ships HBM without a named source",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache",
-      "source": "Tom's Hardware UK",
-      "domain": "tomshardware.com",
-      "published_at": "2026-11-25T13:00:00Z",
-      "importance": 72,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "625d783f4145af83",
@@ -526,6 +494,41 @@
       "reason": "屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "228ca3775ba6b64a",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "China's memory giants have a record year as Huawei ships HBM without a named source",
+      "summary": "China's memory output comes from CXMT and YMTC, a few smaller fabs, and Chinese Samsung and SK hynix plants, but no Chinese maker has HBM in volume yet.",
+      "original_title": "China's memory giants have a record year as Huawei ships HBM without a named source",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache",
+      "source": "Tom's Hardware UK",
+      "domain": "tomshardware.com",
+      "published_at": "2026-11-25T13:00:00Z",
+      "importance": 67,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "0519eca74ddb3237",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -600,44 +603,6 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "bb0dc9db45a113b1",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "U.S. proposes new tariffs of up to 20% on China, the EU and 12 other nations",
-      "summary": "The Trump administration proposed new tariffs of up to 20% on China, the European Union, and 12 other major US trading partners to take effect next year, following an 8-month investigation into excess manufacturing capacity.The duties could be a shock to the …",
-      "original_title": "U.S. proposes new tariffs of up to 20% on China, the EU and 12 other nations",
-      "url": "https://finance.yahoo.com/markets/article/us-announces-new-tariffs-of-up-to-20-on-china-the-eu-and-12-other-nations-131802359.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-11-25T13:18:02Z",
-      "importance": 65,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "b66aad0924f3779c",
@@ -789,17 +754,55 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "bd18fa4d42617dab",
+      "id": "bb0dc9db45a113b1",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "U.S. proposes new tariffs of up to 20% on China, the EU and 12 other nations",
+      "summary": "The Trump administration proposed new tariffs of up to 20% on China, the European Union, and 12 other major US trading partners to take effect next year, following an 8-month investigation into excess manufacturing capacity.The duties could be a shock to the …",
+      "original_title": "U.S. proposes new tariffs of up to 20% on China, the EU and 12 other nations",
+      "url": "https://finance.yahoo.com/markets/article/us-announces-new-tariffs-of-up-to-20-on-china-the-eu-and-12-other-nations-131802359.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-11-25T13:18:02Z",
+      "importance": 60,
+      "impact": "negative",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "128b4474c0dba01e",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "AI伺服器",
-      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in s…",
-      "original_title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+      "title": "Xbox finds a way forward for its Blade game and Arkane",
+      "summary": "Microsoft is close to finalizing a deal to divest Arkane Lyon, the development studio behind the Dishonored games and the upcoming Blade title. Sources familiar with Xbox's plans tell me that Microsoft's gaming arm has weighed up several options for the Frenc…",
+      "original_title": "Xbox finds a way forward for its Blade game and Arkane",
+      "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
       "source": "The Verge",
       "domain": "theverge.com",
-      "published_at": "2026-11-25T17:44:57Z",
+      "published_at": "2026-12-01T15:51:54Z",
       "importance": 58,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -912,6 +915,79 @@
       "domain": "tomshardware.com",
       "published_at": "2026-11-26T13:00:00Z",
       "importance": 57,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "791e9f69ef257353",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "美光在韩招聘HBM研发人员，挖角三星、SK海力士",
+      "summary": "美国存储芯片厂商美光科技已经开始在首尔招聘高带宽内存（HBM）方向核心研发人员。美光韩国子公司以往主要从事销售与客户支持，此次直接招聘设计、验证工程师，且人员向美国总部汇报，这一不同寻常的举措被视作直接瞄准三星电子与SK海力士。美光在首尔放出3个HBM关键岗位：HBM首席设计架构师、HBM信号与电源完整性（SIPI）高级工程师、静电放电（ESD）与闩锁资深工程师。其中HBM首席设计架构师，负责下一代HBM先进架构研究，以及DRAM核心数字、模拟电路设计。（新浪财经）",
+      "original_title": "美光在韩招聘HBM研发人员，挖角三星、SK海力士",
+      "url": "https://36kr.com/newsflashes/4093644830491394?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-01T12:30:51Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "1b6ecdd854ddc0ad",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "iPhone 18e Could Feature Dynamic Island",
+      "summary": "Apple's next entry-level iPhone could finally lose its notch, with newly shared photos of an iPhone 18e dummy pointing to the addition of the Dynamic Island.\n\n\n\n\n\nLeaker Sonny Dickson today shared an image of the front and rear of iPhone 18e dummy models on X…",
+      "original_title": "iPhone 18e Could Feature Dynamic Island",
+      "url": "https://www.macrumors.com/2026/12/01/iphone-18e-could-feature-dynamic-island/",
+      "source": "MacRumors",
+      "domain": "macrumors.com",
+      "published_at": "2026-12-01T11:47:57Z",
+      "importance": 55,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -1177,44 +1253,6 @@
       "source": "Joshuawolk.com",
       "domain": "joshuawolk.com",
       "published_at": "2026-11-29T23:39:37Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "95a988636b444a0e",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Jensen Huang's Nvidia comeback tour takes him to a hostile Congress",
-      "summary": "(Bloomberg) -- After a warm welcome from many Nvidia Corp. employees last week, reinstated Chief Executive Officer Jensen Huang now faces a more demanding audience: members of Congress concerned about Chinese espionage and chip smuggling. Most Read from Bloom…",
-      "original_title": "Jensen Huang's Nvidia comeback tour takes him to a hostile Congress",
-      "url": "https://finance.yahoo.com/technology/ai/articles/huang-nvidia-comeback-tour-takes-180000116.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-11-29T18:00:00Z",
       "importance": 55,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -1610,29 +1648,32 @@
       "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "6f321ecc42f0d581",
+      "id": "bd18fa4d42617dab",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Stocks tumble as tech sell-off resumes; Nvidia falls 7%",
-      "summary": "The downswing marked the latest turn in a volatile stretch of trading.",
-      "original_title": "Stocks tumble as tech sell-off resumes; Nvidia falls 7%",
-      "url": "https://abcnews.com/Business/stocks-tumble-tech-sell-off-resumes-nvidia-falls/story?id=138442070",
-      "source": "Abcnews.com",
-      "domain": "abcnews.com",
-      "published_at": "2026-11-25T15:52:55Z",
-      "importance": 55,
-      "impact": "positive",
+      "theme": "AI伺服器",
+      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
+      "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in s…",
+      "original_title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
+      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "published_at": "2026-11-25T17:44:57Z",
+      "importance": 53,
+      "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "HBM",
-        "記憶體"
+        "AI",
+        "伺服器",
+        "資料中心"
       ],
       "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
       ],
       "related_models": [
         "003",
@@ -1642,7 +1683,45 @@
         "009",
         "010"
       ],
-      "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "95a988636b444a0e",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Jensen Huang's Nvidia comeback tour takes him to a hostile Congress",
+      "summary": "(Bloomberg) -- After a warm welcome from many Nvidia Corp. employees last week, reinstated Chief Executive Officer Jensen Huang now faces a more demanding audience: members of Congress concerned about Chinese espionage and chip smuggling. Most Read from Bloom…",
+      "original_title": "Jensen Huang's Nvidia comeback tour takes him to a hostile Congress",
+      "url": "https://finance.yahoo.com/technology/ai/articles/huang-nvidia-comeback-tour-takes-180000116.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-11-29T18:00:00Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "6241e7381482b52c",
@@ -1757,44 +1836,6 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "c0675e38f629ec09",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
-      "summary": "Voters will decide on Saturday whether to scrap the country's 'nuclear-free homeland' policy.",
-      "original_title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
-      "url": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai",
-      "source": "Al Jazeera English",
-      "domain": "aljazeera.com",
-      "published_at": "2026-11-27T23:09:04Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "7a09e63321a7d80b",
@@ -2060,44 +2101,6 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "28675bb7289e4c85",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "TSMC A14 1.4nm sẵn sàng cho thiết kế chip: Boost Cells hứa hẹn +14% hiệu năng so với N2P",
-      "summary": "TSMC vừa công bố tại sự kiện 2026 Europe OIP Ecosystem Workshop diễn ra trong tuần này rằng tiến trình chế tạo A14 (1.4nm) đã sẵn sàng cho các dự án thiết kế chip của khách hàng, cùng bộ process design kit (PDK) phiên bản 0.9.",
-      "original_title": "TSMC A14 1.4nm sẵn sàng cho thiết kế chip: Boost Cells hứa hẹn +14% hiệu năng so với N2P",
-      "url": "https://tinhte.vn/thread/tsmc-a14-1-4nm-san-sang-cho-thiet-ke-chip-boost-cells-hua-hen-14-hieu-nang-so-voi-n2p.4196030/",
-      "source": "Tinhte.vn",
-      "domain": "tinhte.vn",
-      "published_at": "2026-11-26T20:31:59Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "56455a85052ae9f8",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2288,44 +2291,6 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "9acd23d416916dbc",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "SpaceX被曝下调Blackwell芯片租金最高约35%，并低价转租Anthropic退还的H200芯片",
-      "summary": "半导体研究机构SemiAnalysis本周在发给机构客户的报告中披露了两项变化：一是SpaceX下调了英伟达Blackwell GPU小规模集群的租金，二是AI大模型公司Anthropic决定不再续租SpaceX的一批H200。SemiAnalysis在报告中称，SpaceX已将小规模Blackwell集群的租金，从每块GPU每小时约15至15.5美元下调至10至12美元，降幅在20%至35%之间，与其给Anthropic、谷歌等大客户的大批量价格基本持平。（财联社）",
-      "original_title": "SpaceX被曝下调Blackwell芯片租金最高约35%，并低价转租Anthropic退还的H200芯片",
-      "url": "https://36kr.com/newsflashes/4085801660656260?f=rss",
-      "source": "36kr.com",
-      "domain": "36kr.com",
-      "published_at": "2026-11-25T23:44:14Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "b3daaf04b753272d",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2361,146 +2326,29 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "1d0cba0175130f71",
+      "id": "6f321ecc42f0d581",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Stocks sink on hot inflation and new Trump tariffs as AI chip rout continues",
-      "summary": "US stocks fell on Wednesday as chip stocks extended their sell-off, the Trump administration announced new 20% tariffs, and the PCE index showed price increases picked up in October.The Dow Jones Industrial Average (^DJI) dropped 1.5%, while the S&P 500 (^GSP…",
-      "original_title": "Stocks sink on hot inflation and new Trump tariffs as AI chip rout continues",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-11-25T14:32:57Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "919ebb4d850f7d01",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Inflation remains high despite retreating gas prices, highlighting challenges for the Fed",
-      "summary": "The Federal Reserve's preferred inflation gauge showed prices heated up more than expected in October, all but guaranteeing the central bank will raise interest rates next month with the prospect of further hikes in the first quarter. The core Personal Consum…",
-      "original_title": "Inflation remains high despite retreating gas prices, highlighting challenges for the Fed",
-      "url": "https://finance.yahoo.com/economy/policy/article/feds-favored-inflation-gauge-heats-up-solidifying-a-rate-hike-in-december-with-more-likely-next-year-135510084.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-11-25T13:55:10Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "26eef7ac59c18865",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Inflation remains high despite retreating gas prices, highlighting challenges for the Fed",
-      "summary": "The Federal Reserve's preferred inflation gauge showed prices heated up more than expected in October, all but guaranteeing the central bank will raise interest rates next month, with the prospect of further hikes in the first quarter. The \"core\" Personal Con…",
-      "original_title": "Inflation remains high despite retreating gas prices, highlighting challenges for the Fed",
-      "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-heats-up-solidifying-a-fed-rate-hike-in-december-with-more-likely-next-year-143016844.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-11-25T13:55:10Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "de64ff307a99121d",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
-      "summary": "The Fed will issue a decision on interest rates early next month.",
-      "original_title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
-      "url": "https://abcnews.com/Business/inflation-report-provide-feds-preferred-gauge-prices-ahead/story?id=138410424",
+      "theme": "HBM記憶體",
+      "title": "Stocks tumble as tech sell-off resumes; Nvidia falls 7%",
+      "summary": "The downswing marked the latest turn in a volatile stretch of trading.",
+      "original_title": "Stocks tumble as tech sell-off resumes; Nvidia falls 7%",
+      "url": "https://abcnews.com/Business/stocks-tumble-tech-sell-off-resumes-nvidia-falls/story?id=138442070",
       "source": "Abcnews.com",
       "domain": "abcnews.com",
-      "published_at": "2026-11-25T13:34:08Z",
+      "published_at": "2026-11-25T15:52:55Z",
       "importance": 50,
-      "impact": "neutral",
+      "impact": "positive",
       "timeframe": "short_term",
       "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
+        "HBM",
+        "記憶體"
       ],
       "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
       ],
       "related_models": [
         "003",
@@ -2510,45 +2358,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "8a6f58a09c2497d8",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Oil prices rise after alleged Houthi attack on Saudi refinery",
-      "summary": "By Anna Hirtenstein LONDON, Nov 25 (Reuters) - Crude oil prices rose on Wednesday after Yemen's Houthis said they had attacked Saudi Arabia's largest oil refinery, as traders weighed concerns about supply disruptions in the Middle East ‌against the prospect o…",
-      "original_title": "Oil prices rise after alleged Houthi attack on Saudi refinery",
-      "url": "https://finance.yahoo.com/energy/articles/oil-prices-fall-supply-glut-015829699.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-11-25T13:02:57Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "230ff858d1f220a9",
@@ -2587,6 +2397,196 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "1d0cba0175130f71",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Stocks sink on hot inflation and new Trump tariffs as AI chip rout continues",
+      "summary": "US stocks fell on Wednesday as chip stocks extended their sell-off, the Trump administration announced new 20% tariffs, and the PCE index showed price increases picked up in October.The Dow Jones Industrial Average (^DJI) dropped 1.5%, while the S&P 500 (^GSP…",
+      "original_title": "Stocks sink on hot inflation and new Trump tariffs as AI chip rout continues",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-11-25T14:32:57Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+    },
+    {
+      "id": "919ebb4d850f7d01",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Inflation remains high despite retreating gas prices, highlighting challenges for the Fed",
+      "summary": "The Federal Reserve's preferred inflation gauge showed prices heated up more than expected in October, all but guaranteeing the central bank will raise interest rates next month with the prospect of further hikes in the first quarter. The core Personal Consum…",
+      "original_title": "Inflation remains high despite retreating gas prices, highlighting challenges for the Fed",
+      "url": "https://finance.yahoo.com/economy/policy/article/feds-favored-inflation-gauge-heats-up-solidifying-a-rate-hike-in-december-with-more-likely-next-year-135510084.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-11-25T13:55:10Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+    },
+    {
+      "id": "26eef7ac59c18865",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Inflation remains high despite retreating gas prices, highlighting challenges for the Fed",
+      "summary": "The Federal Reserve's preferred inflation gauge showed prices heated up more than expected in October, all but guaranteeing the central bank will raise interest rates next month, with the prospect of further hikes in the first quarter. The \"core\" Personal Con…",
+      "original_title": "Inflation remains high despite retreating gas prices, highlighting challenges for the Fed",
+      "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-heats-up-solidifying-a-fed-rate-hike-in-december-with-more-likely-next-year-143016844.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-11-25T13:55:10Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+    },
+    {
+      "id": "de64ff307a99121d",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
+      "summary": "The Fed will issue a decision on interest rates early next month.",
+      "original_title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike",
+      "url": "https://abcnews.com/Business/inflation-report-provide-feds-preferred-gauge-prices-ahead/story?id=138410424",
+      "source": "Abcnews.com",
+      "domain": "abcnews.com",
+      "published_at": "2026-11-25T13:34:08Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+    },
+    {
+      "id": "8a6f58a09c2497d8",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Oil prices rise after alleged Houthi attack on Saudi refinery",
+      "summary": "By Anna Hirtenstein LONDON, Nov 25 (Reuters) - Crude oil prices rose on Wednesday after Yemen's Houthis said they had attacked Saudi Arabia's largest oil refinery, as traders weighed concerns about supply disruptions in the Middle East ‌against the prospect o…",
+      "original_title": "Oil prices rise after alleged Houthi attack on Saudi refinery",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-fall-supply-glut-015829699.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-11-25T13:02:57Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "b42178c158c2dbf9",
