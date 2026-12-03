@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-03T15:21:31.758589+00:00
+> 更新時間：2026-12-03T21:59:10.252817+00:00
 
 ### 🚀 Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -19,15 +19,6 @@
 
 ---
 
-### ⚖️ Fujifilm targets mass production of advanced packaging materials by year-end 2027
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-02T09:12:18Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Fujifilm held a completion and opening ceremony on December 1 for the new plant of its subsidiary Fujifilm Electronic Materials Taiwan in Hukou, Hsinchu, with mass production expected to begin as early as the end of 2027. To meet demand from advanced semicond…
-- [原文連結](https://www.digitimes.com/news/a20261202PD230/fujifilm-advanced-packaging-plant-production-taiwan-2027.html)
-
----
-
 ### ⚖️ TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives
 - **題材**: `半導體先進製程` | **重要性**: `78`
 - **來源**: Digitimes (2026-12-01T16:30:00Z)
@@ -37,30 +28,12 @@
 
 ---
 
-### ⚖️ Chitose Technology Frontier to open in 2029, linking Rapidus, High-NA EUV, and advanced packaging
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-01T06:53:58Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Japan's semiconductor revival is expanding beyond investment in individual fabs to integrate advanced processes, advanced packaging, lithography, research institutions and talent supply chains. Ryuichi Yokota, mayor of Chitose, Hokkaido, outlined the "Chitose…
-- [原文連結](https://www.digitimes.com/news/a20261201PD222/packaging-high-na-euv-rapidus-manufacturing-investment.html)
-
----
-
 ### ⚖️ Chitose builds semiconductor hub around Rapidus, woos Taiwan's supply chain
 - **題材**: `半導體先進製程` | **重要性**: `78`
 - **來源**: Digitimes (2026-12-01T04:26:38Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Japan's Chitose, Hokkaido, is accelerating development of a semiconductor industry cluster centered on Rapidus and is seeking investment from Taiwan's supply chain. As the semiconductor industry advances toward 2nm process technology and advanced packaging, t…
 - [原文連結](https://www.digitimes.com/news/a20261201PD212/rapidus-investment-development-taiwan-supply-chain-industrial.html)
-
----
-
-### 🚀 Semtek eyes advanced packaging cleaning boom ahead of December 1 ESB debut
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-01T03:05:12Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: With over 20 years of expertise in semiconductor wet-cleaning processes, Semtek has established a proven mass-production track record in advanced packaging flux cleaning and front-opening unified pod (FOUP) cleaning through long-term joint development with le…
-- [原文連結](https://www.digitimes.com/news/a20261130PD232/packaging-revenue-capacity-demand-2026.html)
 
 ---
 
@@ -118,6 +91,15 @@
 
 ---
 
+### ⚠️ Cheap PCs are getting squeezed out of the market
+- **題材**: `HBM記憶體` | **重要性**: `65`
+- **來源**: Windows Central (2026-12-02T19:31:59Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: IDC expects global PC shipments to fall from 255 million in 2026 to 227 million in 2027, a decline of 11.2%, as soaring memory costs squeeze manufacturers and hollow out the affordable end of the market. The firm doesn’t expect supply relief before the second…
+- [原文連結](https://www.windowscentral.com/hardware/idc-analyst-forecast-global-pc-sales-2027-2028)
+
+---
+
 ### ⚠️ Toy Prices Are Rising Faster Than Inflation. What Gives?
 - **題材**: `總體風險` | **重要性**: `65`
 - **來源**: CNET (2026-12-01T00:28:49Z)
@@ -172,12 +154,30 @@
 
 ---
 
+### 🚀 Snapdragon X3's 2nm jump might be why it's rumored to be running hot
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: Windows Central (2026-12-02T15:39:34Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: An anonymous tip suggests that Qualcomm's next-gen Snapdragon X3 PC chips are experiencing thermal issues as they move from a 3nm process to 2nm. The good news? There's a lot of time left to fix problems before launch.
+- [原文連結](https://www.windowscentral.com/hardware/qualcomm/qualcomm-snapdragon-x3-2nm-kydal-thermal-issues)
+
+---
+
 ### ⚖️ Wafer-scale III–V-on-silicon nitride quantum photonic platform
 - **題材**: `光通訊與矽光子` | **重要性**: `60`
 - **來源**: Nature.com (2026-12-02T00:00:00Z)
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: A wafer-scale III–V-on-SiN quantum photonic platform that integrates III–V materials with foundry-fabricated ultralow-optical-loss SiN circuits addresses longstanding challenges to realizing wafer-scale fabrication, low interlayer coupling loss, and high nonl…
 - [原文連結](https://www.nature.com/articles/s41586-026-11355-0)
+
+---
+
+### 🚀 "I Expect You A**holes To Be A Little Bit Nicer To Me": MAGA Is NOT Happy About This Look At How Donald Trump's Economy Is Doing...
+- **題材**: `總體風險` | **重要性**: `60`
+- **來源**: Buzzfeed (2026-12-01T18:02:13Z)
+- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: I’m keeping track of Trump’s economy right here. Every month. Enjoy!View Entire Post ›
+- [原文連結](https://www.buzzfeed.com/alexalisitza/tracking-trump-economy-november-2026)
 
 ---
 
