@@ -1,14 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-03T21:59:10.252817+00:00
-
-### 🚀 Hiwin Mikrosystem's 3Q26 revenue jumps 77% as CPO test orders extend visibility to mid-2027
-- **題材**: `光通訊與矽光子` | **重要性**: `83`
-- **來源**: Digitimes (2026-11-26T22:32:19Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Taiwan-based precision motion-control maker Hiwin Mikrosystem posted third-quarter 2026 revenue of NT$1.218 billion (approx. US$37 million), up 77% year-over-year, as it moves into co-packaged optics (CPO) testing, silicon photonics (SiPh), advanced packaging…
-- [原文連結](https://www.digitimes.com/news/a20261126PD202/hiwin-technologies-cpo-profit-revenue-2026-testing.html)
-
----
+> 更新時間：2026-12-04T01:37:02.055001+00:00
 
 ### 🚀 SK Hynix readies PCIe 6.0 SSDs for 2027
 - **題材**: `HBM記憶體` | **重要性**: `78`
@@ -16,6 +7,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: SK Hynix is preparing to produce PCIe 6.0 enterprise solid-state drives (SSDs) as rivals Samsung Electronics and Micron move to capture growing demand for AI storage. Mass production is expected to begin in the second half of 2027, South Korea's The Elec repo…
 - [原文連結](https://www.digitimes.com/news/a20261202VL228/sk-hynix-pcie-2027-ssd-production.html)
+
+---
+
+### ⚖️ Fujifilm targets mass production of advanced packaging materials by year-end 2027
+- **題材**: `半導體先進製程` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-02T09:12:18Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Fujifilm held a completion and opening ceremony on December 1 for the new plant of its subsidiary Fujifilm Electronic Materials Taiwan in Hukou, Hsinchu, with mass production expected to begin as early as the end of 2027. To meet demand from advanced semicond…
+- [原文連結](https://www.digitimes.com/news/a20261202PD230/fujifilm-advanced-packaging-plant-production-taiwan-2027.html)
 
 ---
 
@@ -37,6 +37,15 @@
 
 ---
 
+### 🚀 Semtek eyes advanced packaging cleaning boom ahead of December 1 ESB debut
+- **題材**: `半導體先進製程` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-01T03:05:12Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: With over 20 years of expertise in semiconductor wet-cleaning processes, Semtek has established a proven mass-production track record in advanced packaging flux cleaning and front-opening unified pod (FOUP) cleaning through long-term joint development with le…
+- [原文連結](https://www.digitimes.com/news/a20261130PD232/packaging-revenue-capacity-demand-2026.html)
+
+---
+
 ### ⚖️ Samsung's average HBM price could jump 150% in 2027
 - **題材**: `HBM記憶體` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-01T04:37:32Z)
@@ -55,12 +64,30 @@
 
 ---
 
+### ⚖️ Custom HBM base dies — MediaTek, Marvell, and Broadcom's push to take memory design from Samsung, SK Hynix
+- **題材**: `HBM記憶體` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-01T02:51:07Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: MediaTek, Marvell, and Broadcom are quietly building up memory technology as they compete for application-specific integrated circuit (ASIC) business. IC design industry sources say customers are now asking for an "ASIC memory architecture."
+- [原文連結](https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html)
+
+---
+
 ### ⚖️ Weekly news roundup: Memory giants strike multi-year deals; Intel 18A hits 70% yield
 - **題材**: `半導體先進製程` | **重要性**: `73`
 - **來源**: Digitimes (2026-11-30T02:20:40Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: This week's coverage (November 23 to November 29) highlights how AI-driven demand is encouraging memory makers and customers to sign multi-year agreements, deposits, and capacity commitments; Intel reported improved 18A yields and outlined its 14A roadmap, wh…
 - [原文連結](https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html)
+
+---
+
+### ⚖️ Alpha Networks to ship 1.6T switches in small volumes in December
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
+- **來源**: Digitimes (2026-11-28T07:18:30Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Alpha Networks plans to begin small-volume shipments of its 1.6T switch products in December 2026 and is targeting large data center customers to expand shipments in 2027. The networking equipment maker is also in active discussions with several large data ce…
+- [原文連結](https://www.digitimes.com/news/a20261127PD205/alpha-networks-shipments-2026-revenue-data-center.html)
 
 ---
 
@@ -91,21 +118,21 @@
 
 ---
 
+### ⚖️ Analysis: optical makers face 2027 CPO test as FAU and EBO mass production looms
+- **題材**: `光通訊與矽光子` | **重要性**: `68`
+- **來源**: Digitimes (2026-11-27T06:58:46Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: As Largan Precision, Genius Electronic Optical (GSEO), and Kinko Optical hold back-to-back investor conferences, the industry spotlight has shifted beyond smartphone camera specifications to a more consequential question: How far have optical lens makers adva…
+- [原文連結](https://www.digitimes.com/news/a20261126PD221/cpo-largan-precision-gseo-production-2027.html)
+
+---
+
 ### ⚠️ Cheap PCs are getting squeezed out of the market
 - **題材**: `HBM記憶體` | **重要性**: `65`
 - **來源**: Windows Central (2026-12-02T19:31:59Z)
 - **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: IDC expects global PC shipments to fall from 255 million in 2026 to 227 million in 2027, a decline of 11.2%, as soaring memory costs squeeze manufacturers and hollow out the affordable end of the market. The firm doesn’t expect supply relief before the second…
 - [原文連結](https://www.windowscentral.com/hardware/idc-analyst-forecast-global-pc-sales-2027-2028)
-
----
-
-### ⚠️ Toy Prices Are Rising Faster Than Inflation. What Gives?
-- **題材**: `總體風險` | **重要性**: `65`
-- **來源**: CNET (2026-12-01T00:28:49Z)
-- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Government data shows the steepest toy price climb in 50 years, linked to oil prices, tariffs and component shortages.
-- [原文連結](https://www.cnet.com/news/rising-toy-prices-inflation-us-iran-war-oil/)
 
 ---
 
@@ -127,6 +154,15 @@
 
 ---
 
+### ⚖️ Samsung, SK Hynix pursue different DRAM designs
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-11-28T07:19:27Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics and SK Hynix are pursuing different approaches to increasing DRAM density as the capacitors used to store data become harder to shrink. Samsung is developing vertically stacked memory cells, while SK Hynix is testing a design that eliminat…
+- [原文連結](https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html)
+
+---
+
 ### ⚖️ Samsung revamps memory R&D in custom HBM push
 - **題材**: `HBM記憶體` | **重要性**: `63`
 - **來源**: Digitimes (2026-11-27T02:23:43Z)
@@ -136,48 +172,12 @@
 
 ---
 
-### ⚖️ SK Hynix seeks TSMC 3nm expertise as Micron steps up hiring
-- **題材**: `半導體先進製程` | **重要性**: `63`
-- **來源**: Digitimes (2026-11-26T09:58:19Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: SK Hynix is seeking engineers with experience in TSMC's 3nm process to develop customized high-bandwidth memory (HBM), while US rival Micron Technology is stepping up recruitment in South Korea to support its Asian expansion.
-- [原文連結](https://www.digitimes.com/news/a20261126VL224/sk-hynix-tsmc-micron-3nm-hbm.html)
-
----
-
-### ⚠️ Micron, Samsung, SK Hynix strike multiyear memory deals
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-11-26T07:57:31Z)
+### ⚠️ Analysts Suggest RAM Prices Might Start to Drop in a Year or So, but What About Devices?
+- **題材**: `HBM記憶體` | **重要性**: `60`
+- **來源**: CNET (2026-12-02T23:01:42Z)
 - **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: The world's three largest memory chipmakers are securing multiyear supply agreements as shortages driven by AI demand push customers to commit cash years before chips are delivered.
-- [原文連結](https://www.digitimes.com/news/a20261126VL222/sk-hynix-micron-chipmakers-demand-chips.html)
-
----
-
-### 🚀 Snapdragon X3's 2nm jump might be why it's rumored to be running hot
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: Windows Central (2026-12-02T15:39:34Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: An anonymous tip suggests that Qualcomm's next-gen Snapdragon X3 PC chips are experiencing thermal issues as they move from a 3nm process to 2nm. The good news? There's a lot of time left to fix problems before launch.
-- [原文連結](https://www.windowscentral.com/hardware/qualcomm/qualcomm-snapdragon-x3-2nm-kydal-thermal-issues)
-
----
-
-### ⚖️ Wafer-scale III–V-on-silicon nitride quantum photonic platform
-- **題材**: `光通訊與矽光子` | **重要性**: `60`
-- **來源**: Nature.com (2026-12-02T00:00:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: A wafer-scale III–V-on-SiN quantum photonic platform that integrates III–V materials with foundry-fabricated ultralow-optical-loss SiN circuits addresses longstanding challenges to realizing wafer-scale fabrication, low interlayer coupling loss, and high nonl…
-- [原文連結](https://www.nature.com/articles/s41586-026-11355-0)
-
----
-
-### 🚀 "I Expect You A**holes To Be A Little Bit Nicer To Me": MAGA Is NOT Happy About This Look At How Donald Trump's Economy Is Doing...
-- **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Buzzfeed (2026-12-01T18:02:13Z)
-- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: I’m keeping track of Trump’s economy right here. Every month. Enjoy!View Entire Post ›
-- [原文連結](https://www.buzzfeed.com/alexalisitza/tracking-trump-economy-november-2026)
+- **摘要**: Even if component prices start to come down in 2028, those savings won’t necessarily make their way to consumers.
+- [原文連結](https://www.cnet.com/tech/computing/ram-memory-prices-decline-2028/)
 
 ---
 
