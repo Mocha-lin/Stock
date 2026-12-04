@@ -1,5 +1,14 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-04T09:02:55.136387+00:00
+> 更新時間：2026-12-04T11:26:36.893693+00:00
+
+### ⚖️ Samsung, SK Hynix and Micron bet on long-term deals to protect profits
+- **題材**: `HBM記憶體` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-03T09:10:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Samsung Electronics, SK Hynix and Micron Technology are using strong AI demand to secure multiyear supply agreements with price protections and customer financial commitments, seeking to reduce the earnings volatility that has long plagued the memory chip ind…
+- [原文連結](https://www.digitimes.com/news/a20261203VL228/samsung-sk-hynix-micron-price-demand.html)
+
+---
 
 ### 🚀 SK Hynix readies PCIe 6.0 SSDs for 2027
 - **題材**: `HBM記憶體` | **重要性**: `78`
@@ -34,15 +43,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Japan's Chitose, Hokkaido, is accelerating development of a semiconductor industry cluster centered on Rapidus and is seeking investment from Taiwan's supply chain. As the semiconductor industry advances toward 2nm process technology and advanced packaging, t…
 - [原文連結](https://www.digitimes.com/news/a20261201PD212/rapidus-investment-development-taiwan-supply-chain-industrial.html)
-
----
-
-### 🚀 Semtek eyes advanced packaging cleaning boom ahead of December 1 ESB debut
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-01T03:05:12Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: With over 20 years of expertise in semiconductor wet-cleaning processes, Semtek has established a proven mass-production track record in advanced packaging flux cleaning and front-opening unified pod (FOUP) cleaning through long-term joint development with le…
-- [原文連結](https://www.digitimes.com/news/a20261130PD232/packaging-revenue-capacity-demand-2026.html)
 
 ---
 
@@ -127,15 +127,6 @@
 
 ---
 
-### ⚖️ Samsung, SK Hynix pursue different DRAM designs
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-11-28T07:19:27Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics and SK Hynix are pursuing different approaches to increasing DRAM density as the capacitors used to store data become harder to shrink. Samsung is developing vertically stacked memory cells, while SK Hynix is testing a design that eliminat…
-- [原文連結](https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html)
-
----
-
 ### ⚖️ From lab to fab: Taiwan's supply chain holds key to mass-producing silicon photonics and CPO
 - **題材**: `光通訊與矽光子` | **重要性**: `63`
 - **來源**: Digitimes (2026-11-27T07:53:57Z)
@@ -151,6 +142,15 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: As Largan Precision, Genius Electronic Optical (GSEO), and Kinko Optical hold back-to-back investor conferences, the industry spotlight has shifted beyond smartphone camera specifications to a more consequential question: How far have optical lens makers adva…
 - [原文連結](https://www.digitimes.com/news/a20261126PD221/cpo-largan-precision-gseo-production-2027.html)
+
+---
+
+### ⚠️ The Jensen Huang Scandal Has Only Gotten Worse
+- **題材**: `AI伺服器` | **重要性**: `60`
+- **來源**: Wired (2026-12-03T10:00:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.
+- [原文連結](https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/)
 
 ---
 

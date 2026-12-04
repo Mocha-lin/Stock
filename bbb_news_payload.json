@@ -1,10 +1,45 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-04T09:02:55.136387+00:00",
+  "generated_at": "2026-12-04T11:26:36.893693+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 70,
   "items": [
+    {
+      "id": "f4e0b4860ffe977f",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Samsung, SK Hynix and Micron bet on long-term deals to protect profits",
+      "summary": "Samsung Electronics, SK Hynix and Micron Technology are using strong AI demand to secure multiyear supply agreements with price protections and customer financial commitments, seeking to reduce the earnings volatility that has long plagued the memory chip ind…",
+      "original_title": "Samsung, SK Hynix and Micron bet on long-term deals to protect profits",
+      "url": "https://www.digitimes.com/news/a20261203VL228/samsung-sk-hynix-micron-price-demand.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-03T09:10:00Z",
+      "importance": 78,
+      "impact": "neutral",
+      "timeframe": "short_to_mid_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
     {
       "id": "5074d68ae195f2f6",
       "dataset": "market_news",
@@ -153,44 +188,6 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "6735aa1da254f888",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Semtek eyes advanced packaging cleaning boom ahead of December 1 ESB debut",
-      "summary": "With over 20 years of expertise in semiconductor wet-cleaning processes, Semtek has established a proven mass-production track record in advanced packaging flux cleaning and front-opening unified pod (FOUP) cleaning through long-term joint development with le…",
-      "original_title": "Semtek eyes advanced packaging cleaning boom ahead of December 1 ESB debut",
-      "url": "https://www.digitimes.com/news/a20261130PD232/packaging-revenue-capacity-demand-2026.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-01T03:05:12Z",
-      "importance": 73,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "f4c937b008922516",
@@ -523,41 +520,6 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "c6490cd2dfb9cbd4",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Samsung, SK Hynix pursue different DRAM designs",
-      "summary": "Samsung Electronics and SK Hynix are pursuing different approaches to increasing DRAM density as the capacitors used to store data become harder to shrink. Samsung is developing vertically stacked memory cells, while SK Hynix is testing a design that eliminat…",
-      "original_title": "Samsung, SK Hynix pursue different DRAM designs",
-      "url": "https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-11-28T07:19:27Z",
-      "importance": 63,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "e34b65941d66251a",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -632,6 +594,44 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "2b4bf51b3f3a8916",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+      "original_title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "source": "Wired",
+      "domain": "wired.com",
+      "published_at": "2026-12-03T10:00:00Z",
+      "importance": 60,
+      "impact": "negative",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "af232f0324af3b1a",
@@ -781,44 +781,6 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "83cf2658ea0cbc69",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
-      "summary": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.",
-      "original_title": "Congress Wants to Know What Jensen Huang Knew, and When",
-      "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
-      "source": "Wired",
-      "domain": "wired.com",
-      "published_at": "2026-12-01T10:30:00Z",
-      "importance": 60,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "0519eca74ddb3237",
@@ -1003,6 +965,44 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "f6087821fcd99833",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "海洋王：公司不涉及光刻机光源相关业务 亦未开展2nm、1nm光束聚焦技术研发",
+      "summary": "36氪获悉，海洋王在互动平台回复投资者提问时表示，公司特种照明相关技术应用于工业照明场景，和半导体光刻机领域的光子聚焦、光源制程不属于同一概念，不可类比。公司从未在官方渠道发布过 “深海强光 LPU 光源处理单元、3nm 光子聚焦技术落地” 相关表述，该说法与公司技术实际情况不符，公司不涉及光刻机光源相关业务，亦未开展 2nm、1nm 光束聚焦技术研发。敬请理性辨别网络信息，注意投资风险。",
+      "original_title": "海洋王：公司不涉及光刻机光源相关业务 亦未开展2nm、1nm光束聚焦技术研发",
+      "url": "https://36kr.com/newsflashes/4096296817378048?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-03T09:37:11Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "a85b39dac8585a60",
@@ -1379,57 +1379,19 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "dd2a5f0de9aadbbc",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "东山精密：公司1.6T光模块产品四季度起进入相对批量出货",
-      "summary": "36氪获悉，东山精密在互动平台表示，公司2026年三季度1.6T光模块产品主要做客户测试验证，四季度起进入相对批量出货。",
-      "original_title": "东山精密：公司1.6T光模块产品四季度起进入相对批量出货",
-      "url": "https://36kr.com/newsflashes/4093567692227328?f=rss",
-      "source": "36kr.com",
-      "domain": "36kr.com",
-      "published_at": "2026-12-01T11:12:23Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "a8a9c85003cb0c6a",
+      "id": "83cf2658ea0cbc69",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "AI伺服器",
-      "title": "英伟达与SpaceX合作，将Vera Rubin NVL72计算平台引入太空",
-      "summary": "英伟达宣布与SpaceX合作，将基于英伟达Vera Rubin NVL72系统开发太空计算平台，用于SpaceX首代Starmind AI卫星。该平台将英伟达在地面AI数据中心使用的加速计算架构延伸至轨道计算环境，以支持太空中的AI计算任务。（财联社）",
-      "original_title": "英伟达与SpaceX合作，将Vera Rubin NVL72计算平台引入太空",
-      "url": "https://36kr.com/newsflashes/4093503587009284?f=rss",
-      "source": "36kr.com",
-      "domain": "36kr.com",
-      "published_at": "2026-12-01T10:07:11Z",
+      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
+      "summary": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.",
+      "original_title": "Congress Wants to Know What Jensen Huang Knew, and When",
+      "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+      "source": "Wired",
+      "domain": "wired.com",
+      "published_at": "2026-12-01T10:30:00Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "negative",
       "timeframe": "short_term",
       "tags": [
         "AI",
@@ -1452,7 +1414,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "a20d0e852d9667ca",
@@ -1832,41 +1794,6 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "862eadd4e61efab6",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "The AI apocalypse believers putting their money where their fears are",
-      "summary": "AI safety experts shared how they're rethinking retirement, savings, and investments as they fear AI could wipe out humanity in the next decades.",
-      "original_title": "The AI apocalypse believers putting their money where their fears are",
-      "url": "https://www.businessinsider.com/ai-apocalypse-fears-changing-how-researchers-save-invest-retirement-2026-11",
-      "source": "Business Insider",
-      "domain": "businessinsider.com",
-      "published_at": "2026-11-27T10:45:36Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "344c078fcc2cc955",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1903,6 +1830,44 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "dd2a5f0de9aadbbc",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "东山精密：公司1.6T光模块产品四季度起进入相对批量出货",
+      "summary": "36氪获悉，东山精密在互动平台表示，公司2026年三季度1.6T光模块产品主要做客户测试验证，四季度起进入相对批量出货。",
+      "original_title": "东山精密：公司1.6T光模块产品四季度起进入相对批量出货",
+      "url": "https://36kr.com/newsflashes/4093567692227328?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-01T11:12:23Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "ca46bd7d2088b33d",
@@ -2472,6 +2437,41 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "862eadd4e61efab6",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "The AI apocalypse believers putting their money where their fears are",
+      "summary": "AI safety experts shared how they're rethinking retirement, savings, and investments as they fear AI could wipe out humanity in the next decades.",
+      "original_title": "The AI apocalypse believers putting their money where their fears are",
+      "url": "https://www.businessinsider.com/ai-apocalypse-fears-changing-how-researchers-save-invest-retirement-2026-11",
+      "source": "Business Insider",
+      "domain": "businessinsider.com",
+      "published_at": "2026-11-27T10:45:36Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "9660a15c74383f0f",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2483,7 +2483,7 @@
       "source": "36kr.com",
       "domain": "36kr.com",
       "published_at": "2026-11-27T10:42:58Z",
-      "importance": 50,
+      "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -2507,7 +2507,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "2f0bb6de8a9bdb50",
