@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-04T13:38:07.295659+00:00
+> 更新時間：2026-12-04T21:15:12.877017+00:00
 
 ### ⚖️ Samsung, SK Hynix and Micron bet on long-term deals to protect profits
 - **題材**: `HBM記憶體` | **重要性**: `78`
@@ -19,21 +19,21 @@
 
 ---
 
-### ⚖️ TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-01T16:30:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Taiwan Semiconductor Manufacturing Co. (TSMC) could capture 71.3% of global chip foundry revenue in 2027, according to a DIGITIMES forecast. Yet even as TSMC extends its lead in chip manufacturing, tight supplies of its Chip-on-Wafer-on-Substrate (CoWoS) adva…
-- [原文連結](https://www.digitimes.com/news/a20261201VL217/tsmc-taiwan-2027-packaging-chipmakers.html)
-
----
-
 ### ⚖️ Intel's EMIB pioneer, YMTC chair to jointly headline HK packaging conference
 - **題材**: `半導體先進製程` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-03T03:45:00Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: The 2026 Advanced Packaging Developer Conference (APDC) opened in Hong Kong on December 3. Co-hosted by JCET, China's leading OSAT company, and Hong Kong Science Park, the event carries the theme of advanced packaging linking chips to every application. The c…
 - [原文連結](https://www.digitimes.com/news/a20261203PD212/2026-jcet-chairman-ymtc-intel.html)
+
+---
+
+### ⚖️ TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-01T16:30:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Taiwan Semiconductor Manufacturing Co. (TSMC) could capture 71.3% of global chip foundry revenue in 2027, according to a DIGITIMES forecast. Yet even as TSMC extends its lead in chip manufacturing, tight supplies of its Chip-on-Wafer-on-Substrate (CoWoS) adva…
+- [原文連結](https://www.digitimes.com/news/a20261201VL217/tsmc-taiwan-2027-packaging-chipmakers.html)
 
 ---
 
@@ -91,15 +91,6 @@
 
 ---
 
-### ⚖️ Custom HBM base dies — MediaTek, Marvell, and Broadcom's push to take memory design from Samsung, SK Hynix
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-01T02:51:07Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: MediaTek, Marvell, and Broadcom are quietly building up memory technology as they compete for application-specific integrated circuit (ASIC) business. IC design industry sources say customers are now asking for an "ASIC memory architecture."
-- [原文連結](https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html)
-
----
-
 ### ⚠️ Cheap PCs are getting squeezed out of the market
 - **題材**: `HBM記憶體` | **重要性**: `65`
 - **來源**: Windows Central (2026-12-02T19:31:59Z)
@@ -142,6 +133,15 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: As Largan Precision, Genius Electronic Optical (GSEO), and Kinko Optical hold back-to-back investor conferences, the industry spotlight has shifted beyond smartphone camera specifications to a more consequential question: How far have optical lens makers adva…
 - [原文連結](https://www.digitimes.com/news/a20261126PD221/cpo-largan-precision-gseo-production-2027.html)
+
+---
+
+### 🚀 The job market got a surprise boost in October. Economists expect it to fade.
+- **題材**: `總體風險` | **重要性**: `60`
+- **來源**: Yahoo Entertainment (2026-12-03T20:16:32Z)
+- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: New jobs data due out Friday is expected to show that the labor market is expanding slowly, a return to baseline after October's hiring beat expectations.  Economists surveyed by Bloomberg expect the latest Labor Department statistics to show that the US adde…
+- [原文連結](https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html)
 
 ---
 
