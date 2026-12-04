@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-04T11:26:36.893693+00:00
+> 更新時間：2026-12-04T13:38:07.295659+00:00
 
 ### ⚖️ Samsung, SK Hynix and Micron bet on long-term deals to protect profits
 - **題材**: `HBM記憶體` | **重要性**: `78`
