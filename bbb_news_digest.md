@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-05T04:05:15.555239+00:00
+> 更新時間：2026-12-05T08:38:15.633076+00:00
 
 ### 🚀 MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge
 - **題材**: `光通訊與矽光子` | **重要性**: `88`
@@ -7,6 +7,15 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
 - **摘要**: Semiconductor testing and analysis provider Materials Analysis Technology (MA-tek) entered a pivotal transformation phase in 2026, posting simultaneous growth in revenue, gross profit, and operating profit during the first three quarters. With Japan and the U…
 - [原文連結](https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html)
+
+---
+
+### 🚀 TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment
+- **題材**: `半導體先進製程` | **重要性**: `83`
+- **來源**: Digitimes (2026-12-04T05:45:30Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: TSMC is expanding its semiconductor footprint in Japan, extending its Kumamoto investment from mature-process foundry manufacturing to 3nm advanced processes. In February 2026, TSMC announced it would upgrade the process technology planned for JASM's second K…
+- [原文連結](https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html)
 
 ---
 
@@ -73,15 +82,6 @@
 
 ---
 
-### ⚖️ Alpha Networks to ship 1.6T switches in small volumes in December
-- **題材**: `光通訊與矽光子` | **重要性**: `73`
-- **來源**: Digitimes (2026-11-28T07:18:30Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Alpha Networks plans to begin small-volume shipments of its 1.6T switch products in December 2026 and is targeting large data center customers to expand shipments in 2027. The networking equipment maker is also in active discussions with several large data ce…
-- [原文連結](https://www.digitimes.com/news/a20261127PD205/alpha-networks-shipments-2026-revenue-data-center.html)
-
----
-
 ### ⚖️ AWS in talks with Samsung, SK Hynix for next-gen HBM
 - **題材**: `HBM記憶體` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-04T03:53:14Z)
@@ -127,6 +127,15 @@
 
 ---
 
+### ⚖️ Alpha Networks to ship 1.6T switches in small volumes in December
+- **題材**: `光通訊與矽光子` | **重要性**: `68`
+- **來源**: Digitimes (2026-11-28T07:18:30Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Alpha Networks plans to begin small-volume shipments of its 1.6T switch products in December 2026 and is targeting large data center customers to expand shipments in 2027. The networking equipment maker is also in active discussions with several large data ce…
+- [原文連結](https://www.digitimes.com/news/a20261127PD205/alpha-networks-shipments-2026-revenue-data-center.html)
+
+---
+
 ### ⚠️ Cheap PCs are getting squeezed out of the market
 - **題材**: `HBM記憶體` | **重要性**: `65`
 - **來源**: Windows Central (2026-12-02T19:31:59Z)
@@ -160,15 +169,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: SK Hynix launched a November 2026 recruitment campaign focused on high-bandwidth memory (HBM), high-bandwidth flash memory (HBF), and artificial intelligence research, seeking engineers with advanced semiconductor process experience, including TSMC 3nm expert…
 - [原文連結](https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html)
-
----
-
-### ⚖️ Samsung, SK Hynix pursue different DRAM designs
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-11-28T07:19:27Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics and SK Hynix are pursuing different approaches to increasing DRAM density as the capacitors used to store data become harder to shrink. Samsung is developing vertically stacked memory cells, while SK Hynix is testing a design that eliminat…
-- [原文連結](https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html)
 
 ---
 

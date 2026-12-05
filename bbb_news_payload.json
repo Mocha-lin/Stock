@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-05T04:05:15.555239+00:00",
+  "generated_at": "2026-12-05T08:38:15.633076+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 71,
@@ -42,6 +42,44 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。"
+    },
+    {
+      "id": "89d812841fdcb648",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment",
+      "summary": "TSMC is expanding its semiconductor footprint in Japan, extending its Kumamoto investment from mature-process foundry manufacturing to 3nm advanced processes. In February 2026, TSMC announced it would upgrade the process technology planned for JASM's second K…",
+      "original_title": "TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment",
+      "url": "https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-04T05:45:30Z",
+      "importance": 83,
+      "impact": "positive",
+      "timeframe": "short_to_mid_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "e7f733b4d50554c3",
@@ -304,44 +342,6 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
-      "id": "7cb4815caafa9c0b",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Alpha Networks to ship 1.6T switches in small volumes in December",
-      "summary": "Alpha Networks plans to begin small-volume shipments of its 1.6T switch products in December 2026 and is targeting large data center customers to expand shipments in 2027. The networking equipment maker is also in active discussions with several large data ce…",
-      "original_title": "Alpha Networks to ship 1.6T switches in small volumes in December",
-      "url": "https://www.digitimes.com/news/a20261127PD205/alpha-networks-shipments-2026-revenue-data-center.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-11-28T07:18:30Z",
-      "importance": 73,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
       "id": "678fb231eeecd1be",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -517,6 +517,44 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "7cb4815caafa9c0b",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Alpha Networks to ship 1.6T switches in small volumes in December",
+      "summary": "Alpha Networks plans to begin small-volume shipments of its 1.6T switch products in December 2026 and is targeting large data center customers to expand shipments in 2027. The networking equipment maker is also in active discussions with several large data ce…",
+      "original_title": "Alpha Networks to ship 1.6T switches in small volumes in December",
+      "url": "https://www.digitimes.com/news/a20261127PD205/alpha-networks-shipments-2026-revenue-data-center.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-11-28T07:18:30Z",
+      "importance": 68,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "2ee6f9a1d5584c44",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -661,41 +699,6 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "c6490cd2dfb9cbd4",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Samsung, SK Hynix pursue different DRAM designs",
-      "summary": "Samsung Electronics and SK Hynix are pursuing different approaches to increasing DRAM density as the capacitors used to store data become harder to shrink. Samsung is developing vertically stacked memory cells, while SK Hynix is testing a design that eliminat…",
-      "original_title": "Samsung, SK Hynix pursue different DRAM designs",
-      "url": "https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-11-28T07:19:27Z",
-      "importance": 63,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "dd3628cc75bf956b",
@@ -959,6 +962,79 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "c6490cd2dfb9cbd4",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Samsung, SK Hynix pursue different DRAM designs",
+      "summary": "Samsung Electronics and SK Hynix are pursuing different approaches to increasing DRAM density as the capacitors used to store data become harder to shrink. Samsung is developing vertically stacked memory cells, while SK Hynix is testing a design that eliminat…",
+      "original_title": "Samsung, SK Hynix pursue different DRAM designs",
+      "url": "https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-11-28T07:19:27Z",
+      "importance": 58,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "7f9f89a75a5a6c7d",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "凱基證券今（4）日起轉任高明鐵上市（櫃）主辦輔導證券商",
+      "summary": "原擔任高明鐵企業（4573）上市（櫃）協辦輔導券商的凱基證券，將自今（4）日起，轉任主辦輔導證券商，協助高明鐵持續完善公司治理及資本市場規劃，搶攻AI與矽光子產業商機。高明鐵於2023年啟動轉型，推出「機、驅、控」三位一體整合產品，跨入次世代AI矽光子產業，並於2025年成為SEMI矽光子聯盟SIG2核心成員，成功由自動化設備轉型為光通訊及半導體設備模組供應商。目前主要產品涵蓋精密電動滑台、對位平台、光纖耦合滑台模組、矽晶圓光測及CPO耦合設備。近年除通過全球前十大光通訊品牌廠認證，取得800G及1.6T光模塊耦…",
+      "original_title": "凱基證券今（4）日起轉任高明鐵上市（櫃）主辦輔導證券商",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_d63360e4-640a-4dcb-b4b9-c2351937b348",
+      "source": "Yahoo Entertainment",
+      "domain": "consent.yahoo.com",
+      "published_at": "2026-12-04T06:00:58Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "c8ded3ab429a8439",
@@ -1452,41 +1528,6 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "4e249459e6068eba",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "AWS เปิดตัวชิป Trainium3SR ใช้แรม SRAM แทนแรม HBM เร็วกว่า แรงกว่า",
-      "summary": "AWS เปิดตัวชิป Trainium3SR ใช้แรม SRAM แทนแรม HBM เร็วกว่า แรงกว่า\n\n \n Body\r\n\n AWS เปิดตัวชิปเทรนปัญญาประดิษฐ์ Trainium3SR ซึ่งเป็นการนำชิป Trainium 3 ที่เปิดตัวปลายปี 2025 มาจับคู่กับชิปที่เป็น SRAM (static RAM) เพื่อเพิ่มประสิทธิภาพและประหยัดพลังงานมากขึ้น\r…",
-      "original_title": "AWS เปิดตัวชิป Trainium3SR ใช้แรม SRAM แทนแรม HBM เร็วกว่า แรงกว่า",
-      "url": "https://www.blognone.com/node/152295",
-      "source": "Blognone.com",
-      "domain": "blognone.com",
-      "published_at": "2026-12-02T07:59:20Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "89bcef0216adf1c2",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1753,44 +1794,6 @@
       "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "93c7c4905bf8073c",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว",
-      "summary": "Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว\n\n \n Body\r\n\n Microsoft Azure เปิดบริการให้เช่าใช้ VM ที่เป็น ซีพียู Azure Cobalt 200 ของไมโครซอฟท์เอง และมีประสิทธิภาพดีขึ้นจาก Cobalt 100 รุ่นก่อนถึง 50%\r\n\nCobalt 200 พัฒนาอยู่บนสถาปัตยกรรม Arm…",
-      "original_title": "Microsoft Azure เปิดให้เช่า VM ซีพียู Cobalt 200 ที่ออกแบบเองแล้ว",
-      "url": "https://www.blognone.com/node/152277",
-      "source": "Blognone.com",
-      "domain": "blognone.com",
-      "published_at": "2026-11-30T02:23:49Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "83c14ffcc719e8ec",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1903,6 +1906,41 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "4e249459e6068eba",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "AWS เปิดตัวชิป Trainium3SR ใช้แรม SRAM แทนแรม HBM เร็วกว่า แรงกว่า",
+      "summary": "AWS เปิดตัวชิป Trainium3SR ใช้แรม SRAM แทนแรม HBM เร็วกว่า แรงกว่า\n\n \n Body\r\n\n AWS เปิดตัวชิปเทรนปัญญาประดิษฐ์ Trainium3SR ซึ่งเป็นการนำชิป Trainium 3 ที่เปิดตัวปลายปี 2025 มาจับคู่กับชิปที่เป็น SRAM (static RAM) เพื่อเพิ่มประสิทธิภาพและประหยัดพลังงานมากขึ้น\r…",
+      "original_title": "AWS เปิดตัวชิป Trainium3SR ใช้แรม SRAM แทนแรม HBM เร็วกว่า แรงกว่า",
+      "url": "https://www.blognone.com/node/152295",
+      "source": "Blognone.com",
+      "domain": "blognone.com",
+      "published_at": "2026-12-02T07:59:20Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "a0390d8a378c90f8",
@@ -2204,44 +2242,6 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "c598f19ed0d82338",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "精測：AI需求遠高於產能供給　CPO測試漸明朗",
-      "summary": "（中央社記者鍾榮峰台北30日電）測試介面廠中華精測總經理黃水可今天表示，客戶需求遠高於產能數倍供不應求，客戶表示未來5至10年半導體人工智慧AI晶片需求可持續成長，AI監管政策嚴控對精測營運沒有影響。",
-      "original_title": "精測：AI需求遠高於產能供給　CPO測試漸明朗",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_66330ab0-f3b4-4f8d-9f79-feb2aea264ef",
-      "source": "Yahoo Entertainment",
-      "domain": "consent.yahoo.com",
-      "published_at": "2026-11-30T07:42:37Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "39d4d445f536a72b",
