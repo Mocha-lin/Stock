@@ -1,5 +1,23 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-04T21:15:12.877017+00:00
+> 更新時間：2026-12-05T04:05:15.555239+00:00
+
+### 🚀 MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge
+- **題材**: `光通訊與矽光子` | **重要性**: `88`
+- **來源**: Digitimes (2026-12-03T23:39:54Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
+- **摘要**: Semiconductor testing and analysis provider Materials Analysis Technology (MA-tek) entered a pivotal transformation phase in 2026, posting simultaneous growth in revenue, gross profit, and operating profit during the first three quarters. With Japan and the U…
+- [原文連結](https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html)
+
+---
+
+### 🚀 Exclusive: Taiwan lens maker Calin wins CPO orders while rivals are still testing
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-04T02:20:50Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Calin Technology has begun mass-producing V-grooves for co-packaged optics (CPO). Chairman Liu Chia-pin revealed the Taiwanese lens maker's silicon photonics business for the first time at an investor conference on December 3, his first in two or three years.
+- [原文連結](https://www.digitimes.com/news/a20261204PD206/calin-cpo-taiwan-lens-maker-optics.html)
+
+---
 
 ### ⚖️ Samsung, SK Hynix and Micron bet on long-term deals to protect profits
 - **題材**: `HBM記憶體` | **重要性**: `78`
@@ -64,12 +82,21 @@
 
 ---
 
-### ⚖️ Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed
-- **題材**: `AI伺服器` | **重要性**: `70`
-- **來源**: Bloomberg (2026-11-27T23:41:26Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: 
-- [原文連結](https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&leadSource=article-gifting)
+### ⚖️ AWS in talks with Samsung, SK Hynix for next-gen HBM
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-04T03:53:14Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Amazon Web Services (AWS) is in talks with Samsung Electronics and SK Hynix over supplies of next-generation high-bandwidth memory (HBM), including HBM4 and HBM4E, for its Trainium4 artificial intelligence (AI) accelerator, South Korea's Korea Economic Daily …
+- [原文連結](https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html)
+
+---
+
+### ⚖️ South Korea has 1 to 2 years to defend memory chip lead, experts warn
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-04T03:07:39Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: South Korea's leading position in the memory sector is facing a deadline. The Semiconductor Special Committee of the National Academy of Engineering of Korea (NAEK) estimates that the country has only one to two years left to safeguard its competitive advanta…
+- [原文連結](https://www.digitimes.com/news/a20261203PD244/dram-market-share-market-hbm-competitiveness.html)
 
 ---
 
@@ -91,6 +118,15 @@
 
 ---
 
+### ⚖️ Custom HBM base dies — MediaTek, Marvell, and Broadcom's push to take memory design from Samsung, SK Hynix
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-01T02:51:07Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: MediaTek, Marvell, and Broadcom are quietly building up memory technology as they compete for application-specific integrated circuit (ASIC) business. IC design industry sources say customers are now asking for an "ASIC memory architecture."
+- [原文連結](https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html)
+
+---
+
 ### ⚠️ Cheap PCs are getting squeezed out of the market
 - **題材**: `HBM記憶體` | **重要性**: `65`
 - **來源**: Windows Central (2026-12-02T19:31:59Z)
@@ -109,6 +145,15 @@
 
 ---
 
+### ⚖️ Google could tap MediaTek for custom HBM5 design
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-11-30T06:44:47Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers.
+- [原文連結](https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html)
+
+---
+
 ### ⚖️ SK Hynix targets TSMC 3nm talent for customized HBM expansion
 - **題材**: `半導體先進製程` | **重要性**: `63`
 - **來源**: Digitimes (2026-11-30T01:51:41Z)
@@ -118,21 +163,12 @@
 
 ---
 
-### ⚖️ From lab to fab: Taiwan's supply chain holds key to mass-producing silicon photonics and CPO
-- **題材**: `光通訊與矽光子` | **重要性**: `63`
-- **來源**: Digitimes (2026-11-27T07:53:57Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: The first Silicon Photonics Technology Applications Exhibition will run from April 21 to 23, 2027, as AI speeds up the development of silicon photonics (SiPh) and co-packaged optics (CPO). The show will cover SiPh, CPO, high-speed optical communications, AI d…
-- [原文連結](https://www.digitimes.com/news/a20261127PD225/siph-cpo-equipment-2027.html)
-
----
-
-### ⚖️ Analysis: optical makers face 2027 CPO test as FAU and EBO mass production looms
-- **題材**: `光通訊與矽光子` | **重要性**: `63`
-- **來源**: Digitimes (2026-11-27T06:58:46Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: As Largan Precision, Genius Electronic Optical (GSEO), and Kinko Optical hold back-to-back investor conferences, the industry spotlight has shifted beyond smartphone camera specifications to a more consequential question: How far have optical lens makers adva…
-- [原文連結](https://www.digitimes.com/news/a20261126PD221/cpo-largan-precision-gseo-production-2027.html)
+### ⚖️ Samsung, SK Hynix pursue different DRAM designs
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-11-28T07:19:27Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics and SK Hynix are pursuing different approaches to increasing DRAM density as the capacitors used to store data become harder to shrink. Samsung is developing vertically stacked memory cells, while SK Hynix is testing a design that eliminat…
+- [原文連結](https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html)
 
 ---
 
@@ -142,42 +178,6 @@
 - **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: New jobs data due out Friday is expected to show that the labor market is expanding slowly, a return to baseline after October's hiring beat expectations.  Economists surveyed by Bloomberg expect the latest Labor Department statistics to show that the US adde…
 - [原文連結](https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html)
-
----
-
-### ⚠️ The Jensen Huang Scandal Has Only Gotten Worse
-- **題材**: `AI伺服器` | **重要性**: `60`
-- **來源**: Wired (2026-12-03T10:00:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.
-- [原文連結](https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/)
-
----
-
-### ⚠️ Analysts Suggest RAM Prices Might Start to Drop in a Year or So, but What About Devices?
-- **題材**: `HBM記憶體` | **重要性**: `60`
-- **來源**: CNET (2026-12-02T23:01:42Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Even if component prices start to come down in 2028, those savings won’t necessarily make their way to consumers.
-- [原文連結](https://www.cnet.com/tech/computing/ram-memory-prices-decline-2028/)
-
----
-
-### 🚀 Snapdragon X3's 2nm jump might be why it's rumored to be running hot
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: Windows Central (2026-12-02T15:39:34Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: An anonymous tip suggests that Qualcomm's next-gen Snapdragon X3 PC chips are experiencing thermal issues as they move from a 3nm process to 2nm. The good news? There's a lot of time left to fix problems before launch.
-- [原文連結](https://www.windowscentral.com/hardware/qualcomm/qualcomm-snapdragon-x3-2nm-kydal-thermal-issues)
-
----
-
-### ⚖️ Wafer-scale III–V-on-silicon nitride quantum photonic platform
-- **題材**: `光通訊與矽光子` | **重要性**: `60`
-- **來源**: Nature.com (2026-12-02T00:00:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: A wafer-scale III–V-on-SiN quantum photonic platform that integrates III–V materials with foundry-fabricated ultralow-optical-loss SiN circuits addresses longstanding challenges to realizing wafer-scale fabrication, low interlayer coupling loss, and high nonl…
-- [原文連結](https://www.nature.com/articles/s41586-026-11355-0)
 
 ---
 
