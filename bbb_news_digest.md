@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-05T08:38:15.633076+00:00
+> 更新時間：2026-12-05T17:46:34.530918+00:00
 
 ### 🚀 MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge
 - **題材**: `光通訊與矽光子` | **重要性**: `88`
@@ -16,6 +16,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: TSMC is expanding its semiconductor footprint in Japan, extending its Kumamoto investment from mature-process foundry manufacturing to 3nm advanced processes. In February 2026, TSMC announced it would upgrade the process technology planned for JASM's second K…
 - [原文連結](https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html)
+
+---
+
+### 🚀 Calin targets LEO satellites, drones, CPO; leaves door open for Southeast Asia expansion
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-04T16:49:00Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Optical lens manufacturer Calin Technology (Calin) announced at an investor conference on December 3 that it expects automotive orders to enter a new growth phase between 2027 and 2028, alongside rising demand for infrared-related products. The company also p…
+- [原文連結](https://www.digitimes.com/news/a20261204PD223/calin-leo-cpo-expansion-asia.html)
 
 ---
 
@@ -37,21 +46,21 @@
 
 ---
 
+### ⚖️ SK Hynix faces hurdles in bringing HBF to market
+- **題材**: `HBM記憶體` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-04T16:47:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: SK Hynix is stepping up development of high-bandwidth flash (HBF) to meet demand for high-capacity, high-bandwidth memory for artificial intelligence (AI) inference. However, NAND access latency, write endurance, stacked packaging and integration with computi…
+- [原文連結](https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html)
+
+---
+
 ### 🚀 SK Hynix readies PCIe 6.0 SSDs for 2027
-- **題材**: `HBM記憶體` | **重要性**: `78`
+- **題材**: `HBM記憶體` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-02T09:45:00Z)
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: SK Hynix is preparing to produce PCIe 6.0 enterprise solid-state drives (SSDs) as rivals Samsung Electronics and Micron move to capture growing demand for AI storage. Mass production is expected to begin in the second half of 2027, South Korea's The Elec repo…
 - [原文連結](https://www.digitimes.com/news/a20261202VL228/sk-hynix-pcie-2027-ssd-production.html)
-
----
-
-### ⚖️ Intel's EMIB pioneer, YMTC chair to jointly headline HK packaging conference
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-03T03:45:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: The 2026 Advanced Packaging Developer Conference (APDC) opened in Hong Kong on December 3. Co-hosted by JCET, China's leading OSAT company, and Hong Kong Science Park, the event carries the theme of advanced packaging linking chips to every application. The c…
-- [原文連結](https://www.digitimes.com/news/a20261203PD212/2026-jcet-chairman-ymtc-intel.html)
 
 ---
 
@@ -118,15 +127,6 @@
 
 ---
 
-### ⚖️ Custom HBM base dies — MediaTek, Marvell, and Broadcom's push to take memory design from Samsung, SK Hynix
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-01T02:51:07Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: MediaTek, Marvell, and Broadcom are quietly building up memory technology as they compete for application-specific integrated circuit (ASIC) business. IC design industry sources say customers are now asking for an "ASIC memory architecture."
-- [原文連結](https://www.digitimes.com/news/a20261201PD203/mediatek-marvell-broadcom-asic-design.html)
-
----
-
 ### ⚖️ Alpha Networks to ship 1.6T switches in small volumes in December
 - **題材**: `光通訊與矽光子` | **重要性**: `68`
 - **來源**: Digitimes (2026-11-28T07:18:30Z)
@@ -154,15 +154,6 @@
 
 ---
 
-### ⚖️ Google could tap MediaTek for custom HBM5 design
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-11-30T06:44:47Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Google could tap MediaTek to design the logic base die for custom fifth-generation high-bandwidth memory (HBM5) in its tenth-generation tensor processing unit (TPU), a task traditionally handled by memory manufacturers.
-- [原文連結](https://www.digitimes.com/news/a20261130VL209/google-design-mediatek-hbm-accelerator.html)
-
----
-
 ### ⚖️ SK Hynix targets TSMC 3nm talent for customized HBM expansion
 - **題材**: `半導體先進製程` | **重要性**: `63`
 - **來源**: Digitimes (2026-11-30T01:51:41Z)
@@ -172,12 +163,21 @@
 
 ---
 
-### 🚀 The job market got a surprise boost in October. Economists expect it to fade.
+### ⚖️ Samsung’s new 4nm optical engine solution makes AI data centers faster, more efficient
+- **題材**: `光通訊與矽光子` | **重要性**: `60`
+- **來源**: SamMobile (2026-12-04T11:12:07Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung has designed a completely new solution to make AI systems inside data centers faster and far more power-efficient. It is an optical interconnect that converts electrical signals into light and vice versa to link AI chips across large clusters. Samsung…
+- [原文連結](https://www.sammobile.com/news/samsung-develops-4nm-optical-engine-ai-data-centers-faster-efficient/)
+
+---
+
+### ⚠️ 6 investing strategies for 2027 as markets exit a tumultuous year
 - **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Yahoo Entertainment (2026-12-03T20:16:32Z)
-- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: New jobs data due out Friday is expected to show that the labor market is expanding slowly, a return to baseline after October's hiring beat expectations.  Economists surveyed by Bloomberg expect the latest Labor Department statistics to show that the US adde…
-- [原文連結](https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html)
+- **來源**: Business Insider (2026-12-04T10:30:01Z)
+- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Investors may need to adjust their portfolios in 2027 as markets enter a new risk environment, Janus Henderson says.
+- [原文連結](https://www.businessinsider.com/stock-market-investing-strategies-outlook-2027-volatility-2026-12)
 
 ---
 
