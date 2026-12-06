@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-06T03:42:04.052480+00:00
+> 更新時間：2026-12-06T08:23:36.652473+00:00
 
 ### 🚀 MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge
 - **題材**: `光通訊與矽光子` | **重要性**: `88`
