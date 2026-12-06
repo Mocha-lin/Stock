@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-06T17:40:31.011084+00:00
+> 更新時間：2026-12-06T20:59:04.918935+00:00
 
 ### 🚀 MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge
 - **題材**: `光通訊與矽光子` | **重要性**: `88`
@@ -52,15 +52,6 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: SK Hynix is stepping up development of high-bandwidth flash (HBF) to meet demand for high-capacity, high-bandwidth memory for artificial intelligence (AI) inference. However, NAND access latency, write endurance, stacked packaging and integration with computi…
 - [原文連結](https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html)
-
----
-
-### 🚀 SK Hynix readies PCIe 6.0 SSDs for 2027
-- **題材**: `HBM記憶體` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-02T09:45:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: SK Hynix is preparing to produce PCIe 6.0 enterprise solid-state drives (SSDs) as rivals Samsung Electronics and Micron move to capture growing demand for AI storage. Mass production is expected to begin in the second half of 2027, South Korea's The Elec repo…
-- [原文連結](https://www.digitimes.com/news/a20261202VL228/sk-hynix-pcie-2027-ssd-production.html)
 
 ---
 
@@ -182,6 +173,15 @@
 - **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.
 - [原文連結](https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war)
+
+---
+
+### ⚖️ Samsung’s new 4nm optical engine solution makes AI data centers faster, more efficient
+- **題材**: `光通訊與矽光子` | **重要性**: `60`
+- **來源**: SamMobile (2026-12-04T11:12:07Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung has designed a completely new solution to make AI systems inside data centers faster and far more power-efficient. It is an optical interconnect that converts electrical signals into light and vice versa to link AI chips across large clusters. Samsung…
+- [原文連結](https://www.sammobile.com/news/samsung-develops-4nm-optical-engine-ai-data-centers-faster-efficient/)
 
 ---
 
