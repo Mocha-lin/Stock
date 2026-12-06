@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-05T20:58:41.774240+00:00
+> 更新時間：2026-12-06T03:42:04.052480+00:00
 
 ### 🚀 MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge
 - **題材**: `光通訊與矽光子` | **重要性**: `88`
@@ -73,19 +73,10 @@
 
 ---
 
-### ⚖️ Chitose builds semiconductor hub around Rapidus, woos Taiwan's supply chain
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-01T04:26:38Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Japan's Chitose, Hokkaido, is accelerating development of a semiconductor industry cluster centered on Rapidus and is seeking investment from Taiwan's supply chain. As the semiconductor industry advances toward 2nm process technology and advanced packaging, t…
-- [原文連結](https://www.digitimes.com/news/a20261201PD212/rapidus-investment-development-taiwan-supply-chain-industrial.html)
-
----
-
 ### ⚖️ Weekly news roundup: Memory giants strike multi-year deals; Intel 18A hits 70% yield
-- **題材**: `半導體先進製程` | **重要性**: `73`
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
 - **來源**: Digitimes (2026-11-30T02:20:40Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: This week's coverage (November 23 to November 29) highlights how AI-driven demand is encouraging memory makers and customers to sign multi-year agreements, deposits, and capacity commitments; Intel reported improved 18A yields and outlined its 14A roadmap, wh…
 - [原文連結](https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html)
 
@@ -127,15 +118,6 @@
 
 ---
 
-### ⚖️ Alpha Networks to ship 1.6T switches in small volumes in December
-- **題材**: `光通訊與矽光子` | **重要性**: `68`
-- **來源**: Digitimes (2026-11-28T07:18:30Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Alpha Networks plans to begin small-volume shipments of its 1.6T switch products in December 2026 and is targeting large data center customers to expand shipments in 2027. The networking equipment maker is also in active discussions with several large data ce…
-- [原文連結](https://www.digitimes.com/news/a20261127PD205/alpha-networks-shipments-2026-revenue-data-center.html)
-
----
-
 ### ⚖️ Lam Research and ASTAR sign R&D pact on silicon photonics in Singapore
 - **題材**: `光通訊與矽光子` | **重要性**: `63`
 - **來源**: Digitimes (2026-12-01T01:41:35Z)
@@ -154,6 +136,28 @@
 
 ---
 
+### 🚀 Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: 9to5Mac (2026-12-04T21:50:32Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Tim Cook attended the groundbreaking ceremony for TSMC’s latest expansion in Arizona today and highlighted Apple’s growing use of US-made chips as part of the company’s American Manufacturing Program. Here are the details.
+
+
+
+ more…
+- [原文連結](https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/)
+
+---
+
+### 🚀 Trump joins TSMC groundbreaking for Arizona chip campus
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: Al Jazeera English (2026-12-04T21:02:42Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.
+- [原文連結](https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus)
+
+---
+
 ### ⚖️ Amazon's next AI chip is set to use Samsung and SK Hynix HBM memory
 - **題材**: `HBM記憶體` | **重要性**: `60`
 - **來源**: GSMArena.com (2026-12-04T20:53:02Z)
@@ -163,21 +167,21 @@
 
 ---
 
+### ⚠️ Iran seeks collective cooperation as it hosts ECO summit months into war
+- **題材**: `總體風險` | **重要性**: `60`
+- **來源**: Al Jazeera English (2026-12-04T20:05:19Z)
+- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.
+- [原文連結](https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war)
+
+---
+
 ### ⚖️ Samsung’s new 4nm optical engine solution makes AI data centers faster, more efficient
 - **題材**: `光通訊與矽光子` | **重要性**: `60`
 - **來源**: SamMobile (2026-12-04T11:12:07Z)
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung has designed a completely new solution to make AI systems inside data centers faster and far more power-efficient. It is an optical interconnect that converts electrical signals into light and vice versa to link AI chips across large clusters. Samsung…
 - [原文連結](https://www.sammobile.com/news/samsung-develops-4nm-optical-engine-ai-data-centers-faster-efficient/)
-
----
-
-### ⚠️ 6 investing strategies for 2027 as markets exit a tumultuous year
-- **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Business Insider (2026-12-04T10:30:01Z)
-- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Investors may need to adjust their portfolios in 2027 as markets enter a new risk environment, Janus Henderson says.
-- [原文連結](https://www.businessinsider.com/stock-market-investing-strategies-outlook-2027-volatility-2026-12)
 
 ---
 
