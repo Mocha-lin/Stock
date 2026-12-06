@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-06T08:23:36.652473+00:00",
+  "generated_at": "2026-12-06T17:40:31.011084+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 71,
@@ -42,6 +42,44 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。"
+    },
+    {
+      "id": "1ba8f565b962bdac",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Tech Forum 2027: Laser shortages for AI optics could last until 2029",
+      "summary": "Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027, with supply unlikely to ease significantly before 2029 as chipmakers step up efforts to secure key components for AI data centers.",
+      "original_title": "Tech Forum 2027: Laser shortages for AI optics could last until 2029",
+      "url": "https://www.digitimes.com/news/a20261202VL235/laser-optics-cpo-production-shipments-2027.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-05T16:45:00Z",
+      "importance": 83,
+      "impact": "negative",
+      "timeframe": "short_to_mid_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "89d812841fdcb648",
@@ -156,41 +194,6 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "f4e0b4860ffe977f",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Samsung, SK Hynix and Micron bet on long-term deals to protect profits",
-      "summary": "Samsung Electronics, SK Hynix and Micron Technology are using strong AI demand to secure multiyear supply agreements with price protections and customer financial commitments, seeking to reduce the earnings volatility that has long plagued the memory chip ind…",
-      "original_title": "Samsung, SK Hynix and Micron bet on long-term deals to protect profits",
-      "url": "https://www.digitimes.com/news/a20261203VL228/samsung-sk-hynix-micron-price-demand.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-03T09:10:00Z",
-      "importance": 78,
-      "impact": "neutral",
-      "timeframe": "short_to_mid_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "29f0b82756c8838a",
@@ -558,6 +561,44 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "573f35845c2b03e1",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "TSMC Adds $100 Billion To Arizona Chipmaking Buildout",
+      "summary": "Longtime Slashdot reader schwit1 shares a report from CNBC: Taiwan Semiconductor Manufacturing Company announced an additional $100 billion investment at the groundbreaking ceremony on Friday for the fifth factory at its massive campus in Phoenix, Arizona, wh…",
+      "original_title": "TSMC Adds $100 Billion To Arizona Chipmaking Buildout",
+      "url": "https://news.slashdot.org/story/26/12/05/008207/tsmc-adds-100-billion-to-arizona-chipmaking-buildout",
+      "source": "Slashdot.org",
+      "domain": "news.slashdot.org",
+      "published_at": "2026-12-05T16:00:00Z",
+      "importance": 60,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "c2f0fbb9319af85f",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -859,44 +900,6 @@
       "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "2b4bf51b3f3a8916",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-      "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
-      "original_title": "The Jensen Huang Scandal Has Only Gotten Worse",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-      "source": "Wired",
-      "domain": "wired.com",
-      "published_at": "2026-12-03T10:00:00Z",
-      "importance": 60,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "2ee6f9a1d5584c44",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1044,6 +1047,41 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "90fd101a2e214fa3",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Nvidia's nearly $1 trillion rally fades as bets on its CEO's exit hit 40%",
+      "summary": "Nvidia (NVDA) added nearly $1 trillion in market value the day Jensen Huang returned as CEO. Wall Street has since erased about two-thirds of it, and prediction-market bettors now give about a 40% chance that he's out again by the end of 2027.Huang's return g…",
+      "original_title": "Nvidia's nearly $1 trillion rally fades as bets on its CEO's exit hit 40%",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-05T13:52:01Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "b299ea75f2c4d0d6",
@@ -1309,19 +1347,19 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "7391457ce50f3254",
+      "id": "2b4bf51b3f3a8916",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "AI伺服器",
-      "title": "What are Nvidia chips actually used for? 10 places you'll find them, from gaming consoles to cars",
-      "summary": "Nvidia's chips are used in everything from video game consoles and personal computers to AI chatbots and modern cars.",
-      "original_title": "What are Nvidia chips actually used for? 10 places you'll find them, from gaming consoles to cars",
-      "url": "https://www.businessinsider.com/nvidia-chips-everyday-items-tech-list",
-      "source": "Business Insider",
-      "domain": "businessinsider.com",
-      "published_at": "2026-12-03T17:08:29Z",
+      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+      "original_title": "The Jensen Huang Scandal Has Only Gotten Worse",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+      "source": "Wired",
+      "domain": "wired.com",
+      "published_at": "2026-12-03T10:00:00Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "negative",
       "timeframe": "short_term",
       "tags": [
         "AI",
@@ -1344,118 +1382,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "82755434392d8c62",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Introducing MiniMax M4",
-      "summary": "Contribute to MiniMax-AI/MiniMax-M4 development by creating an account on GitHub.",
-      "original_title": "Introducing MiniMax M4",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "source": "Github.com",
-      "domain": "github.com",
-      "published_at": "2026-12-03T15:52:34Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "0a91dadd131301c4",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "US oil reserve hits lowest level in more than four decades",
-      "summary": "US oil reserves reach 270.5 million barrels, the lowest in more than 40 years.",
-      "original_title": "US oil reserve hits lowest level in more than four decades",
-      "url": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades",
-      "source": "Al Jazeera English",
-      "domain": "aljazeera.com",
-      "published_at": "2026-12-03T15:10:21Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "f6087821fcd99833",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "海洋王：公司不涉及光刻机光源相关业务 亦未开展2nm、1nm光束聚焦技术研发",
-      "summary": "36氪获悉，海洋王在互动平台回复投资者提问时表示，公司特种照明相关技术应用于工业照明场景，和半导体光刻机领域的光子聚焦、光源制程不属于同一概念，不可类比。公司从未在官方渠道发布过 “深海强光 LPU 光源处理单元、3nm 光子聚焦技术落地” 相关表述，该说法与公司技术实际情况不符，公司不涉及光刻机光源相关业务，亦未开展 2nm、1nm 光束聚焦技术研发。敬请理性辨别网络信息，注意投资风险。",
-      "original_title": "海洋王：公司不涉及光刻机光源相关业务 亦未开展2nm、1nm光束聚焦技术研发",
-      "url": "https://36kr.com/newsflashes/4096296817378048?f=rss",
-      "source": "36kr.com",
-      "domain": "36kr.com",
-      "published_at": "2026-12-03T09:37:11Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "42e1d3ae17d977da",
@@ -1797,6 +1724,155 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "7391457ce50f3254",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "What are Nvidia chips actually used for? 10 places you'll find them, from gaming consoles to cars",
+      "summary": "Nvidia's chips are used in everything from video game consoles and personal computers to AI chatbots and modern cars.",
+      "original_title": "What are Nvidia chips actually used for? 10 places you'll find them, from gaming consoles to cars",
+      "url": "https://www.businessinsider.com/nvidia-chips-everyday-items-tech-list",
+      "source": "Business Insider",
+      "domain": "businessinsider.com",
+      "published_at": "2026-12-03T17:08:29Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "82755434392d8c62",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Introducing MiniMax M4",
+      "summary": "Contribute to MiniMax-AI/MiniMax-M4 development by creating an account on GitHub.",
+      "original_title": "Introducing MiniMax M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "Github.com",
+      "domain": "github.com",
+      "published_at": "2026-12-03T15:52:34Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "0a91dadd131301c4",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "US oil reserve hits lowest level in more than four decades",
+      "summary": "US oil reserves reach 270.5 million barrels, the lowest in more than 40 years.",
+      "original_title": "US oil reserve hits lowest level in more than four decades",
+      "url": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades",
+      "source": "Al Jazeera English",
+      "domain": "aljazeera.com",
+      "published_at": "2026-12-03T15:10:21Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "f6087821fcd99833",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "海洋王：公司不涉及光刻机光源相关业务 亦未开展2nm、1nm光束聚焦技术研发",
+      "summary": "36氪获悉，海洋王在互动平台回复投资者提问时表示，公司特种照明相关技术应用于工业照明场景，和半导体光刻机领域的光子聚焦、光源制程不属于同一概念，不可类比。公司从未在官方渠道发布过 “深海强光 LPU 光源处理单元、3nm 光子聚焦技术落地” 相关表述，该说法与公司技术实际情况不符，公司不涉及光刻机光源相关业务，亦未开展 2nm、1nm 光束聚焦技术研发。敬请理性辨别网络信息，注意投资风险。",
+      "original_title": "海洋王：公司不涉及光刻机光源相关业务 亦未开展2nm、1nm光束聚焦技术研发",
+      "url": "https://36kr.com/newsflashes/4096296817378048?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-03T09:37:11Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "a85b39dac8585a60",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2025,44 +2101,6 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "5d8e2efc6e8251b2",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Exynos 2700 vượt Snapdragon trên Geekbench: Samsung sắp hết mang tiếng chip yếu?",
-      "summary": "Mình vẫn nhớ cái cảm giác mỗi lần Samsung ra mắt Galaxy S mới là lại có một câu hỏi lặp đi lặp lại trong đầu anh em dùng máy chính hãng ở Việt Nam: lần này máy mình xài Exynos hay Snapdragon? Mấy năm nay câu hỏi đó gần như biến mất…",
-      "original_title": "Exynos 2700 vượt Snapdragon trên Geekbench: Samsung sắp hết mang tiếng chip yếu?",
-      "url": "https://tinhte.vn/thread/exynos-2700-vuot-snapdragon-tren-geekbench-samsung-sap-het-mang-tieng-chip-yeu.4197720/",
-      "source": "Tinhte.vn",
-      "domain": "tinhte.vn",
-      "published_at": "2026-12-02T09:01:59Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "4e249459e6068eba",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2096,44 +2134,6 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "a0390d8a378c90f8",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "2024 Mercedes-AMG G63",
-      "summary": "This 2024 Mercedes-AMG G63 was configured with approximately $33k in options, some of which include Manufaktur Kalahari Gold Magno paintwork in addition to the Manufaktur Interior Plus and AMG Night Magno packages. Its heated and ventilated front seats are tr…",
-      "original_title": "2024 Mercedes-AMG G63",
-      "url": "https://bringatrailer.com/listing/2024-mercedes-amg-g63-18/",
-      "source": "Bringatrailer.com",
-      "domain": "bringatrailer.com",
-      "published_at": "2026-12-01T19:40:41Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "791e9f69ef257353",
@@ -2551,44 +2551,6 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "6241e7381482b52c",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Amateur astronomers and AI spot a potential dwarf planet",
-      "summary": "A software engineer and his colleagues used large language models to find what could be a hidden world",
-      "original_title": "Amateur astronomers and AI spot a potential dwarf planet",
-      "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
-      "source": "Scientific American",
-      "domain": "scientificamerican.com",
-      "published_at": "2026-11-29T11:00:00Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "83c14ffcc719e8ec",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2625,6 +2587,44 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "6241e7381482b52c",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Amateur astronomers and AI spot a potential dwarf planet",
+      "summary": "A software engineer and his colleagues used large language models to find what could be a hidden world",
+      "original_title": "Amateur astronomers and AI spot a potential dwarf planet",
+      "url": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+      "source": "Scientific American",
+      "domain": "scientificamerican.com",
+      "published_at": "2026-11-29T11:00:00Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "882502edd1249406",
