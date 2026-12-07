@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-07T09:14:52.180914+00:00
+> 更新時間：2026-12-07T22:31:26.767238+00:00
 
 ### ⚠️ Tech Forum 2027: Laser shortages for AI optics could last until 2029
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -19,15 +19,6 @@
 
 ---
 
-### 🚀 Calin targets LEO satellites, drones, CPO; leaves door open for Southeast Asia expansion
-- **題材**: `光通訊與矽光子` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-04T16:49:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Optical lens manufacturer Calin Technology (Calin) announced at an investor conference on December 3 that it expects automotive orders to enter a new growth phase between 2027 and 2028, alongside rising demand for infrared-related products. The company also p…
-- [原文連結](https://www.digitimes.com/news/a20261204PD223/calin-leo-cpo-expansion-asia.html)
-
----
-
 ### 🚀 TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment
 - **題材**: `半導體先進製程` | **重要性**: `78`
 - **來源**: Digitimes (2026-12-04T05:45:30Z)
@@ -37,12 +28,21 @@
 
 ---
 
-### ⚖️ SK Hynix faces hurdles in bringing HBF to market
-- **題材**: `HBM記憶體` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-04T16:47:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: SK Hynix is stepping up development of high-bandwidth flash (HBF) to meet demand for high-capacity, high-bandwidth memory for artificial intelligence (AI) inference. However, NAND access latency, write endurance, stacked packaging and integration with computi…
-- [原文連結](https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html)
+### ⚖️ Tech Forum 2027: NPO gains traction as CPO costs remain high
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-06T16:45:00Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: High costs and manufacturing challenges facing co-packaged optics (CPO) are creating an opportunity for near-packaged optics (NPO) as AI data center operators seek to reduce networking costs.
+- [原文連結](https://www.digitimes.com/news/a20261202VL230/cpo-2027-manufacturing-optics-production.html)
+
+---
+
+### 🚀 Calin targets LEO satellites, drones, CPO; leaves door open for Southeast Asia expansion
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-04T16:49:00Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Optical lens manufacturer Calin Technology (Calin) announced at an investor conference on December 3 that it expects automotive orders to enter a new growth phase between 2027 and 2028, alongside rising demand for infrared-related products. The company also p…
+- [原文連結](https://www.digitimes.com/news/a20261204PD223/calin-leo-cpo-expansion-asia.html)
 
 ---
 
@@ -64,12 +64,12 @@
 
 ---
 
-### ⚖️ JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines
-- **題材**: `光通訊與矽光子` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-04T17:48:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: JCET Group, China's largest outsourced semiconductor assembly and test (OSAT) firm, unveiled XDIPE (X-Dimensional Integration of Photonics and Electronics), a photonics-electronics packaging platform for AI optical interconnects, at the 2026 Advanced Packagin…
-- [原文連結](https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html)
+### ⚖️ SK Hynix faces hurdles in bringing HBF to market
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-04T16:47:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SK Hynix is stepping up development of high-bandwidth flash (HBF) to meet demand for high-capacity, high-bandwidth memory for artificial intelligence (AI) inference. However, NAND access latency, write endurance, stacked packaging and integration with computi…
+- [原文連結](https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html)
 
 ---
 
@@ -118,6 +118,24 @@
 
 ---
 
+### 🚀 US home prices: record highs in dollars, but not after inflation
+- **題材**: `總體風險` | **重要性**: `60`
+- **來源**: Datascienceplus.com (2026-12-06T17:06:56Z)
+- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: US home prices set another record in 2026 Q3, according to the Federal Housing Finance Agency's index, and 43 of the 100 largest metro areas it tracks were at…
+- [原文連結](https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/)
+
+---
+
+### 🚀 Trump demands Fed make 'giant' rate cut ahead of expected hike
+- **題材**: `總體風險` | **重要性**: `60`
+- **來源**: Yahoo Entertainment (2026-12-06T16:14:51Z)
+- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: (Bloomberg) -- President Donald Trump intensified his pressure campaign on the Federal Reserve to dramatically cut borrowing costs ahead of a meeting at which policymakers are expected to raise rates.Most Read from Bloomberg<ul><li>Lawyers Suing Nvidia Seize …
+- [原文連結](https://finance.yahoo.com/economy/policy/articles/trump-demands-fed-giant-rate-161451463.html)
+
+---
+
 ### ⚖️ TSMC Adds $100 Billion To Arizona Chipmaking Buildout
 - **題材**: `半導體先進製程` | **重要性**: `60`
 - **來源**: Slashdot.org (2026-12-05T16:00:00Z)
@@ -127,61 +145,21 @@
 
 ---
 
-### 🚀 Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: 9to5Mac (2026-12-04T21:50:32Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Tim Cook attended the groundbreaking ceremony for TSMC’s latest expansion in Arizona today and highlighted Apple’s growing use of US-made chips as part of the company’s American Manufacturing Program. Here are the details.
-
-
-
- more…
-- [原文連結](https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/)
-
----
-
-### 🚀 Trump joins TSMC groundbreaking for Arizona chip campus
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: Al Jazeera English (2026-12-04T21:02:42Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.
-- [原文連結](https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus)
-
----
-
-### ⚖️ Amazon's next AI chip is set to use Samsung and SK Hynix HBM memory
+### ⚠️ Cheap PCs are getting squeezed out of the market
 - **題材**: `HBM記憶體` | **重要性**: `60`
-- **來源**: GSMArena.com (2026-12-04T20:53:02Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung has already been shipping HBM4 to customers since February, and it started sampling the faster, higher-capacity HBM4E in May. Now Nafea Bshara, Amazon's vice president of semiconductor design, has told The Korea Economic Daily that the company is in t…
-- [原文連結](https://www.gsmarena.com/amazons_next_ai_chip_is_set_to_use_samsung_and_sk_hynix_hbm_memory-news-75781.php)
+- **來源**: Windows Central (2026-12-02T19:31:59Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: IDC expects global PC shipments to fall from 255 million in 2026 to 227 million in 2027, a decline of 11.2%, as soaring memory costs squeeze manufacturers and hollow out the affordable end of the market. The firm doesn’t expect supply relief before the second…
+- [原文連結](https://www.windowscentral.com/hardware/idc-analyst-forecast-global-pc-sales-2027-2028)
 
 ---
 
-### ⚠️ Iran seeks collective cooperation as it hosts ECO summit months into war
+### ⚠️ Toy Prices Are Rising Faster Than Inflation. What Gives?
 - **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Al Jazeera English (2026-12-04T20:05:19Z)
+- **來源**: CNET (2026-12-01T00:28:49Z)
 - **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.
-- [原文連結](https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war)
-
----
-
-### ⚖️ Samsung’s new 4nm optical engine solution makes AI data centers faster, more efficient
-- **題材**: `光通訊與矽光子` | **重要性**: `60`
-- **來源**: SamMobile (2026-12-04T11:12:07Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung has designed a completely new solution to make AI systems inside data centers faster and far more power-efficient. It is an optical interconnect that converts electrical signals into light and vice versa to link AI chips across large clusters. Samsung…
-- [原文連結](https://www.sammobile.com/news/samsung-develops-4nm-optical-engine-ai-data-centers-faster-efficient/)
-
----
-
-### ⚠️ 6 investing strategies for 2027 as markets exit a tumultuous year
-- **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Business Insider (2026-12-04T10:30:01Z)
-- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Investors may need to adjust their portfolios in 2027 as markets enter a new risk environment, Janus Henderson says.
-- [原文連結](https://www.businessinsider.com/stock-market-investing-strategies-outlook-2027-volatility-2026-12)
+- **摘要**: Government data shows the steepest toy price climb in 50 years, linked to oil prices, tariffs and component shortages.
+- [原文連結](https://www.cnet.com/news/rising-toy-prices-inflation-us-iran-war-oil/)
 
 ---
 
