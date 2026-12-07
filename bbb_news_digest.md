@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-07T04:01:03.227207+00:00
+> 更新時間：2026-12-07T09:14:52.180914+00:00
 
 ### ⚠️ Tech Forum 2027: Laser shortages for AI optics could last until 2029
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -7,15 +7,6 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027, with supply unlikely to ease significantly before 2029 as chipmakers step up efforts to secure key components for AI data centers.
 - [原文連結](https://www.digitimes.com/news/a20261202VL235/laser-optics-cpo-production-shipments-2027.html)
-
----
-
-### 🚀 TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment
-- **題材**: `半導體先進製程` | **重要性**: `83`
-- **來源**: Digitimes (2026-12-04T05:45:30Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: TSMC is expanding its semiconductor footprint in Japan, extending its Kumamoto investment from mature-process foundry manufacturing to 3nm advanced processes. In February 2026, TSMC announced it would upgrade the process technology planned for JASM's second K…
-- [原文連結](https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html)
 
 ---
 
@@ -34,6 +25,15 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Optical lens manufacturer Calin Technology (Calin) announced at an investor conference on December 3 that it expects automotive orders to enter a new growth phase between 2027 and 2028, alongside rising demand for infrared-related products. The company also p…
 - [原文連結](https://www.digitimes.com/news/a20261204PD223/calin-leo-cpo-expansion-asia.html)
+
+---
+
+### 🚀 TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment
+- **題材**: `半導體先進製程` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-04T05:45:30Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: TSMC is expanding its semiconductor footprint in Japan, extending its Kumamoto investment from mature-process foundry manufacturing to 3nm advanced processes. In February 2026, TSMC announced it would upgrade the process technology planned for JASM's second K…
+- [原文連結](https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html)
 
 ---
 
