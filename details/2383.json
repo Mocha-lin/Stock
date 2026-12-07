@@ -1,11 +1,11 @@
 {
   "id": "2383",
   "name": "台光電",
-  "lastUpdated": "2026-12-07 00:03:45",
+  "lastUpdated": "2026-12-08 04:25:09",
   "basicInfo": {
-    "price": "4470.00",
-    "change": "-125.00",
-    "changePercent": "-2.72%"
+    "price": "4025.00",
+    "change": "-445.00",
+    "changePercent": "-9.96%"
   },
   "status": null,
   "themes": [],
@@ -568,6 +568,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-07",
+        "foreign_lots": -574.66,
+        "it_lots": 70.0,
+        "dealer_lots": -41.296,
+        "sum_lots": -545.956,
+        "pct_float": -0.015236501562425434
+      },
+      {
         "date": "2026-12-04",
         "foreign_lots": -396.949,
         "it_lots": 674.878,
@@ -678,14 +686,6 @@
         "dealer_lots": 64.584,
         "sum_lots": 949.8030000000001,
         "pct_float": 0.026507035170410004
-      },
-      {
-        "date": "2026-11-16",
-        "foreign_lots": -170.273,
-        "it_lots": -10.257,
-        "dealer_lots": 4.038000000000001,
-        "sum_lots": -176.492,
-        "pct_float": -0.004925526294711643
       }
     ],
     "returns_table": [
@@ -711,7 +711,7 @@
       },
       {
         "year": 2022,
-        "return_pct": -34.597911271610535,
+        "return_pct": -34.59790508003386,
         "period": "01/03~12/30"
       }
     ],
@@ -720,7 +720,7 @@
       "dataset": "structure_c_score",
       "stock_id": "2383",
       "ticker": "2383.TW",
-      "asof": "2026-12-04",
+      "asof": "2026-12-07",
       "c_score": 1.2412040793146564,
       "benchmark_pe": 67.63940762925915,
       "source": [
@@ -996,14 +996,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 277.55263157894734,
+          "avg_price": 277.6666666666667,
           "eps": 4.47,
           "revenue_q": null,
-          "pe_ratio": 62.09231131520075,
+          "pe_ratio": 62.11782252050709,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.9179901701022753,
+          "deviation": 0.9183673349267542,
           "theo_price": 302.3481521027884
         }
       ],
@@ -1017,27 +1017,6 @@
       "stock_name": "台光電"
     },
     "kline_data": [
-      {
-        "date": "2026-06-12",
-        "symbol": "2383.TW",
-        "open": 5500.0,
-        "high": 5500.0,
-        "low": 4750.0,
-        "close": 4830.0,
-        "volume": 3777169.0,
-        "adjclose": 4808.04541015625,
-        "dividends": 0.0,
-        "MA5": 4940.0,
-        "MA20": 4931.0,
-        "MA60": 4169.833333333333,
-        "bb_mid": 4931.0,
-        "bb_up": 5466.524042410806,
-        "bb_dn": 4395.475957589194,
-        "DIF": 128.7298439274764,
-        "DEA": 182.16054495916012,
-        "HIST": -106.8614020633675,
-        "volume_lot": 3777.169
-      },
       {
         "date": "2026-06-15",
         "symbol": "2383.TW",
@@ -3536,6 +3515,27 @@
         "DEA": -258.9844390766517,
         "HIST": 352.6045200483079,
         "volume_lot": 6293.78
+      },
+      {
+        "date": "2026-12-07",
+        "symbol": "2383.TW",
+        "open": 4230.0,
+        "high": 4315.0,
+        "low": 4025.0,
+        "close": null,
+        "volume": 5216118.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -82.68217905249776,
+        "DEA": -223.7239870718209,
+        "HIST": 282.0836160386463,
+        "volume_lot": 5216.118
       }
     ]
   }

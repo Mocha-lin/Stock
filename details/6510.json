@@ -1,11 +1,11 @@
 {
   "id": "6510",
   "name": "精測",
-  "lastUpdated": "2026-12-07 00:03:45",
+  "lastUpdated": "2026-12-08 04:25:09",
   "basicInfo": {
-    "price": "2635.00",
-    "change": "-185.00",
-    "changePercent": "-6.56%"
+    "price": "2375.00",
+    "change": "-260.00",
+    "changePercent": "-9.87%"
   },
   "status": "⚡ BUY",
   "themes": [
@@ -681,6 +681,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-07",
+        "foreign_lots": 144.992,
+        "it_lots": -84.0,
+        "dealer_lots": 10.893,
+        "sum_lots": 71.88499999999999,
+        "pct_float": 0.02183023526303482
+      },
+      {
         "date": "2026-12-04",
         "foreign_lots": 3.331,
         "it_lots": -101.0,
@@ -791,14 +799,6 @@
         "dealer_lots": 99.965,
         "sum_lots": 249.725,
         "pct_float": 0.07583717745094765
-      },
-      {
-        "date": "2026-11-16",
-        "foreign_lots": 150.655,
-        "it_lots": -0.5,
-        "dealer_lots": 31.915000000000003,
-        "sum_lots": 182.07,
-        "pct_float": 0.05529152026626904
       }
     ],
     "c_score_data": {
@@ -806,7 +806,7 @@
       "dataset": "structure_c_score",
       "stock_id": "6510",
       "ticker": "6510.TWO",
-      "asof": "2026-12-04",
+      "asof": "2026-12-07",
       "c_score": 2.39458285400305,
       "benchmark_pe": 113.06397306397305,
       "source": [
@@ -1082,14 +1082,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 663.3157894736842,
+          "avg_price": 663.1111111111111,
           "eps": 8.55,
           "revenue_q": null,
-          "pe_ratio": 77.58079409048936,
+          "pe_ratio": 77.55685510071474,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.6861672377866392,
+          "deviation": 0.6859555081867862,
           "theo_price": 966.6969696969696
         }
       ],
@@ -1115,17 +1115,17 @@
       },
       {
         "year": 2024,
-        "return_pct": 60.82001229269629,
+        "return_pct": 60.820000998414514,
         "period": "01/02~12/31"
       },
       {
         "year": 2023,
-        "return_pct": 21.10451211933706,
+        "return_pct": 21.10452543344925,
         "period": "01/03~12/29"
       },
       {
         "year": 2022,
-        "return_pct": -31.01811627038018,
+        "return_pct": -31.018109805562176,
         "period": "01/03~12/30"
       }
     ],
@@ -2022,27 +2022,6 @@
     ],
     "facilities_data": [],
     "kline_data": [
-      {
-        "date": "2026-06-12",
-        "symbol": "6510.TWO",
-        "open": 3465.0,
-        "high": 3620.0,
-        "low": 3370.0,
-        "close": 3610.0,
-        "volume": 984337.0,
-        "adjclose": 3590.634521484375,
-        "dividends": 0.0,
-        "MA5": 3431.0,
-        "MA20": 3379.0,
-        "MA60": 3512.333333333333,
-        "bb_mid": 3379.0,
-        "bb_up": 3666.812438925156,
-        "bb_dn": 3091.1875610748443,
-        "DIF": -42.27667545444683,
-        "DEA": -67.31605995782607,
-        "HIST": 50.07876900675848,
-        "volume_lot": 984.337
-      },
       {
         "date": "2026-06-15",
         "symbol": "6510.TWO",
@@ -4541,6 +4520,27 @@
         "DEA": -105.24308362645964,
         "HIST": 68.36120842397636,
         "volume_lot": 746.375
+      },
+      {
+        "date": "2026-12-07",
+        "symbol": "6510.TWO",
+        "open": 2600.0,
+        "high": 2600.0,
+        "low": 2375.0,
+        "close": null,
+        "volume": 541354.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -71.06247941447145,
+        "DEA": -98.406962784062,
+        "HIST": 54.6889667391811,
+        "volume_lot": 541.354
       }
     ],
     "valuation": {

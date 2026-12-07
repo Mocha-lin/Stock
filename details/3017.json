@@ -1,11 +1,11 @@
 {
   "id": "3017",
   "name": "奇鋐",
-  "lastUpdated": "2026-12-07 00:03:45",
+  "lastUpdated": "2026-12-08 04:25:09",
   "basicInfo": {
-    "price": "2855.00",
-    "change": "-190.00",
-    "changePercent": "-6.24%"
+    "price": "2570.00",
+    "change": "-285.00",
+    "changePercent": "-9.98%"
   },
   "status": "⚡ BUY",
   "themes": [],
@@ -144,6 +144,12 @@
   "financials": {
     "revenue_trend": [
       {
+        "month": "2026/11",
+        "revenue": "241.31",
+        "mom": "9.18",
+        "yoy": "38.82"
+      },
+      {
         "month": "2026/10",
         "revenue": "221.03",
         "mom": "5.16",
@@ -280,12 +286,6 @@
         "revenue": "66.31",
         "mom": "-7.80",
         "yoy": "18.03"
-      },
-      {
-        "month": "2024/11",
-        "revenue": "71.92",
-        "mom": "1.57",
-        "yoy": "28.70"
       }
     ],
     "eps_table": [
@@ -683,6 +683,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-07",
+        "foreign_lots": 301.434,
+        "it_lots": -191.0,
+        "dealer_lots": 96.247,
+        "sum_lots": 206.68100000000004,
+        "pct_float": 0.005080627656543563
+      },
+      {
         "date": "2026-12-04",
         "foreign_lots": -307.301,
         "it_lots": 131.967,
@@ -793,14 +801,6 @@
         "dealer_lots": 363.552,
         "sum_lots": -450.12299999999993,
         "pct_float": -0.011064913381715578
-      },
-      {
-        "date": "2026-11-16",
-        "foreign_lots": -847.318,
-        "it_lots": 40.76,
-        "dealer_lots": 257.11400000000003,
-        "sum_lots": -549.444,
-        "pct_float": -0.01350641995210939
       }
     ],
     "c_score_data": {
@@ -808,7 +808,7 @@
       "dataset": "structure_c_score",
       "stock_id": "3017",
       "ticker": "3017.TW",
-      "asof": "2026-12-04",
+      "asof": "2026-12-07",
       "c_score": 1.1070858903855536,
       "benchmark_pe": 70.62133438255583,
       "source": [
@@ -1084,14 +1084,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 86.70496127479954,
+          "avg_price": 86.62316131591797,
           "eps": 2.01,
           "revenue_q": null,
-          "pe_ratio": 43.13679665412913,
+          "pe_ratio": 43.096100157173126,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.6108182043185005,
+          "deviation": 0.6102419408237391,
           "theo_price": 141.9488821089372
         }
       ],
@@ -1127,7 +1127,7 @@
       },
       {
         "year": 2022,
-        "return_pct": 30.64413050617216,
+        "return_pct": 30.644142739559022,
         "period": "01/03~12/30"
       }
     ],
@@ -2022,27 +2022,6 @@
     ],
     "facilities_data": [],
     "kline_data": [
-      {
-        "date": "2026-06-12",
-        "symbol": "3017.TW",
-        "open": 2465.0,
-        "high": 2480.0,
-        "low": 2380.0,
-        "close": 2405.0,
-        "volume": 2348209.0,
-        "adjclose": 2390.81689453125,
-        "dividends": 0.0,
-        "MA5": 2443.0,
-        "MA20": 2564.5,
-        "MA60": 2444.5,
-        "bb_mid": 2564.5,
-        "bb_up": 2867.3679580279604,
-        "bb_dn": 2261.63204197204,
-        "DIF": -15.4809228361637,
-        "DEA": 27.783753063561804,
-        "HIST": -86.529351799451,
-        "volume_lot": 2348.209
-      },
       {
         "date": "2026-06-15",
         "symbol": "3017.TW",
@@ -4541,6 +4520,27 @@
         "DEA": -79.65951224181984,
         "HIST": 121.05352739013694,
         "volume_lot": 2687.457
+      },
+      {
+        "date": "2026-12-07",
+        "symbol": "3017.TW",
+        "open": 2715.0,
+        "high": 2770.0,
+        "low": 2570.0,
+        "close": null,
+        "volume": 3004566.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -19.13274854675137,
+        "DEA": -67.55415950280616,
+        "HIST": 96.84282191210956,
+        "volume_lot": 3004.566
       }
     ],
     "valuation": {

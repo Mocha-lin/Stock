@@ -1,11 +1,11 @@
 {
   "id": "6187",
   "name": "萬潤",
-  "lastUpdated": "2026-12-07 00:03:45",
+  "lastUpdated": "2026-12-08 04:25:09",
   "basicInfo": {
-    "price": "810.00",
-    "change": "-47.00",
-    "changePercent": "-5.48%"
+    "price": "732.00",
+    "change": "-78.00",
+    "changePercent": "-9.63%"
   },
   "status": null,
   "themes": [],
@@ -568,6 +568,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-07",
+        "foreign_lots": 195.25,
+        "it_lots": 0.0,
+        "dealer_lots": -24.466,
+        "sum_lots": 170.784,
+        "pct_float": 0.017380331112079036
+      },
+      {
         "date": "2026-12-04",
         "foreign_lots": -140.477,
         "it_lots": 29.0,
@@ -678,14 +686,6 @@
         "dealer_lots": 1.4220000000000002,
         "sum_lots": -203.517,
         "pct_float": -0.020711500181146883
-      },
-      {
-        "date": "2026-11-16",
-        "foreign_lots": -167.804,
-        "it_lots": -137.7,
-        "dealer_lots": -37.302,
-        "sum_lots": -342.80600000000004,
-        "pct_float": -0.03488665089942481
       }
     ],
     "returns_table": [
@@ -720,7 +720,7 @@
       "dataset": "structure_c_score",
       "stock_id": "6187",
       "ticker": "6187.TWO",
-      "asof": "2026-12-04",
+      "asof": "2026-12-07",
       "c_score": 0.9929443453777861,
       "benchmark_pe": 103.60835243188184,
       "source": [
@@ -996,14 +996,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 116.28947368421052,
+          "avg_price": 116.19444444444444,
           "eps": 0.8,
           "revenue_q": null,
-          "pe_ratio": 145.36184210526315,
+          "pe_ratio": 145.24305555555554,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 1.4029934719870436,
+          "deviation": 1.4018469761021128,
           "theo_price": 82.88668194550547
         }
       ],
@@ -1017,27 +1017,6 @@
       "stock_name": "萬潤"
     },
     "kline_data": [
-      {
-        "date": "2026-06-12",
-        "symbol": "6187.TWO",
-        "open": 1100.0,
-        "high": 1110.0,
-        "low": 1055.0,
-        "close": 1085.0,
-        "volume": 1906129.0,
-        "adjclose": 1071.38134765625,
-        "dividends": 0.0,
-        "MA5": 1078.0,
-        "MA20": 1109.5,
-        "MA60": 1076.4333333333334,
-        "bb_mid": 1109.5,
-        "bb_up": 1215.419780966537,
-        "bb_dn": 1003.580219033463,
-        "DIF": -11.45943159038302,
-        "DEA": -2.5201268106256114,
-        "HIST": -17.878609559514814,
-        "volume_lot": 1906.129
-      },
       {
         "date": "2026-06-15",
         "symbol": "6187.TWO",
@@ -3536,6 +3515,27 @@
         "DEA": -116.12703996475096,
         "HIST": 58.16717842730745,
         "volume_lot": 2042.69
+      },
+      {
+        "date": "2026-12-07",
+        "symbol": "6187.TWO",
+        "open": 772.0,
+        "high": 785.0,
+        "low": 729.0,
+        "close": null,
+        "volume": 1342172.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -87.04345075109723,
+        "DEA": -110.3103221220202,
+        "HIST": 46.53374274184597,
+        "volume_lot": 1342.172
       }
     ]
   }

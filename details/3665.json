@@ -1,11 +1,11 @@
 {
   "id": "3665",
   "name": "貿聯-KY",
-  "lastUpdated": "2026-12-07 00:03:45",
+  "lastUpdated": "2026-12-08 04:25:09",
   "basicInfo": {
-    "price": "1665.00",
-    "change": "-125.00",
-    "changePercent": "-6.98%"
+    "price": "1500.00",
+    "change": "-165.00",
+    "changePercent": "-9.91%"
   },
   "status": null,
   "themes": [],
@@ -682,6 +682,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-07",
+        "foreign_lots": -15.862,
+        "it_lots": -35.0,
+        "dealer_lots": -11.243000000000002,
+        "sum_lots": -62.105000000000004,
+        "pct_float": -0.0031118096948367165
+      },
+      {
         "date": "2026-12-04",
         "foreign_lots": 740.084,
         "it_lots": -826.0,
@@ -792,14 +800,6 @@
         "dealer_lots": 62.577,
         "sum_lots": 531.039,
         "pct_float": 0.026608039747788338
-      },
-      {
-        "date": "2026-11-16",
-        "foreign_lots": -595.424,
-        "it_lots": 1078.8,
-        "dealer_lots": -34.969,
-        "sum_lots": 448.407,
-        "pct_float": 0.022467711936762697
       }
     ],
     "c_score_data": {
@@ -807,7 +807,7 @@
       "dataset": "structure_c_score",
       "stock_id": "3665",
       "ticker": "3665.TW",
-      "asof": "2026-12-04",
+      "asof": "2026-12-07",
       "c_score": 1.1635864726430194,
       "benchmark_pe": 67.13626860507125,
       "source": [
@@ -1083,14 +1083,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 244.93725826865747,
+          "avg_price": 245.05865308973523,
           "eps": 4.2,
           "revenue_q": null,
-          "pe_ratio": 58.318394825870826,
+          "pe_ratio": 58.347298354698864,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.868657076682776,
+          "deviation": 0.8690875970174413,
           "theo_price": 281.9723281412993
         }
       ],
@@ -1111,7 +1111,7 @@
       },
       {
         "year": 2025,
-        "return_pct": 156.81193649271904,
+        "return_pct": 156.8119632077663,
         "period": "01/02~12/31"
       },
       {
@@ -1121,12 +1121,12 @@
       },
       {
         "year": 2023,
-        "return_pct": 17.098369752989086,
+        "return_pct": 17.098378021429884,
         "period": "01/03~12/29"
       },
       {
         "year": 2022,
-        "return_pct": -7.448575284502268,
+        "return_pct": -7.448569172186604,
         "period": "01/03~12/30"
       }
     ],
@@ -2021,28 +2021,6 @@
     ],
     "facilities_data": [],
     "kline_data": [
-      {
-        "date": "2026-06-12",
-        "symbol": "3665.TW",
-        "open": 2300.0,
-        "high": 2350.0,
-        "low": 2235.0,
-        "close": 2310.0,
-        "volume": 3902739.0,
-        "adjclose": 2289.933837890625,
-        "dividends": 0.0,
-        "splits": 0.0,
-        "MA5": 2175.0,
-        "MA20": 2158.75,
-        "MA60": 2253.083333333333,
-        "bb_mid": 2158.75,
-        "bb_up": 2365.1204193919325,
-        "bb_dn": 1952.3795806080675,
-        "DIF": -39.67671170775702,
-        "DEA": -51.72469932624798,
-        "HIST": 24.095975236981914,
-        "volume_lot": 3902.739
-      },
       {
         "date": "2026-06-15",
         "symbol": "3665.TW",
@@ -4660,6 +4638,28 @@
         "DEA": -47.01266151548756,
         "HIST": 86.80948043329424,
         "volume_lot": 3701.601
+      },
+      {
+        "date": "2026-12-07",
+        "symbol": "3665.TW",
+        "open": 1600.0,
+        "high": 1610.0,
+        "low": 1500.0,
+        "close": null,
+        "volume": 2163222.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "splits": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -3.607921298840438,
+        "DEA": -38.331713472158135,
+        "HIST": 69.4475843466354,
+        "volume_lot": 2163.222
       }
     ],
     "valuation": {

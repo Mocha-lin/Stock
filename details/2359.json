@@ -1,11 +1,11 @@
 {
   "id": "2359",
   "name": "所羅門",
-  "lastUpdated": "2026-12-07 00:03:45",
+  "lastUpdated": "2026-12-08 04:25:09",
   "basicInfo": {
-    "price": "93.60",
-    "change": "-1.40",
-    "changePercent": "-1.47%"
+    "price": "88.40",
+    "change": "-5.20",
+    "changePercent": "-5.56%"
   },
   "status": null,
   "themes": [],
@@ -568,6 +568,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-07",
+        "foreign_lots": 334.863,
+        "it_lots": 0.0,
+        "dealer_lots": -14.922,
+        "sum_lots": 319.941,
+        "pct_float": 0.018658596113280898
+      },
+      {
         "date": "2026-12-04",
         "foreign_lots": -868.695,
         "it_lots": 0.0,
@@ -678,14 +686,6 @@
         "dealer_lots": -3.532,
         "sum_lots": 67.492,
         "pct_float": 0.003936056863226515
-      },
-      {
-        "date": "2026-11-16",
-        "foreign_lots": 76.14,
-        "it_lots": 0.0,
-        "dealer_lots": -29.064,
-        "sum_lots": 47.076,
-        "pct_float": 0.0027454189073260744
       }
     ],
     "returns_table": [
@@ -696,17 +696,17 @@
       },
       {
         "year": 2025,
-        "return_pct": -23.12804829370866,
+        "return_pct": -23.12804105688627,
         "period": "01/02~12/31"
       },
       {
         "year": 2024,
-        "return_pct": 332.53662669577267,
+        "return_pct": 332.53654371016177,
         "period": "01/02~12/31"
       },
       {
         "year": 2023,
-        "return_pct": 49.773035395598185,
+        "return_pct": 49.77302417283942,
         "period": "01/03~12/29"
       },
       {
@@ -720,7 +720,7 @@
       "dataset": "structure_c_score",
       "stock_id": "2359",
       "ticker": "2359.TW",
-      "asof": "2026-12-04",
+      "asof": "2026-12-07",
       "c_score": 9.237529275898172,
       "benchmark_pe": 40.33031020950578,
       "source": [
@@ -996,14 +996,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 18.573684290835732,
+          "avg_price": 18.650000042385525,
           "eps": 0.5,
           "revenue_q": null,
-          "pe_ratio": 37.147368581671465,
+          "pe_ratio": 37.30000008477105,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.9210781764062875,
+          "deviation": 0.9248627122133939,
           "theo_price": 20.16515510475289
         }
       ],
@@ -1017,27 +1017,6 @@
       "stock_name": "所羅門"
     },
     "kline_data": [
-      {
-        "date": "2026-06-12",
-        "symbol": "2359.TW",
-        "open": 138.0,
-        "high": 139.0,
-        "low": 134.0,
-        "close": 134.5,
-        "volume": 2255624.0,
-        "adjclose": 133.53237915039062,
-        "dividends": 0.0,
-        "MA5": 135.9,
-        "MA20": 139.3,
-        "MA60": 123.75,
-        "bb_mid": 139.3,
-        "bb_up": 150.14158659975632,
-        "bb_dn": 128.4584134002437,
-        "DIF": 2.78410329172479,
-        "DEA": 4.508356273513951,
-        "HIST": -3.448505963578322,
-        "volume_lot": 2255.624
-      },
       {
         "date": "2026-06-15",
         "symbol": "2359.TW",
@@ -3536,6 +3515,27 @@
         "DEA": -8.475599806324665,
         "HIST": 6.291702312318588,
         "volume_lot": 8650.634
+      },
+      {
+        "date": "2026-12-07",
+        "symbol": "2359.TW",
+        "open": 91.5,
+        "high": 92.1999969482422,
+        "low": 85.0,
+        "close": null,
+        "volume": 2230705.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -5.329748650165371,
+        "DEA": -7.846429575092806,
+        "HIST": 5.03336184985487,
+        "volume_lot": 2230.705
       }
     ]
   }

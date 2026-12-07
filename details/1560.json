@@ -1,11 +1,11 @@
 {
   "id": "1560",
   "name": "中砂",
-  "lastUpdated": "2026-12-07 00:03:45",
+  "lastUpdated": "2026-12-08 04:25:09",
   "basicInfo": {
-    "price": "739.00",
-    "change": "-23.00",
-    "changePercent": "-3.02%"
+    "price": "715.00",
+    "change": "-24.00",
+    "changePercent": "-3.25%"
   },
   "status": null,
   "themes": [],
@@ -568,6 +568,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-07",
+        "foreign_lots": -423.543,
+        "it_lots": 513.0,
+        "dealer_lots": -6.753,
+        "sum_lots": 82.704,
+        "pct_float": 0.005441593210904504
+      },
+      {
         "date": "2026-12-04",
         "foreign_lots": -110.671,
         "it_lots": 61.0,
@@ -678,14 +686,6 @@
         "dealer_lots": -3.75,
         "sum_lots": -87.009,
         "pct_float": -0.005724845033947451
-      },
-      {
-        "date": "2026-11-16",
-        "foreign_lots": 276.151,
-        "it_lots": -389.0,
-        "dealer_lots": -9.22,
-        "sum_lots": -122.06899999999999,
-        "pct_float": -0.008031653144490012
       }
     ],
     "returns_table": [
@@ -720,7 +720,7 @@
       "dataset": "structure_c_score",
       "stock_id": "1560",
       "ticker": "1560.TW",
-      "asof": "2026-12-04",
+      "asof": "2026-12-07",
       "c_score": 1.0315272690605735,
       "benchmark_pe": 133.50868159282203,
       "source": [
@@ -996,14 +996,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 95.84210446006374,
+          "avg_price": 96.19444359673395,
           "eps": 1.62,
           "revenue_q": null,
-          "pe_ratio": 59.16179287658255,
+          "pe_ratio": 59.37928617082342,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.44313068012322676,
+          "deviation": 0.4447597374372986,
           "theo_price": 216.2840641803717
         }
       ],
@@ -1017,27 +1017,6 @@
       "stock_name": "中砂"
     },
     "kline_data": [
-      {
-        "date": "2026-06-12",
-        "symbol": "1560.TW",
-        "open": 650.0,
-        "high": 662.0,
-        "low": 636.0,
-        "close": 652.0,
-        "volume": 1240367.0,
-        "adjclose": 647.6573486328125,
-        "dividends": 0.0,
-        "MA5": 640.6,
-        "MA20": 682.05,
-        "MA60": 576.3333333333334,
-        "bb_mid": 682.05,
-        "bb_up": 763.3727520439309,
-        "bb_dn": 600.727247956069,
-        "DIF": 12.31440176066235,
-        "DEA": 27.272436599255705,
-        "HIST": -29.916069677186712,
-        "volume_lot": 1240.367
-      },
       {
         "date": "2026-06-15",
         "symbol": "1560.TW",
@@ -3536,6 +3515,27 @@
         "DEA": -39.7785927989482,
         "HIST": 47.87018067367755,
         "volume_lot": 1388.332
+      },
+      {
+        "date": "2026-12-07",
+        "symbol": "1560.TW",
+        "open": 714.0,
+        "high": 736.0,
+        "low": 676.0,
+        "close": null,
+        "volume": 1976255.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -15.843502462109427,
+        "DEA": -34.99157473158045,
+        "HIST": 38.296144538942045,
+        "volume_lot": 1976.255
       }
     ]
   }

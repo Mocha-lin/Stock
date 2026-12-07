@@ -1,11 +1,11 @@
 {
   "id": "3037",
   "name": "欣興",
-  "lastUpdated": "2026-12-07 00:03:45",
+  "lastUpdated": "2026-12-08 04:25:09",
   "basicInfo": {
-    "price": "788.00",
-    "change": "-38.00",
-    "changePercent": "-4.60%"
+    "price": "710.00",
+    "change": "-78.00",
+    "changePercent": "-9.90%"
   },
   "status": null,
   "themes": [],
@@ -568,6 +568,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-07",
+        "foreign_lots": -1555.284,
+        "it_lots": -254.0,
+        "dealer_lots": -305.698,
+        "sum_lots": -2114.982,
+        "pct_float": -0.012865505898200316
+      },
+      {
         "date": "2026-12-04",
         "foreign_lots": -702.999,
         "it_lots": -1924.495,
@@ -678,14 +686,6 @@
         "dealer_lots": 528.145,
         "sum_lots": 132.82399999999916,
         "pct_float": 0.0008079728127343628
-      },
-      {
-        "date": "2026-11-16",
-        "foreign_lots": -3544.035,
-        "it_lots": -1058.985,
-        "dealer_lots": 47.147,
-        "sum_lots": -4555.873,
-        "pct_float": -0.027713527090514986
       }
     ],
     "returns_table": [
@@ -720,7 +720,7 @@
       "dataset": "structure_c_score",
       "stock_id": "3037",
       "ticker": "3037.TW",
-      "asof": "2026-12-04",
+      "asof": "2026-12-07",
       "c_score": 10.018074831508686,
       "benchmark_pe": 90.95302452760117,
       "source": [
@@ -996,14 +996,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 225.78947368421052,
+          "avg_price": 226.16666666666666,
           "eps": 3.38,
           "revenue_q": null,
-          "pe_ratio": 66.80161943319838,
+          "pe_ratio": 66.91321499013807,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.7344628700382179,
+          "deviation": 0.7356898282127183,
           "theo_price": 307.42122290329195
         }
       ],
@@ -1017,27 +1017,6 @@
       "stock_name": "欣興"
     },
     "kline_data": [
-      {
-        "date": "2026-06-12",
-        "symbol": "3037.TW",
-        "open": 922.0,
-        "high": 930.0,
-        "low": 890.0,
-        "close": 902.0,
-        "volume": 15171400.0,
-        "adjclose": 900.1567993164062,
-        "dividends": 0.0,
-        "MA5": 904.0,
-        "MA20": 950.8,
-        "MA60": 773.5416666666666,
-        "bb_mid": 950.8,
-        "bb_up": 1117.4788528878182,
-        "bb_dn": 784.1211471121817,
-        "DIF": 21.076178783462296,
-        "DEA": 45.28718872330025,
-        "HIST": -48.4220198796759,
-        "volume_lot": 15171.4
-      },
       {
         "date": "2026-06-15",
         "symbol": "3037.TW",
@@ -3536,6 +3515,27 @@
         "DEA": -79.42994166951668,
         "HIST": 69.33901948685119,
         "volume_lot": 37489.221
+      },
+      {
+        "date": "2026-12-07",
+        "symbol": "3037.TW",
+        "open": 731.0,
+        "high": 745.0,
+        "low": 710.0,
+        "close": null,
+        "volume": 13900783.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -44.76043192609109,
+        "DEA": -72.49603972083156,
+        "HIST": 55.47121558948095,
+        "volume_lot": 13900.783
       }
     ]
   }

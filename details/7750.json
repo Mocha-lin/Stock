@@ -1,11 +1,11 @@
 {
   "id": "7750",
   "name": "新代",
-  "lastUpdated": "2026-12-07 00:03:45",
+  "lastUpdated": "2026-12-08 04:25:09",
   "basicInfo": {
-    "price": "1315.00",
-    "change": "-85.00",
-    "changePercent": "-6.07%"
+    "price": "1190.00",
+    "change": "-125.00",
+    "changePercent": "-9.51%"
   },
   "status": "🟡 FLU",
   "themes": [],
@@ -568,6 +568,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-07",
+        "foreign_lots": 35.811,
+        "it_lots": 0.0,
+        "dealer_lots": -0.827,
+        "sum_lots": 34.984,
+        "pct_float": 0.0048695071196915496
+      },
+      {
         "date": "2026-12-04",
         "foreign_lots": -50.939,
         "it_lots": 0.0,
@@ -678,14 +686,6 @@
         "dealer_lots": 4.611,
         "sum_lots": 170.523,
         "pct_float": 0.023735506590760406
-      },
-      {
-        "date": "2026-11-16",
-        "foreign_lots": -28.834,
-        "it_lots": 6.0,
-        "dealer_lots": 1.7080000000000002,
-        "sum_lots": -21.125999999999998,
-        "pct_float": -0.0029405787620227436
       }
     ],
     "returns_table": [
@@ -710,7 +710,7 @@
       "dataset": "structure_c_score",
       "stock_id": "7750",
       "ticker": "7750.TW",
-      "asof": "2026-12-04",
+      "asof": "2026-12-07",
       "c_score": 1.0234998344509239,
       "benchmark_pe": 76.8380956824916,
       "source": [
@@ -899,27 +899,6 @@
       "stock_name": "新代"
     },
     "kline_data": [
-      {
-        "date": "2026-06-12",
-        "symbol": "7750.TW",
-        "open": 2150.0,
-        "high": 2270.0,
-        "low": 2110.0,
-        "close": 2230.0,
-        "volume": 449101.0,
-        "adjclose": 2230.0,
-        "dividends": 0.0,
-        "MA5": 2171.0,
-        "MA20": 2338.25,
-        "MA60": 2061.0,
-        "bb_mid": 2338.25,
-        "bb_up": 2628.4098697270224,
-        "bb_dn": 2048.0901302729776,
-        "DIF": -39.0022008459523,
-        "DEA": 4.370867367452567,
-        "HIST": -86.74613642680974,
-        "volume_lot": 449.101
-      },
       {
         "date": "2026-06-15",
         "symbol": "7750.TW",
@@ -3418,6 +3397,27 @@
         "DEA": -138.4329072292564,
         "HIST": 71.32306950501959,
         "volume_lot": 391.105
+      },
+      {
+        "date": "2026-12-07",
+        "symbol": "7750.TW",
+        "open": 1290.0,
+        "high": 1290.0,
+        "low": 1185.0,
+        "close": null,
+        "volume": 433569.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -102.7713724767466,
+        "DEA": -131.30060027875442,
+        "HIST": 57.05845560401565,
+        "volume_lot": 433.569
       }
     ]
   }

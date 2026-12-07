@@ -1,11 +1,11 @@
 {
   "id": "3450",
   "name": "聯鈞",
-  "lastUpdated": "2026-12-07 00:03:45",
+  "lastUpdated": "2026-12-08 04:25:09",
   "basicInfo": {
-    "price": "312.00",
-    "change": "-15.00",
-    "changePercent": "-4.59%"
+    "price": "281.00",
+    "change": "-31.00",
+    "changePercent": "-9.94%"
   },
   "status": null,
   "themes": [],
@@ -28,6 +28,12 @@
   },
   "financials": {
     "revenue_trend": [
+      {
+        "month": "2026/11",
+        "revenue": "12.18",
+        "mom": "-0.20",
+        "yoy": "92.95"
+      },
       {
         "month": "2026/10",
         "revenue": "12.20",
@@ -165,12 +171,6 @@
         "revenue": "8.25",
         "mom": "4.82",
         "yoy": "81.50"
-      },
-      {
-        "month": "2024/11",
-        "revenue": "7.87",
-        "mom": "-8.98",
-        "yoy": "62.55"
       }
     ],
     "eps_table": [
@@ -568,6 +568,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-07",
+        "foreign_lots": -1028.354,
+        "it_lots": -17.0,
+        "dealer_lots": -11.442,
+        "sum_lots": -1056.796,
+        "pct_float": -0.07254158732686534
+      },
+      {
         "date": "2026-12-04",
         "foreign_lots": -646.785,
         "it_lots": -7.0,
@@ -678,14 +686,6 @@
         "dealer_lots": -0.4060000000000006,
         "sum_lots": 738.953,
         "pct_float": 0.050723908474245856
-      },
-      {
-        "date": "2026-11-16",
-        "foreign_lots": 269.497,
-        "it_lots": 0.0,
-        "dealer_lots": -27.515,
-        "sum_lots": 241.98200000000003,
-        "pct_float": 0.01661035657263041
       }
     ],
     "returns_table": [
@@ -720,9 +720,9 @@
       "dataset": "structure_c_score",
       "stock_id": "3450",
       "ticker": "3450.TW",
-      "asof": "2026-12-04",
-      "c_score": 1.8886219202644774,
-      "benchmark_pe": 123.2212820884977,
+      "asof": "2026-12-07",
+      "c_score": 1.8894189852141319,
+      "benchmark_pe": 123.16930030691678,
       "source": [
         "FinMind",
         "yahooquery"
@@ -775,8 +775,8 @@
           "rev_growth": 98.58057934660052,
           "eps_growth": 403.2786885245901,
           "rt_weight": 0.9,
-          "deviation": 1.339845346138825,
-          "theo_price": 378.2893360116879
+          "deviation": 1.3404108080515067,
+          "theo_price": 378.1297519422345
         },
         {
           "period": "2026Q2",
@@ -787,8 +787,8 @@
           "rev_growth": 15.480439539864022,
           "eps_growth": 294.3396226415094,
           "rt_weight": 0.9,
-          "deviation": 1.6475082520178945,
-          "theo_price": 257.53247956496017
+          "deviation": 1.6482035585098187,
+          "theo_price": 257.42383764145603
         },
         {
           "period": "2026Q1",
@@ -799,8 +799,8 @@
           "rev_growth": -17.42105705635154,
           "eps_growth": -70.51282051282051,
           "rt_weight": 1.1,
-          "deviation": 3.125476039226606,
-          "theo_price": 85.0226846410634
+          "deviation": 3.126795100164702,
+          "theo_price": 84.98681721177257
         },
         {
           "period": "2025Q4",
@@ -811,8 +811,8 @@
           "rev_growth": -19.35418548928045,
           "eps_growth": -23.5,
           "rt_weight": 1.1,
-          "deviation": 1.370417835045469,
-          "theo_price": 188.5285615954015
+          "deviation": 1.3709961996249416,
+          "theo_price": 188.44902946958268
         },
         {
           "period": "2025Q3",
@@ -823,8 +823,8 @@
           "rev_growth": -1.544039090421001,
           "eps_growth": -41.346153846153854,
           "rt_weight": 1.1,
-          "deviation": 2.7721311407339626,
-          "theo_price": 75.1649820739836
+          "deviation": 2.773301077683448,
+          "theo_price": 75.13327318721923
         },
         {
           "period": "2025Q2",
@@ -835,8 +835,8 @@
           "rev_growth": 35.3691920844369,
           "eps_growth": 12.765957446808528,
           "rt_weight": 1.1,
-          "deviation": 3.083656943332794,
-          "theo_price": 65.30727950690378
+          "deviation": 3.0849583551399515,
+          "theo_price": 65.2797291626659
         },
         {
           "period": "2025Q1",
@@ -847,8 +847,8 @@
           "rev_growth": 106.30889417936622,
           "eps_growth": 654.8387096774193,
           "rt_weight": 0.9,
-          "deviation": 0.9962431057176271,
-          "theo_price": 288.3378000870846
+          "deviation": 0.9966635553864476,
+          "theo_price": 288.2161627181853
         },
         {
           "period": "2024Q4",
@@ -859,8 +859,8 @@
           "rev_growth": 66.29945134962828,
           "eps_growth": -20100.0,
           "rt_weight": 1.1,
-          "deviation": 0.9725815208562157,
-          "theo_price": 246.4425641769954
+          "deviation": 0.9729919845030889,
+          "theo_price": 246.33860061383356
         },
         {
           "period": "2024Q3",
@@ -871,8 +871,8 @@
           "rev_growth": 35.47172251046567,
           "eps_growth": -842.8571428571427,
           "rt_weight": 1.1,
-          "deviation": 1.154399952960078,
-          "theo_price": 128.1501333720376
+          "deviation": 1.1548871503872147,
+          "theo_price": 128.09607231919347
         },
         {
           "period": "2024Q2",
@@ -883,8 +883,8 @@
           "rev_growth": 28.441197646027682,
           "eps_growth": -622.2222222222223,
           "rt_weight": 1.1,
-          "deviation": 1.407768497039327,
-          "theo_price": 57.91400258159392
+          "deviation": 1.408362624913296,
+          "theo_price": 57.88957114425089
         },
         {
           "period": "2024Q1",
@@ -895,8 +895,8 @@
           "rev_growth": -0.19421343558587711,
           "eps_growth": -210.71428571428567,
           "rt_weight": 1.1,
-          "deviation": 1.7404808793713107,
-          "theo_price": 38.19859744743429
+          "deviation": 1.7412154235855901,
+          "theo_price": 38.1824830951442
         },
         {
           "period": "2023Q4",
@@ -907,8 +907,8 @@
           "rev_growth": -9.554159292687503,
           "eps_growth": -95.45454545454545,
           "rt_weight": 1.1,
-          "deviation": -48.36053896861552,
-          "theo_price": -1.232212820884977
+          "deviation": -48.38094881885855,
+          "theo_price": -1.2316930030691677
         },
         {
           "period": "2023Q3",
@@ -919,8 +919,8 @@
           "rev_growth": -27.816388448865716,
           "eps_growth": -123.33333333333334,
           "rt_weight": 1.1,
-          "deviation": -2.641809969612775,
-          "theo_price": -17.25097949238968
+          "deviation": -2.642924906439374,
+          "theo_price": -17.24370204296835
         },
         {
           "period": "2023Q2",
@@ -931,8 +931,8 @@
           "rev_growth": -25.300385002554616,
           "eps_growth": -117.64705882352942,
           "rt_weight": 1.1,
-          "deviation": -3.4078143632209827,
-          "theo_price": -11.089915387964792
+          "deviation": -3.409252580873075,
+          "theo_price": -11.08523702762251
         },
         {
           "period": "2023Q1",
@@ -943,8 +943,8 @@
           "rev_growth": -26.467721376621434,
           "eps_growth": -165.11627906976744,
           "rt_weight": 1.1,
-          "deviation": -1.1624138672061128,
-          "theo_price": -34.50195898477936
+          "deviation": -1.1629044467872354,
+          "theo_price": -34.4874040859367
         },
         {
           "period": "2022Q4",
@@ -955,8 +955,8 @@
           "rev_growth": null,
           "eps_growth": -148.88888888888889,
           "rt_weight": 1.0,
-          "deviation": -1.391678234864418,
-          "theo_price": -27.108682059469494
+          "deviation": -1.3922655720812034,
+          "theo_price": -27.09724606752169
         },
         {
           "period": "2022Q3",
@@ -967,8 +967,8 @@
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.5848348713833279,
-          "theo_price": 73.93276925309861
+          "deviation": 0.585081692291374,
+          "theo_price": 73.90158018415006
         },
         {
           "period": "2022Q2",
@@ -979,8 +979,8 @@
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.7071372804478436,
-          "theo_price": 62.842853865133826
+          "deviation": 0.7074357172788427,
+          "theo_price": 62.81634315652756
         },
         {
           "period": "2022Q1",
@@ -991,20 +991,20 @@
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.9782390265968469,
-          "theo_price": 52.985151298054014
+          "deviation": 0.9786518779103462,
+          "theo_price": 52.962799131974215
         },
         {
           "period": "2021Q4",
-          "avg_price": 55.657895138389186,
+          "avg_price": 55.61111153496636,
           "eps": 0.45,
           "revenue_q": null,
-          "pe_ratio": 123.68421141864263,
+          "pe_ratio": 123.5802478554808,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 1.003756894282373,
-          "theo_price": 55.44957693982397
+          "deviation": 1.0033364446135524,
+          "theo_price": 55.42618513811255
         }
       ],
       "notes": [
@@ -1017,27 +1017,6 @@
       "stock_name": "聯鈞"
     },
     "kline_data": [
-      {
-        "date": "2026-06-12",
-        "symbol": "3450.TW",
-        "open": 480.0,
-        "high": 482.0,
-        "low": 461.0,
-        "close": 461.0,
-        "volume": 5439573.0,
-        "adjclose": 460.07708740234375,
-        "dividends": 0.0,
-        "MA5": 470.7,
-        "MA20": 481.425,
-        "MA60": 376.40833333333336,
-        "bb_mid": 481.425,
-        "bb_up": 570.2986603274608,
-        "bb_dn": 392.55133967253926,
-        "DIF": 22.50523218634197,
-        "DEA": 34.02698102314758,
-        "HIST": -23.043497673611213,
-        "volume_lot": 5439.573
-      },
       {
         "date": "2026-06-15",
         "symbol": "3450.TW",
@@ -3536,6 +3515,27 @@
         "DEA": -35.44467343223262,
         "HIST": 18.375180654149204,
         "volume_lot": 9265.558
+      },
+      {
+        "date": "2026-12-07",
+        "symbol": "3450.TW",
+        "open": 296.0,
+        "high": 298.5,
+        "low": 281.0,
+        "close": null,
+        "volume": 2967178.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -26.257083105158017,
+        "DEA": -33.6071553668177,
+        "HIST": 14.700144523319366,
+        "volume_lot": 2967.178
       }
     ]
   }
