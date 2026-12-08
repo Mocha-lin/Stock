@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-08T08:01:13.131698+00:00
+> 更新時間：2026-12-08T11:29:56.771892+00:00
 
 ### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -109,6 +109,15 @@
 
 ---
 
+### ⚖️ SK Hynix taps TSMC, Japanese suppliers in race for custom HBM
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-07T09:12:35Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SK Hynix is strengthening its operations in Japan and expanding research and development (R&D) in Taiwan to work more closely with materials suppliers, foundries, and chip designers as major technology companies seek high-bandwidth memory (HBM) tailored to th…
+- [原文連結](https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html)
+
+---
+
 ### ⚖️ SK Hynix faces hurdles in bringing HBF to market
 - **題材**: `HBM記憶體` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-04T16:47:00Z)
@@ -133,15 +142,6 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Amazon Web Services (AWS) is in talks with Samsung Electronics and SK Hynix over supplies of next-generation high-bandwidth memory (HBM), including HBM4 and HBM4E, for its Trainium4 artificial intelligence (AI) accelerator, South Korea's Korea Economic Daily …
 - [原文連結](https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html)
-
----
-
-### ⚖️ Samsung's average HBM price could jump 150% in 2027
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-01T04:37:32Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics has completed pricing negotiations for its 2027 HBM4 supply, South Korea's KB Securities said on December 1, reiterating its forecast that the company's average selling price (ASP) for high-bandwidth memory (HBM) will rise about 150% year-…
-- [原文連結](https://www.digitimes.com/news/a20261201VL212/samsung-hbm-hbm4-price-2027.html)
 
 ---
 

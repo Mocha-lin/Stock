@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-08T08:01:13.131698+00:00",
+  "generated_at": "2026-12-08T11:29:56.771892+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 71,
@@ -456,6 +456,41 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
+      "id": "1c4781f33ee9386b",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "SK Hynix taps TSMC, Japanese suppliers in race for custom HBM",
+      "summary": "SK Hynix is strengthening its operations in Japan and expanding research and development (R&D) in Taiwan to work more closely with materials suppliers, foundries, and chip designers as major technology companies seek high-bandwidth memory (HBM) tailored to th…",
+      "original_title": "SK Hynix taps TSMC, Japanese suppliers in race for custom HBM",
+      "url": "https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-07T09:12:35Z",
+      "importance": 68,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "29f0b82756c8838a",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -540,41 +575,6 @@
       "source": "Digitimes",
       "domain": "digitimes.com",
       "published_at": "2026-12-04T03:53:14Z",
-      "importance": 63,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "615adc911805a5a9",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Samsung's average HBM price could jump 150% in 2027",
-      "summary": "Samsung Electronics has completed pricing negotiations for its 2027 HBM4 supply, South Korea's KB Securities said on December 1, reiterating its forecast that the company's average selling price (ASP) for high-bandwidth memory (HBM) will rise about 150% year-…",
-      "original_title": "Samsung's average HBM price could jump 150% in 2027",
-      "url": "https://www.digitimes.com/news/a20261201VL212/samsung-hbm-hbm4-price-2027.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-01T04:37:32Z",
       "importance": 63,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -1569,44 +1569,6 @@
       "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "83cf2658ea0cbc69",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
-      "summary": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.",
-      "original_title": "Congress Wants to Know What Jensen Huang Knew, and When",
-      "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
-      "source": "Wired",
-      "domain": "wired.com",
-      "published_at": "2026-12-01T10:30:00Z",
-      "importance": 55,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "0519eca74ddb3237",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2513,57 +2475,19 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "dd2a5f0de9aadbbc",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "东山精密：公司1.6T光模块产品四季度起进入相对批量出货",
-      "summary": "36氪获悉，东山精密在互动平台表示，公司2026年三季度1.6T光模块产品主要做客户测试验证，四季度起进入相对批量出货。",
-      "original_title": "东山精密：公司1.6T光模块产品四季度起进入相对批量出货",
-      "url": "https://36kr.com/newsflashes/4093567692227328?f=rss",
-      "source": "36kr.com",
-      "domain": "36kr.com",
-      "published_at": "2026-12-01T11:12:23Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "a8a9c85003cb0c6a",
+      "id": "83cf2658ea0cbc69",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "AI伺服器",
-      "title": "英伟达与SpaceX合作，将Vera Rubin NVL72计算平台引入太空",
-      "summary": "英伟达宣布与SpaceX合作，将基于英伟达Vera Rubin NVL72系统开发太空计算平台，用于SpaceX首代Starmind AI卫星。该平台将英伟达在地面AI数据中心使用的加速计算架构延伸至轨道计算环境，以支持太空中的AI计算任务。（财联社）",
-      "original_title": "英伟达与SpaceX合作，将Vera Rubin NVL72计算平台引入太空",
-      "url": "https://36kr.com/newsflashes/4093503587009284?f=rss",
-      "source": "36kr.com",
-      "domain": "36kr.com",
-      "published_at": "2026-12-01T10:07:11Z",
+      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
+      "summary": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.",
+      "original_title": "Congress Wants to Know What Jensen Huang Knew, and When",
+      "url": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+      "source": "Wired",
+      "domain": "wired.com",
+      "published_at": "2026-12-01T10:30:00Z",
       "importance": 50,
-      "impact": "neutral",
+      "impact": "negative",
       "timeframe": "short_term",
       "tags": [
         "AI",
@@ -2586,7 +2510,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "a20d0e852d9667ca",
@@ -2625,6 +2549,82 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "dd2a5f0de9aadbbc",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "东山精密：公司1.6T光模块产品四季度起进入相对批量出货",
+      "summary": "36氪获悉，东山精密在互动平台表示，公司2026年三季度1.6T光模块产品主要做客户测试验证，四季度起进入相对批量出货。",
+      "original_title": "东山精密：公司1.6T光模块产品四季度起进入相对批量出货",
+      "url": "https://36kr.com/newsflashes/4093567692227328?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-01T11:12:23Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+    },
+    {
+      "id": "a8a9c85003cb0c6a",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "英伟达与SpaceX合作，将Vera Rubin NVL72计算平台引入太空",
+      "summary": "英伟达宣布与SpaceX合作，将基于英伟达Vera Rubin NVL72系统开发太空计算平台，用于SpaceX首代Starmind AI卫星。该平台将英伟达在地面AI数据中心使用的加速计算架构延伸至轨道计算环境，以支持太空中的AI计算任务。（财联社）",
+      "original_title": "英伟达与SpaceX合作，将Vera Rubin NVL72计算平台引入太空",
+      "url": "https://36kr.com/newsflashes/4093503587009284?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-01T10:07:11Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "ca46bd7d2088b33d",
