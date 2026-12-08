@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-08T21:10:35.336005+00:00
+> 更新時間：2026-12-08T23:49:39.378020+00:00
 
 ### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -163,21 +163,21 @@
 
 ---
 
-### 🚀 Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting
-- **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Al Jazeera English (2026-12-06T23:28:36Z)
-- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.
-- [原文連結](https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting)
-
----
-
 ### 🚀 US home prices: record highs in dollars, but not after inflation
 - **題材**: `總體風險` | **重要性**: `60`
 - **來源**: Datascienceplus.com (2026-12-06T17:06:56Z)
 - **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: US home prices set another record in 2026 Q3, according to the Federal Housing Finance Agency's index, and 43 of the 100 largest metro areas it tracks were at…
 - [原文連結](https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/)
+
+---
+
+### 🚀 Trump demands Fed make 'giant' rate cut ahead of expected hike
+- **題材**: `總體風險` | **重要性**: `60`
+- **來源**: Yahoo Entertainment (2026-12-06T16:14:51Z)
+- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: (Bloomberg) -- President Donald Trump intensified his pressure campaign on the Federal Reserve to dramatically cut borrowing costs ahead of a meeting at which policymakers are expected to raise rates.Most Read from Bloomberg<ul><li>Lawyers Suing Nvidia Seize …
+- [原文連結](https://finance.yahoo.com/economy/policy/articles/trump-demands-fed-giant-rate-161451463.html)
 
 ---
 
