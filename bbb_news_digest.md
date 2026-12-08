@@ -1,5 +1,14 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-08T02:40:07.818531+00:00
+> 更新時間：2026-12-08T08:01:13.131698+00:00
+
+### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
+- **題材**: `光通訊與矽光子` | **重要性**: `83`
+- **來源**: Digitimes (2026-12-07T06:41:22Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: MicroLED market development remains constrained by costs and mass-production difficulties. With adoption in large-size TVs, smartwatches, and automotive displays delayed, the supply chain is expanding into augmented reality (AR) glasses and areas such as co-p…
+- [原文連結](https://www.digitimes.com/news/a20261207PD210/ar-shipments-market-development-large-size.html)
+
+---
 
 ### 🚀 AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion
 - **題材**: `半導體先進製程` | **重要性**: `83`
@@ -28,12 +37,39 @@
 
 ---
 
+### ⚖️ Intel begins mass-producing 9x-mask-area AI packages with HBM cleared
+- **題材**: `HBM記憶體` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-07T04:02:09Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: As advanced packaging capacity at TSMC remains tight, Intel is using embedded multi-die interconnect bridge (EMIB) technology to expand its push into the AI infrastructure market. Intel Foundry said it has completed high-bandwidth memory (HBM) verification wi…
+- [原文連結](https://www.digitimes.com/news/a20261207PD217/intel-packaging-hbm-tsmc-technology.html)
+
+---
+
+### ⚠️ CXMT launches HBM3E at 40% yield, ahead of where Samsung, SK Hynix started
+- **題材**: `HBM記憶體` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-07T03:42:06Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: China's biggest effort to fix its shortage of AI memory has reached a milestone. According to a Morgan Stanley report, ChangXin Memory Technologies (CXMT) began mass-producing HBM3E in November, with initial yields of about 40%. For Chinese AI accelerators, h…
+- [原文連結](https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html)
+
+---
+
 ### 🚀 TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment
 - **題材**: `半導體先進製程` | **重要性**: `78`
 - **來源**: Digitimes (2026-12-04T05:45:30Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: TSMC is expanding its semiconductor footprint in Japan, extending its Kumamoto investment from mature-process foundry manufacturing to 3nm advanced processes. In February 2026, TSMC announced it would upgrade the process technology planned for JASM's second K…
 - [原文連結](https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html)
+
+---
+
+### ⚖️ Japan expands semiconductor push beyond 2nm to advanced packaging and optical interconnects
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-07T06:41:34Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Japan's semiconductor revival strategy is expanding beyond its existing strengths in equipment and materials, with the government and industry extending investments from foundries to advanced packaging, chiplets, 3D ICs, high-end IC substrates, and optical in…
+- [原文連結](https://www.digitimes.com/news/a20261204PD225/japan-2nm-packaging-equipment-materials-technology.html)
 
 ---
 
@@ -82,24 +118,6 @@
 
 ---
 
-### ⚖️ Samsung's average HBM price could jump 150% in 2027
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-01T04:37:32Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics has completed pricing negotiations for its 2027 HBM4 supply, South Korea's KB Securities said on December 1, reiterating its forecast that the company's average selling price (ASP) for high-bandwidth memory (HBM) will rise about 150% year-…
-- [原文連結](https://www.digitimes.com/news/a20261201VL212/samsung-hbm-hbm4-price-2027.html)
-
----
-
-### ⚖️ Bigger chips, bigger bets: Ibiden's JPY2 trillion ambition raises the stakes in Asia's AI substrate race
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-01T03:19:26Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: The race toward leading-edge semiconductor manufacturing has long been centered on advanced wafer fabrication, high-bandwidth memory (HBM), and advanced packaging — technologies the industry has traditionally regarded as among the most sophisticated.
-- [原文連結](https://www.digitimes.com/news/a20261130VL212/substrate-manufacturing-ibiden-asia-chips.html)
-
----
-
 ### ⚖️ JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines
 - **題材**: `光通訊與矽光子` | **重要性**: `63`
 - **來源**: Digitimes (2026-12-04T17:48:00Z)
@@ -115,6 +133,24 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Amazon Web Services (AWS) is in talks with Samsung Electronics and SK Hynix over supplies of next-generation high-bandwidth memory (HBM), including HBM4 and HBM4E, for its Trainium4 artificial intelligence (AI) accelerator, South Korea's Korea Economic Daily …
 - [原文連結](https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html)
+
+---
+
+### ⚖️ Samsung's average HBM price could jump 150% in 2027
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-01T04:37:32Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics has completed pricing negotiations for its 2027 HBM4 supply, South Korea's KB Securities said on December 1, reiterating its forecast that the company's average selling price (ASP) for high-bandwidth memory (HBM) will rise about 150% year-…
+- [原文連結](https://www.digitimes.com/news/a20261201VL212/samsung-hbm-hbm4-price-2027.html)
+
+---
+
+### ⚖️ Bigger chips, bigger bets: Ibiden's JPY2 trillion ambition raises the stakes in Asia's AI substrate race
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-01T03:19:26Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: The race toward leading-edge semiconductor manufacturing has long been centered on advanced wafer fabrication, high-bandwidth memory (HBM), and advanced packaging — technologies the industry has traditionally regarded as among the most sophisticated.
+- [原文連結](https://www.digitimes.com/news/a20261130VL212/substrate-manufacturing-ibiden-asia-chips.html)
 
 ---
 
@@ -142,24 +178,6 @@
 - **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: (Bloomberg) -- President Donald Trump intensified his pressure campaign on the Federal Reserve to dramatically cut borrowing costs ahead of a meeting at which policymakers are expected to raise rates.Most Read from Bloomberg<ul><li>Lawyers Suing Nvidia Seize …
 - [原文連結](https://finance.yahoo.com/economy/policy/articles/trump-demands-fed-giant-rate-161451463.html)
-
----
-
-### ⚖️ TSMC Adds $100 Billion To Arizona Chipmaking Buildout
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: Slashdot.org (2026-12-05T16:00:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Longtime Slashdot reader schwit1 shares a report from CNBC: Taiwan Semiconductor Manufacturing Company announced an additional $100 billion investment at the groundbreaking ceremony on Friday for the fifth factory at its massive campus in Phoenix, Arizona, wh…
-- [原文連結](https://news.slashdot.org/story/26/12/05/008207/tsmc-adds-100-billion-to-arizona-chipmaking-buildout)
-
----
-
-### ⚠️ Cheap PCs are getting squeezed out of the market
-- **題材**: `HBM記憶體` | **重要性**: `60`
-- **來源**: Windows Central (2026-12-02T19:31:59Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: IDC expects global PC shipments to fall from 255 million in 2026 to 227 million in 2027, a decline of 11.2%, as soaring memory costs squeeze manufacturers and hollow out the affordable end of the market. The firm doesn’t expect supply relief before the second…
-- [原文連結](https://www.windowscentral.com/hardware/idc-analyst-forecast-global-pc-sales-2027-2028)
 
 ---
 
