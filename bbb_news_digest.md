@@ -1,5 +1,14 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-07T22:31:26.767238+00:00
+> 更新時間：2026-12-08T02:40:07.818531+00:00
+
+### 🚀 AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion
+- **題材**: `半導體先進製程` | **重要性**: `83`
+- **來源**: Digitimes (2026-12-07T01:50:55Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Amazon Web Services (AWS) stated that its preferred partners remain Taiwanese suppliers, amid capacity constraints for chip-on-wafer-on-substrate (CoWoS) advanced packaging driven by artificial intelligence (AI) demand. The response comes as industry observer…
+- [原文連結](https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html)
+
+---
 
 ### ⚠️ Tech Forum 2027: Laser shortages for AI optics could last until 2029
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -91,12 +100,12 @@
 
 ---
 
-### ⚖️ Weekly news roundup: Memory giants strike multi-year deals; Intel 18A hits 70% yield
-- **題材**: `光通訊與矽光子` | **重要性**: `68`
-- **來源**: Digitimes (2026-11-30T02:20:40Z)
+### ⚖️ JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines
+- **題材**: `光通訊與矽光子` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-04T17:48:00Z)
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: This week's coverage (November 23 to November 29) highlights how AI-driven demand is encouraging memory makers and customers to sign multi-year agreements, deposits, and capacity commitments; Intel reported improved 18A yields and outlined its 14A roadmap, wh…
-- [原文連結](https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html)
+- **摘要**: JCET Group, China's largest outsourced semiconductor assembly and test (OSAT) firm, unveiled XDIPE (X-Dimensional Integration of Photonics and Electronics), a photonics-electronics packaging platform for AI optical interconnects, at the 2026 Advanced Packagin…
+- [原文連結](https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html)
 
 ---
 
@@ -109,12 +118,12 @@
 
 ---
 
-### ⚖️ Lam Research and ASTAR sign R&D pact on silicon photonics in Singapore
-- **題材**: `光通訊與矽光子` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-01T01:41:35Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Lam Research has signed a Master Research Collaboration Agreement with Singapore's Agency for Science, Technology and Research (ASTAR) to develop materials and processing technologies for next-generation silicon photonics, the US chip equipment maker said on …
-- [原文連結](https://www.digitimes.com/news/a20261201PR200/lam-research-siph-materials-manufacturing.html)
+### 🚀 Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting
+- **題材**: `總體風險` | **重要性**: `60`
+- **來源**: Al Jazeera English (2026-12-06T23:28:36Z)
+- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.
+- [原文連結](https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting)
 
 ---
 
@@ -151,15 +160,6 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: IDC expects global PC shipments to fall from 255 million in 2026 to 227 million in 2027, a decline of 11.2%, as soaring memory costs squeeze manufacturers and hollow out the affordable end of the market. The firm doesn’t expect supply relief before the second…
 - [原文連結](https://www.windowscentral.com/hardware/idc-analyst-forecast-global-pc-sales-2027-2028)
-
----
-
-### ⚠️ Toy Prices Are Rising Faster Than Inflation. What Gives?
-- **題材**: `總體風險` | **重要性**: `60`
-- **來源**: CNET (2026-12-01T00:28:49Z)
-- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Government data shows the steepest toy price climb in 50 years, linked to oil prices, tariffs and component shortages.
-- [原文連結](https://www.cnet.com/news/rising-toy-prices-inflation-us-iran-war-oil/)
 
 ---
 
