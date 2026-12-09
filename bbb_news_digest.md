@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-09T07:29:34.882460+00:00
+> 更新時間：2026-12-09T12:10:35.894280+00:00
 
 ### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -109,6 +109,15 @@
 
 ---
 
+### ⚖️ Egis targets custom HBM market with chip design deal
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-08T08:20:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Taiwan's Egis Technology plans to develop custom base dies for high-bandwidth memory (HBM), as well as memory logic dies, through its acquisition of Astro Circuit Design, adding memory controller and high-speed interface design capabilities to its existing UC…
+- [原文連結](https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html)
+
+---
+
 ### ⚖️ SK Hynix taps TSMC, Japanese suppliers in race for custom HBM
 - **題材**: `HBM記憶體` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-07T09:12:35Z)
@@ -165,21 +174,12 @@
 
 ---
 
-### ⚖️ Wall Street's new overnight trading helped Nvidia claw back nearly $80 billion
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: Yahoo Entertainment (2026-12-07T12:54:48Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: The stock market's new night shift clocked in at 9 p.m. ET Sunday with a mess waiting: Nvidia's (NVDA) late-filing notice and congressional hearing transcript had knocked more than $120 billion off its market value after Friday's close.By 4 a.m., the night sh…
-- [原文連結](https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html)
-
----
-
-### 🚀 Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting
-- **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Al Jazeera English (2026-12-06T23:28:36Z)
-- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.
-- [原文連結](https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting)
+### ⚖️ 2027年EPS上看111元！「這大廠」通吃AI機櫃＋1.6T液冷　目標價曝光
+- **題材**: `光通訊與矽光子` | **重要性**: `60`
+- **來源**: Yahoo Entertainment (2026-12-08T10:35:00Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: 網通大廠智邦公布11月合併營收達465.99億元，月增4.3%、年增106.6%，連3月創歷史新高。法人看好受惠AI晶片需求與高速網路升級，預期1.6T交換器放量、積極卡位CPO光學技術，並切入次世代AI機櫃供電與液冷整合業務，營運動能強勁。本土投顧維持買進評等，目標價上看2000元，後市表現備受市場期待。
+- [原文連結](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8ec621f8-8263-4761-9571-7b57d96a7d31)
 
 ---
 
