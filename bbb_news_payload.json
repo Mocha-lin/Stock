@@ -1,9 +1,9 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-09T12:10:35.894280+00:00",
+  "generated_at": "2026-12-09T23:54:16.463393+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
-  "total_count": 70,
+  "total_count": 71,
   "items": [
     {
       "id": "259db3280b94f548",
@@ -123,7 +123,7 @@
       "id": "9bb8255930477870",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
+      "theme": "光通訊與矽光子",
       "title": "Intel Foundry expands EMIB, Foveros advanced packaging push",
       "summary": "As AI chips move toward larger, chiplet-based architectures, Intel Foundry is expanding its advanced packaging efforts through EMIB, Foveros, and Foveros Direct, while accelerating development of glass substrates and co-packaged optics (CPO).",
       "original_title": "Intel Foundry expands EMIB, Foveros advanced packaging push",
@@ -135,17 +135,17 @@
       "impact": "neutral",
       "timeframe": "short_to_mid_term",
       "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
+        "光通訊",
+        "CPO",
+        "矽光子"
       ],
       "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
       ],
       "related_models": [
         "003",
@@ -155,7 +155,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "42bf1767be39b112",
@@ -342,44 +342,6 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
-      "id": "884686887a0f05f9",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Tech Forum 2027: NPO gains traction as CPO costs remain high",
-      "summary": "High costs and manufacturing challenges facing co-packaged optics (CPO) are creating an opportunity for near-packaged optics (NPO) as AI data center operators seek to reduce networking costs.",
-      "original_title": "Tech Forum 2027: NPO gains traction as CPO costs remain high",
-      "url": "https://www.digitimes.com/news/a20261202VL230/cpo-2027-manufacturing-optics-production.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-06T16:45:00Z",
-      "importance": 73,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
       "id": "c5616ceec2f39829",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -456,6 +418,44 @@
       "reason": "屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
+      "id": "e4fdac180ff086d9",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Passengers face more ticket price pain in 2027 as the Iran war keeps hitting airlines",
+      "summary": "IATA expects increased airfares and extra fees for passengers but airline profits are down more than a third, mostly due to a record-high fuel bill.",
+      "original_title": "Passengers face more ticket price pain in 2027 as the Iran war keeps hitting airlines",
+      "url": "https://www.businessinsider.com/airline-passengers-face-more-ticket-price-pain-in-2027-iata-2026-12",
+      "source": "Business Insider",
+      "domain": "businessinsider.com",
+      "published_at": "2026-12-08T13:33:35Z",
+      "importance": 70,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
       "id": "1c65fcbd35477ed8",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -524,6 +524,44 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "884686887a0f05f9",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Tech Forum 2027: NPO gains traction as CPO costs remain high",
+      "summary": "High costs and manufacturing challenges facing co-packaged optics (CPO) are creating an opportunity for near-packaged optics (NPO) as AI data center operators seek to reduce networking costs.",
+      "original_title": "Tech Forum 2027: NPO gains traction as CPO costs remain high",
+      "url": "https://www.digitimes.com/news/a20261202VL230/cpo-2027-manufacturing-optics-production.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-06T16:45:00Z",
+      "importance": 68,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "29f0b82756c8838a",
@@ -707,6 +745,44 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "9dfdca2b5652cb03",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Windows 11 version of open-source NVIDIA driver enters development",
+      "summary": "Sick of NVIDIA's official drivers? Ready to test out something free and open-source, without limitations? The developer behind the Linux-based nvdriver is now working on a Windows 11 version, but it's not quite ready for prime time.",
+      "original_title": "Windows 11 version of open-source NVIDIA driver enters development",
+      "url": "https://www.windowscentral.com/hardware/nvidia/nvdriver-windows-nvidia-gpus",
+      "source": "Windows Central",
+      "domain": "windowscentral.com",
+      "published_at": "2026-12-08T16:00:12Z",
+      "importance": 60,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "2a3802332ee7c5c6",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -783,32 +859,32 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "fc20c74e070dcf10",
+      "id": "f69eec454ba33b52",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
-      "summary": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.",
-      "original_title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
-      "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting",
-      "source": "Al Jazeera English",
-      "domain": "aljazeera.com",
-      "published_at": "2026-12-06T23:28:36Z",
-      "importance": 60,
-      "impact": "positive",
+      "theme": "半導體先進製程",
+      "title": "Apple’s cheapest iPhone will finally get the Dynamic Island in 2027",
+      "summary": "https://www.youtube.com/watch?v=S7p0H4IgfAU If you've been holding off on the iPhone 17e because of that notch, the wait might pay off. A leaked iPhone 18e dummy unit, shared by Sonny Dickson on December 1, shows Apple's budget phone switching to the Dynamic …",
+      "original_title": "Apple’s cheapest iPhone will finally get the Dynamic Island in 2027",
+      "url": "https://www.yankodesign.com/2026/12/08/apples-cheapest-iphone-will-finally-get-the-dynamic-island-in-2027/",
+      "source": "Yanko Design",
+      "domain": "yankodesign.com",
+      "published_at": "2026-12-08T22:30:22Z",
+      "importance": 55,
+      "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
+        "半導體",
+        "CoWoS",
+        "先進製程"
       ],
       "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
       ],
       "related_models": [
         "003",
@@ -818,35 +894,35 @@
         "009",
         "010"
       ],
-      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "d1fe3f5c4ae13179",
+      "id": "9b1f51a74ab90c14",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "US home prices: record highs in dollars, but not after inflation",
-      "summary": "US home prices set another record in 2026 Q3, according to the Federal Housing Finance Agency's index, and 43 of the 100 largest metro areas it tracks were at…",
-      "original_title": "US home prices: record highs in dollars, but not after inflation",
-      "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
-      "source": "Datascienceplus.com",
-      "domain": "datascienceplus.com",
-      "published_at": "2026-12-06T17:06:56Z",
-      "importance": 60,
-      "impact": "positive",
+      "theme": "光通訊與矽光子",
+      "title": "Silicon photonics startup Ceres raises $65M to accelerate AI inference at light speed",
+      "summary": "Computing artificial intelligence workloads with light instead of electricity might sound like a pretty far-out concept, but not according to a startup called Ceres Compute Inc., which has just raised $65 million in funding to make it happen. The Berkeley-bas…",
+      "original_title": "Silicon photonics startup Ceres raises $65M to accelerate AI inference at light speed",
+      "url": "https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding/",
+      "source": "SiliconANGLE News",
+      "domain": "siliconangle.com",
+      "published_at": "2026-12-08T14:00:14Z",
+      "importance": 55,
+      "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
+        "光通訊",
+        "CPO",
+        "矽光子"
       ],
       "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
       ],
       "related_models": [
         "003",
@@ -856,80 +932,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "f5901940c21dd2ac",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Trump demands Fed make 'giant' rate cut ahead of expected hike",
-      "summary": "(Bloomberg) -- President Donald Trump intensified his pressure campaign on the Federal Reserve to dramatically cut borrowing costs ahead of a meeting at which policymakers are expected to raise rates.Most Read from Bloomberg<ul><li>Lawyers Suing Nvidia Seize …",
-      "original_title": "Trump demands Fed make 'giant' rate cut ahead of expected hike",
-      "url": "https://finance.yahoo.com/economy/policy/articles/trump-demands-fed-giant-rate-161451463.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-06T16:14:51Z",
-      "importance": 60,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "2ee6f9a1d5584c44",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Cheap PCs are getting squeezed out of the market",
-      "summary": "IDC expects global PC shipments to fall from 255 million in 2026 to 227 million in 2027, a decline of 11.2%, as soaring memory costs squeeze manufacturers and hollow out the affordable end of the market. The firm doesn’t expect supply relief before the second…",
-      "original_title": "Cheap PCs are getting squeezed out of the market",
-      "url": "https://www.windowscentral.com/hardware/idc-analyst-forecast-global-pc-sales-2027-2028",
-      "source": "Windows Central",
-      "domain": "windowscentral.com",
-      "published_at": "2026-12-02T19:31:59Z",
-      "importance": 60,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "44e82891058c83cb",
@@ -1019,6 +1022,44 @@
       "source": "Mental Floss",
       "domain": "mentalfloss.com",
       "published_at": "2026-12-07T21:00:01Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "9ae6d34890f1bc48",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider",
+      "summary": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked  Business Insider",
+      "original_title": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3JmTHM2TFlmS0sybGY1aXZhNGpnR0dNXzFmUl9XX3VDZVNFVnRRUmdwZ3lSU0haV1QtTE5qUlZrSjcwcFV2SDczaktuTnBfRHQ5ZTVMTl9PWGxMejEyTFgyYi1WaEZaTDFlaC1TZGU1djNJanJWSVlzLUdabmc1Qzc5MWVzQTVVMHI1NmUtUUdPQ2R5SGc?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCglbca65zPcKjSSEJpIz-60y-iqKFaTnkKAeC7DmKDy_UDZ0BsFajWlIlzLqN4p5bYrWxGEO14Tk4JZbie-hwU9oJ9mYKl",
+      "source": "Google News",
+      "domain": "consent.google.com",
+      "published_at": "2026-12-07T18:04:00Z",
       "importance": 55,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -1192,6 +1233,82 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "d1fe3f5c4ae13179",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "US home prices: record highs in dollars, but not after inflation",
+      "summary": "US home prices set another record in 2026 Q3, according to the Federal Housing Finance Agency's index, and 43 of the 100 largest metro areas it tracks were at…",
+      "original_title": "US home prices: record highs in dollars, but not after inflation",
+      "url": "https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/",
+      "source": "Datascienceplus.com",
+      "domain": "datascienceplus.com",
+      "published_at": "2026-12-06T17:06:56Z",
+      "importance": 55,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "f5901940c21dd2ac",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Trump demands Fed make 'giant' rate cut ahead of expected hike",
+      "summary": "(Bloomberg) -- President Donald Trump intensified his pressure campaign on the Federal Reserve to dramatically cut borrowing costs ahead of a meeting at which policymakers are expected to raise rates.Most Read from Bloomberg<ul><li>Lawyers Suing Nvidia Seize …",
+      "original_title": "Trump demands Fed make 'giant' rate cut ahead of expected hike",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-demands-fed-giant-rate-161451463.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-06T16:14:51Z",
+      "importance": 55,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "573f35845c2b03e1",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1339,44 +1456,6 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "3d35702d9863504c",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-      "summary": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
-      "original_title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-      "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war",
-      "source": "Al Jazeera English",
-      "domain": "aljazeera.com",
-      "published_at": "2026-12-04T20:05:19Z",
-      "importance": 55,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "9a62836f2d47888e",
@@ -1569,17 +1648,17 @@
       "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "af232f0324af3b1a",
+      "id": "2ee6f9a1d5584c44",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "HBM記憶體",
-      "title": "Analysts Suggest RAM Prices Might Start to Drop in a Year or So, but What About Devices?",
-      "summary": "Even if component prices start to come down in 2028, those savings won’t necessarily make their way to consumers.",
-      "original_title": "Analysts Suggest RAM Prices Might Start to Drop in a Year or So, but What About Devices?",
-      "url": "https://www.cnet.com/tech/computing/ram-memory-prices-decline-2028/",
-      "source": "CNET",
-      "domain": "cnet.com",
-      "published_at": "2026-12-02T23:01:42Z",
+      "title": "Cheap PCs are getting squeezed out of the market",
+      "summary": "IDC expects global PC shipments to fall from 255 million in 2026 to 227 million in 2027, a decline of 11.2%, as soaring memory costs squeeze manufacturers and hollow out the affordable end of the market. The firm doesn’t expect supply relief before the second…",
+      "original_title": "Cheap PCs are getting squeezed out of the market",
+      "url": "https://www.windowscentral.com/hardware/idc-analyst-forecast-global-pc-sales-2027-2028",
+      "source": "Windows Central",
+      "domain": "windowscentral.com",
+      "published_at": "2026-12-02T19:31:59Z",
       "importance": 55,
       "impact": "negative",
       "timeframe": "short_term",
@@ -1602,82 +1681,6 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "2826fae1cca1f03d",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Astronomers are aghast at SpaceX’s one-million-satellite ‘Starmind’ plan",
-      "summary": "Soaring numbers of satellites are already causing major problems for space science, but some experts say a newly approved proposal for a million more poses an existential threat",
-      "original_title": "Astronomers are aghast at SpaceX’s one-million-satellite ‘Starmind’ plan",
-      "url": "https://www.scientificamerican.com/article/astronomers-are-aghast-at-spacexs-one-million-satellite-starmind-plan/",
-      "source": "Scientific American",
-      "domain": "scientificamerican.com",
-      "published_at": "2026-12-02T16:00:00Z",
-      "importance": 55,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "160a8d808f565785",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Snapdragon X3's 2nm jump might be why it's rumored to be running hot",
-      "summary": "An anonymous tip suggests that Qualcomm's next-gen Snapdragon X3 PC chips are experiencing thermal issues as they move from a 3nm process to 2nm. The good news? There's a lot of time left to fix problems before launch.",
-      "original_title": "Snapdragon X3's 2nm jump might be why it's rumored to be running hot",
-      "url": "https://www.windowscentral.com/hardware/qualcomm/qualcomm-snapdragon-x3-2nm-kydal-thermal-issues",
-      "source": "Windows Central",
-      "domain": "windowscentral.com",
-      "published_at": "2026-12-02T15:39:34Z",
-      "importance": 55,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "3082c1b5af2b1f0c",
@@ -1984,44 +1987,6 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "7f9f89a75a5a6c7d",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "凱基證券今（4）日起轉任高明鐵上市（櫃）主辦輔導證券商",
-      "summary": "原擔任高明鐵企業（4573）上市（櫃）協辦輔導券商的凱基證券，將自今（4）日起，轉任主辦輔導證券商，協助高明鐵持續完善公司治理及資本市場規劃，搶攻AI與矽光子產業商機。高明鐵於2023年啟動轉型，推出「機、驅、控」三位一體整合產品，跨入次世代AI矽光子產業，並於2025年成為SEMI矽光子聯盟SIG2核心成員，成功由自動化設備轉型為光通訊及半導體設備模組供應商。目前主要產品涵蓋精密電動滑台、對位平台、光纖耦合滑台模組、矽晶圓光測及CPO耦合設備。近年除通過全球前十大光通訊品牌廠認證，取得800G及1.6T光模塊耦…",
-      "original_title": "凱基證券今（4）日起轉任高明鐵上市（櫃）主辦輔導證券商",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_d63360e4-640a-4dcb-b4b9-c2351937b348",
-      "source": "Yahoo Entertainment",
-      "domain": "consent.yahoo.com",
-      "published_at": "2026-12-04T06:00:58Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "c8ded3ab429a8439",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2285,19 +2250,54 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "a85b39dac8585a60",
+      "id": "af232f0324af3b1a",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Analysts Suggest RAM Prices Might Start to Drop in a Year or So, but What About Devices?",
+      "summary": "Even if component prices start to come down in 2028, those savings won’t necessarily make their way to consumers.",
+      "original_title": "Analysts Suggest RAM Prices Might Start to Drop in a Year or So, but What About Devices?",
+      "url": "https://www.cnet.com/tech/computing/ram-memory-prices-decline-2028/",
+      "source": "CNET",
+      "domain": "cnet.com",
+      "published_at": "2026-12-02T23:01:42Z",
+      "importance": 50,
+      "impact": "negative",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "2826fae1cca1f03d",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "AI伺服器",
-      "title": "Congress Isn’t Going to be Done With Jensen Huang and Nvidia Anytime Soon",
-      "summary": "The scrutiny on Jensen Huang is only set to increase next year when Democrats return as the majority. One focus will be whether he misled lawmakers in a closed-door deposition this week.",
-      "original_title": "Congress Isn’t Going to be Done With Jensen Huang and Nvidia Anytime Soon",
-      "url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
-      "source": "Wired",
-      "domain": "wired.com",
-      "published_at": "2026-12-02T22:00:00Z",
+      "title": "Astronomers are aghast at SpaceX’s one-million-satellite ‘Starmind’ plan",
+      "summary": "Soaring numbers of satellites are already causing major problems for space science, but some experts say a newly approved proposal for a million more poses an existential threat",
+      "original_title": "Astronomers are aghast at SpaceX’s one-million-satellite ‘Starmind’ plan",
+      "url": "https://www.scientificamerican.com/article/astronomers-are-aghast-at-spacexs-one-million-satellite-starmind-plan/",
+      "source": "Scientific American",
+      "domain": "scientificamerican.com",
+      "published_at": "2026-12-02T16:00:00Z",
       "importance": 50,
-      "impact": "neutral",
+      "impact": "positive",
       "timeframe": "short_term",
       "tags": [
         "AI",
@@ -2320,22 +2320,22 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "d8e0130fb0892a8b",
+      "id": "160a8d808f565785",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "半導體先進製程",
-      "title": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines",
-      "summary": "Photonic interconnects open doors to even bigger AI systems, disaggregated datacenters",
-      "original_title": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines",
-      "url": "https://www.theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080",
-      "source": "Theregister.com",
-      "domain": "theregister.com",
-      "published_at": "2026-12-02T21:00:00Z",
+      "title": "Snapdragon X3's 2nm jump might be why it's rumored to be running hot",
+      "summary": "An anonymous tip suggests that Qualcomm's next-gen Snapdragon X3 PC chips are experiencing thermal issues as they move from a 3nm process to 2nm. The good news? There's a lot of time left to fix problems before launch.",
+      "original_title": "Snapdragon X3's 2nm jump might be why it's rumored to be running hot",
+      "url": "https://www.windowscentral.com/hardware/qualcomm/qualcomm-snapdragon-x3-2nm-kydal-thermal-issues",
+      "source": "Windows Central",
+      "domain": "windowscentral.com",
+      "published_at": "2026-12-02T15:39:34Z",
       "importance": 50,
-      "impact": "neutral",
+      "impact": "positive",
       "timeframe": "short_term",
       "tags": [
         "半導體",
@@ -2358,121 +2358,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "5ebed8f7e0a14153",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "US Curbs Push Tencent, Alibaba and ByteDance From Nvidia To Local Chips",
-      "summary": "An anonymous reader quotes a report from Reuters: Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives as new US restrictions threaten a key source of processing power for t…",
-      "original_title": "US Curbs Push Tencent, Alibaba and ByteDance From Nvidia To Local Chips",
-      "url": "https://news.slashdot.org/story/26/12/02/0722222/us-curbs-push-tencent-alibaba-and-bytedance-from-nvidia-to-local-chips",
-      "source": "Slashdot.org",
-      "domain": "news.slashdot.org",
-      "published_at": "2026-12-02T17:00:00Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "a422749771406eed",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "summary": "How using agent teams and formal verification can improve quantum algorithms for modelling fusion energy, chemistry and enzymes.",
-      "original_title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "source": "Deepmind.google",
-      "domain": "deepmind.google",
-      "published_at": "2026-12-02T16:20:23Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "2ba89fed846d5333",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "summary": "It is going to be difficult for anyone in the greater Washington DC area this week to escape Nvidia’ ...",
-      "original_title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "source": "The Next Platform",
-      "domain": "nextplatform.com",
-      "published_at": "2026-12-02T15:41:51Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "89bcef0216adf1c2",
@@ -2511,6 +2397,196 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "a85b39dac8585a60",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Congress Isn’t Going to be Done With Jensen Huang and Nvidia Anytime Soon",
+      "summary": "The scrutiny on Jensen Huang is only set to increase next year when Democrats return as the majority. One focus will be whether he misled lawmakers in a closed-door deposition this week.",
+      "original_title": "Congress Isn’t Going to be Done With Jensen Huang and Nvidia Anytime Soon",
+      "url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
+      "source": "Wired",
+      "domain": "wired.com",
+      "published_at": "2026-12-02T22:00:00Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+    },
+    {
+      "id": "d8e0130fb0892a8b",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines",
+      "summary": "Photonic interconnects open doors to even bigger AI systems, disaggregated datacenters",
+      "original_title": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines",
+      "url": "https://www.theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080",
+      "source": "Theregister.com",
+      "domain": "theregister.com",
+      "published_at": "2026-12-02T21:00:00Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+    },
+    {
+      "id": "5ebed8f7e0a14153",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "US Curbs Push Tencent, Alibaba and ByteDance From Nvidia To Local Chips",
+      "summary": "An anonymous reader quotes a report from Reuters: Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives as new US restrictions threaten a key source of processing power for t…",
+      "original_title": "US Curbs Push Tencent, Alibaba and ByteDance From Nvidia To Local Chips",
+      "url": "https://news.slashdot.org/story/26/12/02/0722222/us-curbs-push-tencent-alibaba-and-bytedance-from-nvidia-to-local-chips",
+      "source": "Slashdot.org",
+      "domain": "news.slashdot.org",
+      "published_at": "2026-12-02T17:00:00Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+    },
+    {
+      "id": "a422749771406eed",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "summary": "How using agent teams and formal verification can improve quantum algorithms for modelling fusion energy, chemistry and enzymes.",
+      "original_title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "source": "Deepmind.google",
+      "domain": "deepmind.google",
+      "published_at": "2026-12-02T16:20:23Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+    },
+    {
+      "id": "2ba89fed846d5333",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "summary": "It is going to be difficult for anyone in the greater Washington DC area this week to escape Nvidia’ ...",
+      "original_title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "source": "The Next Platform",
+      "domain": "nextplatform.com",
+      "published_at": "2026-12-02T15:41:51Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "a872dc3fca46cb5d",
@@ -2587,44 +2663,6 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "20f529833fcf9371",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "英伟达发布太空AI超级计算机，计划2027年送入太空",
-      "summary": "当地时间12月1日，英伟达在GTC大会期间发布面向太空数据中心的超级计算机Kyber Galaxy。该系统由Vera Rubin NVL72机架重新设计而来，由英伟达与SpaceX合作设计，尺寸和重量约为地面版本的三分之一，计划2027年送入太空。（界面）",
-      "original_title": "英伟达发布太空AI超级计算机，计划2027年送入太空",
-      "url": "https://36kr.com/newsflashes/4094323572704001?f=rss",
-      "source": "36kr.com",
-      "domain": "36kr.com",
-      "published_at": "2026-12-02T00:07:14Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     }
   ]
 }

@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-09T12:10:35.894280+00:00
+> 更新時間：2026-12-09T23:54:16.463393+00:00
 
 ### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -29,9 +29,9 @@
 ---
 
 ### ⚖️ Intel Foundry expands EMIB, Foveros advanced packaging push
-- **題材**: `半導體先進製程` | **重要性**: `78`
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
 - **來源**: Digitimes (2026-12-08T01:59:25Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: As AI chips move toward larger, chiplet-based architectures, Intel Foundry is expanding its advanced packaging efforts through EMIB, Foveros, and Foveros Direct, while accelerating development of glass substrates and co-packaged optics (CPO).
 - [原文連結](https://www.digitimes.com/news/a20261207PD225/packaging-intel-foundry-chips-intel-silicon.html)
 
@@ -82,15 +82,6 @@
 
 ---
 
-### ⚖️ Tech Forum 2027: NPO gains traction as CPO costs remain high
-- **題材**: `光通訊與矽光子` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-06T16:45:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: High costs and manufacturing challenges facing co-packaged optics (CPO) are creating an opportunity for near-packaged optics (NPO) as AI data center operators seek to reduce networking costs.
-- [原文連結](https://www.digitimes.com/news/a20261202VL230/cpo-2027-manufacturing-optics-production.html)
-
----
-
 ### 🚀 Calin targets LEO satellites, drones, CPO; leaves door open for Southeast Asia expansion
 - **題材**: `光通訊與矽光子` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-04T16:49:00Z)
@@ -109,6 +100,15 @@
 
 ---
 
+### 🚀 Passengers face more ticket price pain in 2027 as the Iran war keeps hitting airlines
+- **題材**: `總體風險` | **重要性**: `70`
+- **來源**: Business Insider (2026-12-08T13:33:35Z)
+- **AI 判讀**: 屬「總體風險」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: IATA expects increased airfares and extra fees for passengers but airline profits are down more than a third, mostly due to a record-high fuel bill.
+- [原文連結](https://www.businessinsider.com/airline-passengers-face-more-ticket-price-pain-in-2027-iata-2026-12)
+
+---
+
 ### ⚖️ Egis targets custom HBM market with chip design deal
 - **題材**: `HBM記憶體` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-08T08:20:00Z)
@@ -124,6 +124,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: SK Hynix is strengthening its operations in Japan and expanding research and development (R&D) in Taiwan to work more closely with materials suppliers, foundries, and chip designers as major technology companies seek high-bandwidth memory (HBM) tailored to th…
 - [原文連結](https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html)
+
+---
+
+### ⚖️ Tech Forum 2027: NPO gains traction as CPO costs remain high
+- **題材**: `光通訊與矽光子` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-06T16:45:00Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: High costs and manufacturing challenges facing co-packaged optics (CPO) are creating an opportunity for near-packaged optics (NPO) as AI data center operators seek to reduce networking costs.
+- [原文連結](https://www.digitimes.com/news/a20261202VL230/cpo-2027-manufacturing-optics-production.html)
 
 ---
 
@@ -171,15 +180,6 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Amazon Web Services (AWS) is in talks with Samsung Electronics and SK Hynix over supplies of next-generation high-bandwidth memory (HBM), including HBM4 and HBM4E, for its Trainium4 artificial intelligence (AI) accelerator, South Korea's Korea Economic Daily …
 - [原文連結](https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html)
-
----
-
-### ⚖️ 2027年EPS上看111元！「這大廠」通吃AI機櫃＋1.6T液冷　目標價曝光
-- **題材**: `光通訊與矽光子` | **重要性**: `60`
-- **來源**: Yahoo Entertainment (2026-12-08T10:35:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: 網通大廠智邦公布11月合併營收達465.99億元，月增4.3%、年增106.6%，連3月創歷史新高。法人看好受惠AI晶片需求與高速網路升級，預期1.6T交換器放量、積極卡位CPO光學技術，並切入次世代AI機櫃供電與液冷整合業務，營運動能強勁。本土投顧維持買進評等，目標價上看2000元，後市表現備受市場期待。
-- [原文連結](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8ec621f8-8263-4761-9571-7b57d96a7d31)
 
 ---
 
