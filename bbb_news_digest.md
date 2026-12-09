@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-08T23:49:39.378020+00:00
+> 更新時間：2026-12-09T07:29:34.882460+00:00
 
 ### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -25,6 +25,15 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Semiconductor testing and analysis provider Materials Analysis Technology (MA-tek) entered a pivotal transformation phase in 2026, posting simultaneous growth in revenue, gross profit, and operating profit during the first three quarters. With Japan and the U…
 - [原文連結](https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html)
+
+---
+
+### ⚖️ Intel Foundry expands EMIB, Foveros advanced packaging push
+- **題材**: `半導體先進製程` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-08T01:59:25Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: As AI chips move toward larger, chiplet-based architectures, Intel Foundry is expanding its advanced packaging efforts through EMIB, Foveros, and Foveros Direct, while accelerating development of glass substrates and co-packaged optics (CPO).
+- [原文連結](https://www.digitimes.com/news/a20261207PD225/packaging-intel-foundry-chips-intel-silicon.html)
 
 ---
 
@@ -118,12 +127,23 @@
 
 ---
 
-### ⚖️ TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives
-- **題材**: `半導體先進製程` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-01T16:30:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Taiwan Semiconductor Manufacturing Co. (TSMC) could capture 71.3% of global chip foundry revenue in 2027, according to a DIGITIMES forecast. Yet even as TSMC extends its lead in chip manufacturing, tight supplies of its Chip-on-Wafer-on-Substrate (CoWoS) adva…
-- [原文連結](https://www.digitimes.com/news/a20261201VL217/tsmc-taiwan-2027-packaging-chipmakers.html)
+### ⚠️ Oil extends decline as surplus concern outweighs Hormuz shipping risk - Reuters
+- **題材**: `總體風險` | **重要性**: `65`
+- **來源**: Google News (2026-12-08T05:03:46Z)
+- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: <ol><li>Oil extends decline as surplus concern outweighs Hormuz shipping risk  Reuters
+</li><li>Oil Holds Three-Day Drop as Ample Supply Outweighs Ship Attacks  Bloomberg.com
+</li><li>Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concern…
+- [原文連結](https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBRLJwiOD_nLEmqCq-0M1ITidmDOwmzdcCOHnZze_9_LV4POgJK70OT3DZvXpTHSeTP-A-ZoyBfOsbdgh_kYkzndPItOfHi)
+
+---
+
+### 🚀 Samsung now has to pay more to make its own memory chips
+- **題材**: `HBM記憶體` | **重要性**: `65`
+- **來源**: GSMArena.com (2026-12-08T00:31:02Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Surging memory prices have already made phones more expensive, and they've put smartphone shipments on course for a record drop this year. Now even Samsung, the biggest memory maker, has to pay more for the parts that go into its own chips. It has agreed with…
+- [原文連結](https://www.gsmarena.com/samsung_now_has_to_pay_more_to_make_its_own_memory_chips-news-75806.php)
 
 ---
 
@@ -145,15 +165,6 @@
 
 ---
 
-### ⚖️ Bigger chips, bigger bets: Ibiden's JPY2 trillion ambition raises the stakes in Asia's AI substrate race
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-01T03:19:26Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: The race toward leading-edge semiconductor manufacturing has long been centered on advanced wafer fabrication, high-bandwidth memory (HBM), and advanced packaging — technologies the industry has traditionally regarded as among the most sophisticated.
-- [原文連結](https://www.digitimes.com/news/a20261130VL212/substrate-manufacturing-ibiden-asia-chips.html)
-
----
-
 ### ⚖️ Wall Street's new overnight trading helped Nvidia claw back nearly $80 billion
 - **題材**: `半導體先進製程` | **重要性**: `60`
 - **來源**: Yahoo Entertainment (2026-12-07T12:54:48Z)
@@ -163,21 +174,12 @@
 
 ---
 
-### 🚀 US home prices: record highs in dollars, but not after inflation
+### 🚀 Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting
 - **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Datascienceplus.com (2026-12-06T17:06:56Z)
+- **來源**: Al Jazeera English (2026-12-06T23:28:36Z)
 - **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: US home prices set another record in 2026 Q3, according to the Federal Housing Finance Agency's index, and 43 of the 100 largest metro areas it tracks were at…
-- [原文連結](https://datascienceplus.com/inflation-adjusted-home-prices-in-r-record-highs-in-dollars-but-how-once-you-take-out-inflation/)
-
----
-
-### 🚀 Trump demands Fed make 'giant' rate cut ahead of expected hike
-- **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Yahoo Entertainment (2026-12-06T16:14:51Z)
-- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: (Bloomberg) -- President Donald Trump intensified his pressure campaign on the Federal Reserve to dramatically cut borrowing costs ahead of a meeting at which policymakers are expected to raise rates.Most Read from Bloomberg<ul><li>Lawyers Suing Nvidia Seize …
-- [原文連結](https://finance.yahoo.com/economy/policy/articles/trump-demands-fed-giant-rate-161451463.html)
+- **摘要**: The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.
+- [原文連結](https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting)
 
 ---
 
