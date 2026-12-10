@@ -1,14 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-10T03:47:27.925189+00:00
-
-### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
-- **題材**: `光通訊與矽光子` | **重要性**: `83`
-- **來源**: Digitimes (2026-12-07T06:41:22Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: MicroLED market development remains constrained by costs and mass-production difficulties. With adoption in large-size TVs, smartwatches, and automotive displays delayed, the supply chain is expanding into augmented reality (AR) glasses and areas such as co-p…
-- [原文連結](https://www.digitimes.com/news/a20261207PD210/ar-shipments-market-development-large-size.html)
-
----
+> 更新時間：2026-12-10T14:56:47.517394+00:00
 
 ### 🚀 MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -28,12 +19,12 @@
 
 ---
 
-### ⚖️ Intel begins mass-producing 9x-mask-area AI packages with HBM cleared
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-07T04:02:09Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: As advanced packaging capacity at TSMC remains tight, Intel is using embedded multi-die interconnect bridge (EMIB) technology to expand its push into the AI infrastructure market. Intel Foundry said it has completed high-bandwidth memory (HBM) verification wi…
-- [原文連結](https://www.digitimes.com/news/a20261207PD217/intel-packaging-hbm-tsmc-technology.html)
+### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-07T06:41:22Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: MicroLED market development remains constrained by costs and mass-production difficulties. With adoption in large-size TVs, smartwatches, and automotive displays delayed, the supply chain is expanding into augmented reality (AR) glasses and areas such as co-p…
+- [原文連結](https://www.digitimes.com/news/a20261207PD210/ar-shipments-market-development-large-size.html)
 
 ---
 
@@ -64,12 +55,12 @@
 
 ---
 
-### ⚖️ Japan expands semiconductor push beyond 2nm to advanced packaging and optical interconnects
+### ⚖️ Intel begins mass-producing 9x-mask-area AI packages with HBM cleared
 - **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-07T06:41:34Z)
+- **來源**: Digitimes (2026-12-07T04:02:09Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Japan's semiconductor revival strategy is expanding beyond its existing strengths in equipment and materials, with the government and industry extending investments from foundries to advanced packaging, chiplets, 3D ICs, high-end IC substrates, and optical in…
-- [原文連結](https://www.digitimes.com/news/a20261204PD225/japan-2nm-packaging-equipment-materials-technology.html)
+- **摘要**: As advanced packaging capacity at TSMC remains tight, Intel is using embedded multi-die interconnect bridge (EMIB) technology to expand its push into the AI infrastructure market. Intel Foundry said it has completed high-bandwidth memory (HBM) verification wi…
+- [原文連結](https://www.digitimes.com/news/a20261207PD217/intel-packaging-hbm-tsmc-technology.html)
 
 ---
 
@@ -100,15 +91,6 @@
 
 ---
 
-### 🚀 Passengers face more ticket price pain in 2027 as the Iran war keeps hitting airlines
-- **題材**: `總體風險` | **重要性**: `70`
-- **來源**: Business Insider (2026-12-08T13:33:35Z)
-- **AI 判讀**: 屬「總體風險」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: IATA expects increased airfares and extra fees for passengers but airline profits are down more than a third, mostly due to a record-high fuel bill.
-- [原文連結](https://www.businessinsider.com/airline-passengers-face-more-ticket-price-pain-in-2027-iata-2026-12)
-
----
-
 ### ⚖️ Custom AI chips could account for 57% of HBM demand by 2028, HSBC says
 - **題材**: `HBM記憶體` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-09T00:20:00Z)
@@ -118,21 +100,12 @@
 
 ---
 
-### ⚖️ Egis targets custom HBM market with chip design deal
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-08T08:20:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Taiwan's Egis Technology plans to develop custom base dies for high-bandwidth memory (HBM), as well as memory logic dies, through its acquisition of Astro Circuit Design, adding memory controller and high-speed interface design capabilities to its existing UC…
-- [原文連結](https://www.digitimes.com/news/a20261208PD220/design-hbm-taiwan-market-egis-technology.html)
-
----
-
-### ⚖️ SK Hynix taps TSMC, Japanese suppliers in race for custom HBM
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-07T09:12:35Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: SK Hynix is strengthening its operations in Japan and expanding research and development (R&D) in Taiwan to work more closely with materials suppliers, foundries, and chip designers as major technology companies seek high-bandwidth memory (HBM) tailored to th…
-- [原文連結](https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html)
+### ⚖️ Japan expands semiconductor push beyond 2nm to advanced packaging and optical interconnects
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-07T06:41:34Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Japan's semiconductor revival strategy is expanding beyond its existing strengths in equipment and materials, with the government and industry extending investments from foundries to advanced packaging, chiplets, 3D ICs, high-end IC substrates, and optical in…
+- [原文連結](https://www.digitimes.com/news/a20261204PD225/japan-2nm-packaging-equipment-materials-technology.html)
 
 ---
 
@@ -154,14 +127,25 @@
 
 ---
 
-### ⚠️ Oil extends decline as surplus concern outweighs Hormuz shipping risk - Reuters
-- **題材**: `總體風險` | **重要性**: `65`
-- **來源**: Google News (2026-12-08T05:03:46Z)
-- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: <ol><li>Oil extends decline as surplus concern outweighs Hormuz shipping risk  Reuters
-</li><li>Oil Holds Three-Day Drop as Ample Supply Outweighs Ship Attacks  Bloomberg.com
-</li><li>Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concern…
-- [原文連結](https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBRLJwiOD_nLEmqCq-0M1ITidmDOwmzdcCOHnZze_9_LV4POgJK70OT3DZvXpTHSeTP-A-ZoyBfOsbdgh_kYkzndPItOfHi)
+### ⚠️ Memory pricing may be peaking, but will Apple product prices fall?
+- **題材**: `HBM記憶體` | **重要性**: `65`
+- **來源**: 9to5Mac (2026-12-09T12:16:29Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: It had previously been expected that the shortage of memory chips would extend into the next decade, but a new report says three factors mean we may be approaching the pricing peak faster than expected.
+
+
+
+It says last month saw the first fall in component pr…
+- [原文連結](https://9to5mac.com/2026/12/09/memory-pricing-may-be-peaking-but-will-apple-product-prices-fall/)
+
+---
+
+### 🚀 Robotics startup Microagi in talks to raise over $100 million at $1.1 billion valuation
+- **題材**: `AI伺服器` | **重要性**: `65`
+- **來源**: Business Insider (2026-12-09T10:00:02Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: The Munich robotics startup is in talks to raise more than $100 million at a $1.1 billion valuation.
+- [原文連結](https://www.businessinsider.com/microagi-robotics-funding-talks-billion-valuation)
 
 ---
 
@@ -174,12 +158,30 @@
 
 ---
 
-### 🚀 Vera Rubin Monetizing at 3X Nvidia GB300
-- **題材**: `AI伺服器` | **重要性**: `65`
-- **來源**: Next Big Future (2026-12-04T07:42:06Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: SpaceX is getting AI rental rates of $40–60B per GW-year wiuth current high-end GB300 (~$12–14/GPU-hr). New tests of Vera Rubin are showing triple the revenue. (~$36/GPU-hr, ~3× B300 on the shown DeepSeek V4.1 Flash EP8 decode workload. New Vera Rubin chips h…
-- [原文連結](https://www.nextbigfuture.com/2026/12/vera-rubin-monetizing-at-3x-nvidia-gb300.html)
+### ⚖️ SK Hynix taps TSMC, Japanese suppliers in race for custom HBM
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-07T09:12:35Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SK Hynix is strengthening its operations in Japan and expanding research and development (R&D) in Taiwan to work more closely with materials suppliers, foundries, and chip designers as major technology companies seek high-bandwidth memory (HBM) tailored to th…
+- [原文連結](https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html)
+
+---
+
+### ⚖️ JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines
+- **題材**: `光通訊與矽光子` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-04T17:48:00Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: JCET Group, China's largest outsourced semiconductor assembly and test (OSAT) firm, unveiled XDIPE (X-Dimensional Integration of Photonics and Electronics), a photonics-electronics packaging platform for AI optical interconnects, at the 2026 Advanced Packagin…
+- [原文連結](https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html)
+
+---
+
+### ⚖️ AWS in talks with Samsung, SK Hynix for next-gen HBM
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-04T03:53:14Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Amazon Web Services (AWS) is in talks with Samsung Electronics and SK Hynix over supplies of next-generation high-bandwidth memory (HBM), including HBM4 and HBM4E, for its Trainium4 artificial intelligence (AI) accelerator, South Korea's Korea Economic Daily …
+- [原文連結](https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html)
 
 ---
 
