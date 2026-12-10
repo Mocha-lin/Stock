@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-09T23:54:16.463393+00:00
+> 更新時間：2026-12-10T03:47:27.925189+00:00
 
 ### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -7,15 +7,6 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: MicroLED market development remains constrained by costs and mass-production difficulties. With adoption in large-size TVs, smartwatches, and automotive displays delayed, the supply chain is expanding into augmented reality (AR) glasses and areas such as co-p…
 - [原文連結](https://www.digitimes.com/news/a20261207PD210/ar-shipments-market-development-large-size.html)
-
----
-
-### 🚀 AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion
-- **題材**: `半導體先進製程` | **重要性**: `83`
-- **來源**: Digitimes (2026-12-07T01:50:55Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Amazon Web Services (AWS) stated that its preferred partners remain Taiwanese suppliers, amid capacity constraints for chip-on-wafer-on-substrate (CoWoS) advanced packaging driven by artificial intelligence (AI) demand. The response comes as industry observer…
-- [原文連結](https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html)
 
 ---
 
@@ -29,29 +20,29 @@
 ---
 
 ### ⚖️ Intel Foundry expands EMIB, Foveros advanced packaging push
-- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **題材**: `半導體先進製程` | **重要性**: `78`
 - **來源**: Digitimes (2026-12-08T01:59:25Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: As AI chips move toward larger, chiplet-based architectures, Intel Foundry is expanding its advanced packaging efforts through EMIB, Foveros, and Foveros Direct, while accelerating development of glass substrates and co-packaged optics (CPO).
 - [原文連結](https://www.digitimes.com/news/a20261207PD225/packaging-intel-foundry-chips-intel-silicon.html)
 
 ---
 
 ### ⚖️ Intel begins mass-producing 9x-mask-area AI packages with HBM cleared
-- **題材**: `HBM記憶體` | **重要性**: `78`
+- **題材**: `半導體先進製程` | **重要性**: `78`
 - **來源**: Digitimes (2026-12-07T04:02:09Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: As advanced packaging capacity at TSMC remains tight, Intel is using embedded multi-die interconnect bridge (EMIB) technology to expand its push into the AI infrastructure market. Intel Foundry said it has completed high-bandwidth memory (HBM) verification wi…
 - [原文連結](https://www.digitimes.com/news/a20261207PD217/intel-packaging-hbm-tsmc-technology.html)
 
 ---
 
-### ⚠️ CXMT launches HBM3E at 40% yield, ahead of where Samsung, SK Hynix started
-- **題材**: `HBM記憶體` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-07T03:42:06Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: China's biggest effort to fix its shortage of AI memory has reached a milestone. According to a Morgan Stanley report, ChangXin Memory Technologies (CXMT) began mass-producing HBM3E in November, with initial yields of about 40%. For Chinese AI accelerators, h…
-- [原文連結](https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html)
+### 🚀 AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion
+- **題材**: `半導體先進製程` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-07T01:50:55Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Amazon Web Services (AWS) stated that its preferred partners remain Taiwanese suppliers, amid capacity constraints for chip-on-wafer-on-substrate (CoWoS) advanced packaging driven by artificial intelligence (AI) demand. The response comes as industry observer…
+- [原文連結](https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html)
 
 ---
 
@@ -82,6 +73,15 @@
 
 ---
 
+### ⚠️ CXMT launches HBM3E at 40% yield, ahead of where Samsung, SK Hynix started
+- **題材**: `HBM記憶體` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-07T03:42:06Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: China's biggest effort to fix its shortage of AI memory has reached a milestone. According to a Morgan Stanley report, ChangXin Memory Technologies (CXMT) began mass-producing HBM3E in November, with initial yields of about 40%. For Chinese AI accelerators, h…
+- [原文連結](https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html)
+
+---
+
 ### 🚀 Calin targets LEO satellites, drones, CPO; leaves door open for Southeast Asia expansion
 - **題材**: `光通訊與矽光子` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-04T16:49:00Z)
@@ -106,6 +106,15 @@
 - **AI 判讀**: 屬「總體風險」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: IATA expects increased airfares and extra fees for passengers but airline profits are down more than a third, mostly due to a record-high fuel bill.
 - [原文連結](https://www.businessinsider.com/airline-passengers-face-more-ticket-price-pain-in-2027-iata-2026-12)
+
+---
+
+### ⚖️ Custom AI chips could account for 57% of HBM demand by 2028, HSBC says
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-09T00:20:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Custom AI chips could account for 57% of global high-bandwidth memory (HBM) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, South Korea's Money Today reported, citing HSBC. New accelerators from Amazon and Google could give Samsung Electronic…
+- [原文連結](https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html)
 
 ---
 
@@ -165,21 +174,12 @@
 
 ---
 
-### ⚖️ JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines
-- **題材**: `光通訊與矽光子` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-04T17:48:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: JCET Group, China's largest outsourced semiconductor assembly and test (OSAT) firm, unveiled XDIPE (X-Dimensional Integration of Photonics and Electronics), a photonics-electronics packaging platform for AI optical interconnects, at the 2026 Advanced Packagin…
-- [原文連結](https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html)
-
----
-
-### ⚖️ AWS in talks with Samsung, SK Hynix for next-gen HBM
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-04T03:53:14Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Amazon Web Services (AWS) is in talks with Samsung Electronics and SK Hynix over supplies of next-generation high-bandwidth memory (HBM), including HBM4 and HBM4E, for its Trainium4 artificial intelligence (AI) accelerator, South Korea's Korea Economic Daily …
-- [原文連結](https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html)
+### 🚀 Vera Rubin Monetizing at 3X Nvidia GB300
+- **題材**: `AI伺服器` | **重要性**: `65`
+- **來源**: Next Big Future (2026-12-04T07:42:06Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SpaceX is getting AI rental rates of $40–60B per GW-year wiuth current high-end GB300 (~$12–14/GPU-hr). New tests of Vera Rubin are showing triple the revenue. (~$36/GPU-hr, ~3× B300 on the shown DeepSeek V4.1 Flash EP8 decode workload. New Vera Rubin chips h…
+- [原文連結](https://www.nextbigfuture.com/2026/12/vera-rubin-monetizing-at-3x-nvidia-gb300.html)
 
 ---
 

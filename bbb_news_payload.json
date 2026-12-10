@@ -1,9 +1,9 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-09T23:54:16.463393+00:00",
+  "generated_at": "2026-12-10T03:47:27.925189+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
-  "total_count": 71,
+  "total_count": 70,
   "items": [
     {
       "id": "259db3280b94f548",
@@ -42,44 +42,6 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "2195d15373b4d26d",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion",
-      "summary": "Amazon Web Services (AWS) stated that its preferred partners remain Taiwanese suppliers, amid capacity constraints for chip-on-wafer-on-substrate (CoWoS) advanced packaging driven by artificial intelligence (AI) demand. The response comes as industry observer…",
-      "original_title": "AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion",
-      "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-07T01:50:55Z",
-      "importance": 83,
-      "impact": "positive",
-      "timeframe": "short_to_mid_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "999be0256980c87e",
@@ -123,7 +85,7 @@
       "id": "9bb8255930477870",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
+      "theme": "半導體先進製程",
       "title": "Intel Foundry expands EMIB, Foveros advanced packaging push",
       "summary": "As AI chips move toward larger, chiplet-based architectures, Intel Foundry is expanding its advanced packaging efforts through EMIB, Foveros, and Foveros Direct, while accelerating development of glass substrates and co-packaged optics (CPO).",
       "original_title": "Intel Foundry expands EMIB, Foveros advanced packaging push",
@@ -135,17 +97,17 @@
       "impact": "neutral",
       "timeframe": "short_to_mid_term",
       "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
+        "半導體",
+        "CoWoS",
+        "先進製程"
       ],
       "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
       ],
       "related_models": [
         "003",
@@ -155,13 +117,13 @@
         "009",
         "010"
       ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
+      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "42bf1767be39b112",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
+      "theme": "半導體先進製程",
       "title": "Intel begins mass-producing 9x-mask-area AI packages with HBM cleared",
       "summary": "As advanced packaging capacity at TSMC remains tight, Intel is using embedded multi-die interconnect bridge (EMIB) technology to expand its push into the AI infrastructure market. Intel Foundry said it has completed high-bandwidth memory (HBM) verification wi…",
       "original_title": "Intel begins mass-producing 9x-mask-area AI packages with HBM cleared",
@@ -173,14 +135,17 @@
       "impact": "neutral",
       "timeframe": "short_to_mid_term",
       "tags": [
-        "HBM",
-        "記憶體"
+        "半導體",
+        "CoWoS",
+        "先進製程"
       ],
       "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
       ],
       "related_models": [
         "003",
@@ -190,32 +155,35 @@
         "009",
         "010"
       ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
+      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
-      "id": "36cdab8ce5426586",
+      "id": "2195d15373b4d26d",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "CXMT launches HBM3E at 40% yield, ahead of where Samsung, SK Hynix started",
-      "summary": "China's biggest effort to fix its shortage of AI memory has reached a milestone. According to a Morgan Stanley report, ChangXin Memory Technologies (CXMT) began mass-producing HBM3E in November, with initial yields of about 40%. For Chinese AI accelerators, h…",
-      "original_title": "CXMT launches HBM3E at 40% yield, ahead of where Samsung, SK Hynix started",
-      "url": "https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html",
+      "theme": "半導體先進製程",
+      "title": "AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion",
+      "summary": "Amazon Web Services (AWS) stated that its preferred partners remain Taiwanese suppliers, amid capacity constraints for chip-on-wafer-on-substrate (CoWoS) advanced packaging driven by artificial intelligence (AI) demand. The response comes as industry observer…",
+      "original_title": "AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion",
+      "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html",
       "source": "Digitimes",
       "domain": "digitimes.com",
-      "published_at": "2026-12-07T03:42:06Z",
+      "published_at": "2026-12-07T01:50:55Z",
       "importance": 78,
-      "impact": "negative",
+      "impact": "positive",
       "timeframe": "short_to_mid_term",
       "tags": [
-        "HBM",
-        "記憶體"
+        "半導體",
+        "CoWoS",
+        "先進製程"
       ],
       "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
       ],
       "related_models": [
         "003",
@@ -225,7 +193,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。"
+      "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "1ba8f565b962bdac",
@@ -342,6 +310,41 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
+      "id": "36cdab8ce5426586",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "CXMT launches HBM3E at 40% yield, ahead of where Samsung, SK Hynix started",
+      "summary": "China's biggest effort to fix its shortage of AI memory has reached a milestone. According to a Morgan Stanley report, ChangXin Memory Technologies (CXMT) began mass-producing HBM3E in November, with initial yields of about 40%. For Chinese AI accelerators, h…",
+      "original_title": "CXMT launches HBM3E at 40% yield, ahead of where Samsung, SK Hynix started",
+      "url": "https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-07T03:42:06Z",
+      "importance": 73,
+      "impact": "negative",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
       "id": "c5616ceec2f39829",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -454,6 +457,41 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "7f247cbe456f7a43",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Custom AI chips could account for 57% of HBM demand by 2028, HSBC says",
+      "summary": "Custom AI chips could account for 57% of global high-bandwidth memory (HBM) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, South Korea's Money Today reported, citing HSBC. New accelerators from Amazon and Google could give Samsung Electronic…",
+      "original_title": "Custom AI chips could account for 57% of HBM demand by 2028, HSBC says",
+      "url": "https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-09T00:20:00Z",
+      "importance": 68,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "1c65fcbd35477ed8",
@@ -672,6 +710,44 @@
       "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "2acbd1c40b6e40e5",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Vera Rubin Monetizing at 3X Nvidia GB300",
+      "summary": "SpaceX is getting AI rental rates of $40–60B per GW-year wiuth current high-end GB300 (~$12–14/GPU-hr). New tests of Vera Rubin are showing triple the revenue. (~$36/GPU-hr, ~3× B300 on the shown DeepSeek V4.1 Flash EP8 decode workload. New Vera Rubin chips h…",
+      "original_title": "Vera Rubin Monetizing at 3X Nvidia GB300",
+      "url": "https://www.nextbigfuture.com/2026/12/vera-rubin-monetizing-at-3x-nvidia-gb300.html",
+      "source": "Next Big Future",
+      "domain": "nextbigfuture.com",
+      "published_at": "2026-12-04T07:42:06Z",
+      "importance": 65,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "db41901ea94c0581",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -722,6 +798,79 @@
       "domain": "digitimes.com",
       "published_at": "2026-12-04T03:53:14Z",
       "importance": 63,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "1eb599e3788bd457",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Intel's EMIB pioneer, YMTC chair to jointly headline HK packaging conference",
+      "summary": "The 2026 Advanced Packaging Developer Conference (APDC) opened in Hong Kong on December 3. Co-hosted by JCET, China's leading OSAT company, and Hong Kong Science Park, the event carries the theme of advanced packaging linking chips to every application. The c…",
+      "original_title": "Intel's EMIB pioneer, YMTC chair to jointly headline HK packaging conference",
+      "url": "https://www.digitimes.com/news/a20261203PD212/2026-jcet-chairman-ymtc-intel.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-03T03:45:00Z",
+      "importance": 63,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "9cf0a2062f3943fc",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Car Prices To Tick Up As AI Data Centers Gobble Up Chips Needed By Automakers",
+      "summary": "An anonymous reader quotes a report from Ars Technica: The average cost of a new car will be $300 higher in 2027 because automakers are struggling to compete with tech companies in securing chip supplies, according to the automotive intelligence firm Mobility…",
+      "original_title": "Car Prices To Tick Up As AI Data Centers Gobble Up Chips Needed By Automakers",
+      "url": "https://tech.slashdot.org/story/26/12/08/239238/car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-by-automakers",
+      "source": "Slashdot.org",
+      "domain": "tech.slashdot.org",
+      "published_at": "2026-12-09T03:30:00Z",
+      "importance": 60,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -859,6 +1008,82 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "a9e341033ca43da3",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts - CNBC",
+      "summary": "<ol><li>Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts  CNBC\r\n</li><li>FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates  AP News\r\n</li><li>Trump Scolds US Federal Reserve on Eve of Expected Rate Hike…",
+      "original_title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts - CNBC",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblFGWXhtSmF0emNqcHpzd042d1dlUE5GOVdSS1pzdDRRdUMwRm1Pall5QlNEQ0JQUjdIbnNkMGF6MjQ0cTNRdWxsNVpxX0VG?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBDrYsCraU7MQNIu3CFdZzRuILUdJrBsae6xw0LMac2vd7ZpZjy2bDBOIpVwqJCvYCxRuRMozqyIG1hdqbzT27UzuOeSk8T",
+      "source": "Google News",
+      "domain": "consent.google.com",
+      "published_at": "2026-12-09T02:55:00Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "ec90fe34318a5d4c",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict - CNBC",
+      "summary": "<ol><li>Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict  CNBC\r\n</li><li>Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts  CNBC\r\n</li><li>FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed …",
+      "original_title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict - CNBC",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMidkFVX3lxTE9xLTExUmRTbHVfc28yanpybFFzUnFlLXQteHlzbDVsSVBvZGZpRV9JdzhfbW84a0hPQXdWTkNjTTZrS3VMR1hOM3o5dWU0T0owR2ZRUTVNTlJMNUFCUGM4YW9lMi1sM0ZGdXRCQlRnWW9KcHhKaHfSAXtBVV95cUxPSi12SGxtYTdDVldjR2xUcy1LUzFJVDEydE5DUUNVd2VBR2o2bC1Gc0JWd1Jwb2Ntang0ZFFBWkk2UHIydkM0M25hY2o2U0xuc0xqSE4tc0FTencyVDBpMGdXTExDeW8tNDkxdHNyMC1jMDVxY0xfeTJ4NzA?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCoyLe9n77x-x8Q0X8zUpyFhkz0-GhYCjGPF7n1ChgvPHvCYHzMy7DOznkWj9V1eNe1Fog2V7S1mYE4rA__pLk6atgwJGp1",
+      "source": "Google News",
+      "domain": "consent.google.com",
+      "published_at": "2026-12-09T01:04:00Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "f69eec454ba33b52",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -946,6 +1171,44 @@
       "source": "36kr.com",
       "domain": "36kr.com",
       "published_at": "2026-12-08T06:07:28Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "e28a88f11c0eedef",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Josh Blackwell has MRI on injury ankle",
+      "summary": "Chicago Bears cornerback Josh Blackwell had an MRI on his injured ankle after exiting early in Week 13",
+      "original_title": "Josh Blackwell has MRI on injury ankle",
+      "url": "https://www.usatoday.com/story/sports/fantasy/player-updates/2026/12/07/josh-blackwell-has-mri-on-injury-ankle/93137055007/",
+      "source": "USA Today",
+      "domain": "usatoday.com",
+      "published_at": "2026-12-08T00:49:38Z",
       "importance": 55,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -1198,41 +1461,6 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "585c7080d64c832f",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-      "original_title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
-      "source": "BBC News",
-      "domain": "bbc.co.uk",
-      "published_at": "2026-12-07T00:28:13Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "d1fe3f5c4ae13179",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1461,7 +1689,7 @@
       "id": "9a62836f2d47888e",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
+      "theme": "半導體先進製程",
       "title": "Samsung’s new 4nm optical engine solution makes AI data centers faster, more efficient",
       "summary": "Samsung has designed a completely new solution to make AI systems inside data centers faster and far more power-efficient. It is an optical interconnect that converts electrical signals into light and vice versa to link AI chips across large clusters. Samsung…",
       "original_title": "Samsung’s new 4nm optical engine solution makes AI data centers faster, more efficient",
@@ -1473,17 +1701,17 @@
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
+        "半導體",
+        "CoWoS",
+        "先進製程"
       ],
       "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
       ],
       "related_models": [
         "003",
@@ -1493,7 +1721,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "a40d8a05428c5961",
@@ -1648,41 +1876,6 @@
       "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "2ee6f9a1d5584c44",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Cheap PCs are getting squeezed out of the market",
-      "summary": "IDC expects global PC shipments to fall from 255 million in 2026 to 227 million in 2027, a decline of 11.2%, as soaring memory costs squeeze manufacturers and hollow out the affordable end of the market. The firm doesn’t expect supply relief before the second…",
-      "original_title": "Cheap PCs are getting squeezed out of the market",
-      "url": "https://www.windowscentral.com/hardware/idc-analyst-forecast-global-pc-sales-2027-2028",
-      "source": "Windows Central",
-      "domain": "windowscentral.com",
-      "published_at": "2026-12-02T19:31:59Z",
-      "importance": 55,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "3082c1b5af2b1f0c",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1797,6 +1990,41 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "585c7080d64c832f",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "original_title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "published_at": "2026-12-07T00:28:13Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "44cdd40ae456b7e1",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1833,6 +2061,44 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "e6a37b360986280c",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "NYCHA CEO announces resignation, leaving vacancy atop nation’s largest public housing agency",
+      "summary": "Lisa Lisa Bova-Hiatt, in grey standing alongside Mayor Zohran Mamdani at a past event, will leave NYCHA at the end of the year.\n \n\nNYCHA CEO Lisa Bova-Hiatt was appointed by previous Mayor Eric Adams. [ more › ]",
+      "original_title": "NYCHA CEO announces resignation, leaving vacancy atop nation’s largest public housing agency",
+      "url": "https://gothamist.com/news/nycha-ceo-announces-resignation-leaving-vacancy-atop-nations-largest-public-housing-agency",
+      "source": "Gothamist",
+      "domain": "gothamist.com",
+      "published_at": "2026-12-04T19:49:21Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "b299ea75f2c4d0d6",
@@ -1987,6 +2253,44 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "7f9f89a75a5a6c7d",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "凱基證券今（4）日起轉任高明鐵上市（櫃）主辦輔導證券商",
+      "summary": "原擔任高明鐵企業（4573）上市（櫃）協辦輔導券商的凱基證券，將自今（4）日起，轉任主辦輔導證券商，協助高明鐵持續完善公司治理及資本市場規劃，搶攻AI與矽光子產業商機。高明鐵於2023年啟動轉型，推出「機、驅、控」三位一體整合產品，跨入次世代AI矽光子產業，並於2025年成為SEMI矽光子聯盟SIG2核心成員，成功由自動化設備轉型為光通訊及半導體設備模組供應商。目前主要產品涵蓋精密電動滑台、對位平台、光纖耦合滑台模組、矽晶圓光測及CPO耦合設備。近年除通過全球前十大光通訊品牌廠認證，取得800G及1.6T光模塊耦…",
+      "original_title": "凱基證券今（4）日起轉任高明鐵上市（櫃）主辦輔導證券商",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_d63360e4-640a-4dcb-b4b9-c2351937b348",
+      "source": "Yahoo Entertainment",
+      "domain": "consent.yahoo.com",
+      "published_at": "2026-12-04T06:00:58Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "c8ded3ab429a8439",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2023,6 +2327,82 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "ee68f57636ebe88c",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Nvidia ransomed again, crew claims execs didn’t care",
+      "summary": "Proprietary chip-related software, Meta and other customer projects, and Vera Rubin platform details purportedly swiped",
+      "original_title": "Nvidia ransomed again, crew claims execs didn’t care",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
+      "source": "Theregister.com",
+      "domain": "theregister.com",
+      "published_at": "2026-12-03T20:07:51Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "49d5f3106919ef4a",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "光通訊發威撐42Ｋ　概念股分工40檔",
+      "summary": "台股大漲收復42K，AI需求推升高速光通訊市場成為盤面焦點。隨著資料中心加速升級，預估2027年400G以上光收發模組出貨量將大幅成長，800G與1.6T將成主流，同步帶動雷射二極體與矽光子等相關供應鏈商機爆發。法人點名聯亞、華星光、台積電等40家光通訊概念股備受市場關注，未來產業發展與上游基板供應將成為投資人觀察重點。",
+      "original_title": "光通訊發威撐42Ｋ　概念股分工40檔",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_0ee20145-9eae-4788-8fbf-0786452e0008",
+      "source": "Yahoo Entertainment",
+      "domain": "consent.yahoo.com",
+      "published_at": "2026-12-03T19:05:00Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "7391457ce50f3254",
@@ -2098,44 +2478,6 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "0a91dadd131301c4",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "US oil reserve hits lowest level in more than four decades",
-      "summary": "US oil reserves reach 270.5 million barrels, the lowest in more than 40 years.",
-      "original_title": "US oil reserve hits lowest level in more than four decades",
-      "url": "https://www.aljazeera.com/economy/2026/12/3/us-oil-reserve-hits-lowest-level-in-more-than-four-decades",
-      "source": "Al Jazeera English",
-      "domain": "aljazeera.com",
-      "published_at": "2026-12-03T15:10:21Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "f6087821fcd99833",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2174,17 +2516,17 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "71781b74733552a2",
+      "id": "f451a3f2837b85c2",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "AI伺服器",
-      "title": "Slow Is Smooth: How Meta’s Future Design Studio Built Muse Charm Fast",
-      "summary": "One year after Meta brought Alan Dye and Billy Sorrentino over from Apple, the design studio they built from scratch has put its first object into people's hands. Muse Charm is a keychain-sized companion for Muse, Meta's AI agent, with a small touchscreen, a …",
-      "original_title": "Slow Is Smooth: How Meta’s Future Design Studio Built Muse Charm Fast",
-      "url": "https://coolhunting.com/tech/slow-is-smooth-how-metas-future-design-studio-built-muse-charm-fast/",
-      "source": "Cool Hunting",
-      "domain": "coolhunting.com",
-      "published_at": "2026-12-03T02:18:40Z",
+      "title": "SpaceX与英伟达合作设计太空超算平台，马斯克称未来重量将大幅减轻",
+      "summary": "SpaceX首席执行官埃隆·马斯克周三预测，该公司与英伟达共同开发的轨道计算平台将迎来重大升级，使其相较于当前版本更高效、更轻便。马斯克的这番言论，是对社交平台 X 上用户“DogeDesigner”所发帖文的回应。该帖文分享了一段关于全新“Kyber Galaxy”平台的视频，视频中一位英伟达高管向首席执行官黄仁勋介绍了最新的轨道计算硬件与“Vera Rubin N72”架构之间的区别，并指出新平台的体积仅为Vera Rubin N72的三分之一。该平台重0.5吨，即500公斤，配备散热器，以便将热量散入太空。…",
+      "original_title": "SpaceX与英伟达合作设计太空超算平台，马斯克称未来重量将大幅减轻",
+      "url": "https://36kr.com/newsflashes/4096056009179904?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-03T05:23:38Z",
       "importance": 50,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -2210,6 +2552,44 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "71781b74733552a2",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Slow Is Smooth: How Meta’s Future Design Studio Built Muse Charm Fast",
+      "summary": "One year after Meta brought Alan Dye and Billy Sorrentino over from Apple, the design studio they built from scratch has put its first object into people's hands. Muse Charm is a keychain-sized companion for Muse, Meta's AI agent, with a small touchscreen, a …",
+      "original_title": "Slow Is Smooth: How Meta’s Future Design Studio Built Muse Charm Fast",
+      "url": "https://coolhunting.com/tech/slow-is-smooth-how-metas-future-design-studio-built-muse-charm-fast/",
+      "source": "Cool Hunting",
+      "domain": "coolhunting.com",
+      "published_at": "2026-12-03T02:18:40Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "2c511c790029dd0c",
@@ -2223,193 +2603,6 @@
       "source": "Theregister.com",
       "domain": "theregister.com",
       "published_at": "2026-12-03T00:35:26Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "af232f0324af3b1a",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Analysts Suggest RAM Prices Might Start to Drop in a Year or So, but What About Devices?",
-      "summary": "Even if component prices start to come down in 2028, those savings won’t necessarily make their way to consumers.",
-      "original_title": "Analysts Suggest RAM Prices Might Start to Drop in a Year or So, but What About Devices?",
-      "url": "https://www.cnet.com/tech/computing/ram-memory-prices-decline-2028/",
-      "source": "CNET",
-      "domain": "cnet.com",
-      "published_at": "2026-12-02T23:01:42Z",
-      "importance": 50,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "2826fae1cca1f03d",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Astronomers are aghast at SpaceX’s one-million-satellite ‘Starmind’ plan",
-      "summary": "Soaring numbers of satellites are already causing major problems for space science, but some experts say a newly approved proposal for a million more poses an existential threat",
-      "original_title": "Astronomers are aghast at SpaceX’s one-million-satellite ‘Starmind’ plan",
-      "url": "https://www.scientificamerican.com/article/astronomers-are-aghast-at-spacexs-one-million-satellite-starmind-plan/",
-      "source": "Scientific American",
-      "domain": "scientificamerican.com",
-      "published_at": "2026-12-02T16:00:00Z",
-      "importance": 50,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "160a8d808f565785",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Snapdragon X3's 2nm jump might be why it's rumored to be running hot",
-      "summary": "An anonymous tip suggests that Qualcomm's next-gen Snapdragon X3 PC chips are experiencing thermal issues as they move from a 3nm process to 2nm. The good news? There's a lot of time left to fix problems before launch.",
-      "original_title": "Snapdragon X3's 2nm jump might be why it's rumored to be running hot",
-      "url": "https://www.windowscentral.com/hardware/qualcomm/qualcomm-snapdragon-x3-2nm-kydal-thermal-issues",
-      "source": "Windows Central",
-      "domain": "windowscentral.com",
-      "published_at": "2026-12-02T15:39:34Z",
-      "importance": 50,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "89bcef0216adf1c2",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
-      "summary": "A wafer-scale III–V-on-SiN quantum photonic platform that integrates III–V materials with foundry-fabricated ultralow-optical-loss SiN circuits addresses longstanding challenges to realizing wafer-scale fabrication, low interlayer coupling loss, and high nonl…",
-      "original_title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
-      "url": "https://www.nature.com/articles/s41586-026-11355-0",
-      "source": "Nature.com",
-      "domain": "nature.com",
-      "published_at": "2026-12-02T00:00:00Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "a85b39dac8585a60",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Congress Isn’t Going to be Done With Jensen Huang and Nvidia Anytime Soon",
-      "summary": "The scrutiny on Jensen Huang is only set to increase next year when Democrats return as the majority. One focus will be whether he misled lawmakers in a closed-door deposition this week.",
-      "original_title": "Congress Isn’t Going to be Done With Jensen Huang and Nvidia Anytime Soon",
-      "url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/",
-      "source": "Wired",
-      "domain": "wired.com",
-      "published_at": "2026-12-02T22:00:00Z",
       "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -2435,234 +2628,6 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "d8e0130fb0892a8b",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines",
-      "summary": "Photonic interconnects open doors to even bigger AI systems, disaggregated datacenters",
-      "original_title": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines",
-      "url": "https://www.theregister.com/networks/2026/12/02/ayar-and-mediatek-say-tsmc-is-all-ready-to-start-cranking-out-next-gen-optical-engines/5314080",
-      "source": "Theregister.com",
-      "domain": "theregister.com",
-      "published_at": "2026-12-02T21:00:00Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "5ebed8f7e0a14153",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "US Curbs Push Tencent, Alibaba and ByteDance From Nvidia To Local Chips",
-      "summary": "An anonymous reader quotes a report from Reuters: Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives as new US restrictions threaten a key source of processing power for t…",
-      "original_title": "US Curbs Push Tencent, Alibaba and ByteDance From Nvidia To Local Chips",
-      "url": "https://news.slashdot.org/story/26/12/02/0722222/us-curbs-push-tencent-alibaba-and-bytedance-from-nvidia-to-local-chips",
-      "source": "Slashdot.org",
-      "domain": "news.slashdot.org",
-      "published_at": "2026-12-02T17:00:00Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "a422749771406eed",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "summary": "How using agent teams and formal verification can improve quantum algorithms for modelling fusion energy, chemistry and enzymes.",
-      "original_title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "source": "Deepmind.google",
-      "domain": "deepmind.google",
-      "published_at": "2026-12-02T16:20:23Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "2ba89fed846d5333",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "summary": "It is going to be difficult for anyone in the greater Washington DC area this week to escape Nvidia’ ...",
-      "original_title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "source": "The Next Platform",
-      "domain": "nextplatform.com",
-      "published_at": "2026-12-02T15:41:51Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "a872dc3fca46cb5d",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Stocks had their worst November in years. History says bulls have the upper hand now.",
-      "summary": "Stock bulls were handed the December opener they needed on Tuesday as the S&P 500 (^GSPC) rose nearly 1% the day after closing out its worst November since 2008.History likes that combination. After a losing November, every December since 1950 that started wi…",
-      "original_title": "Stocks had their worst November in years. History says bulls have the upper hand now.",
-      "url": "https://finance.yahoo.com/markets/article/wall-street-just-got-a-december-start-thats-11-for-11-chart-of-the-day-110000228.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-02T11:00:00Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "5d8e2efc6e8251b2",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Exynos 2700 vượt Snapdragon trên Geekbench: Samsung sắp hết mang tiếng chip yếu?",
-      "summary": "Mình vẫn nhớ cái cảm giác mỗi lần Samsung ra mắt Galaxy S mới là lại có một câu hỏi lặp đi lặp lại trong đầu anh em dùng máy chính hãng ở Việt Nam: lần này máy mình xài Exynos hay Snapdragon? Mấy năm nay câu hỏi đó gần như biến mất…",
-      "original_title": "Exynos 2700 vượt Snapdragon trên Geekbench: Samsung sắp hết mang tiếng chip yếu?",
-      "url": "https://tinhte.vn/thread/exynos-2700-vuot-snapdragon-tren-geekbench-samsung-sap-het-mang-tieng-chip-yeu.4197720/",
-      "source": "Tinhte.vn",
-      "domain": "tinhte.vn",
-      "published_at": "2026-12-02T09:01:59Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     }
   ]
 }
