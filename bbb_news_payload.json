@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-11T02:21:31.317831+00:00",
+  "generated_at": "2026-12-11T06:14:27.311795+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 70,
@@ -42,6 +42,44 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "7ff96915c37138a1",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Siward targets 1.6T optical communications with NT$200 million capacity expansion",
+      "summary": "Siward Crystal Technology president Jung-meng Tseng said the quartz component maker plans to invest NT$200 million (US$6.1 million) in 2027 to expand optical communications capacity, targeting monthly output of 2 million units. Production of its 312.5MHz osci…",
+      "original_title": "Siward targets 1.6T optical communications with NT$200 million capacity expansion",
+      "url": "https://www.digitimes.com/news/a20261209PD238/communications-siward-2027-quartz-component.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-10T03:32:34Z",
+      "importance": 78,
+      "impact": "positive",
+      "timeframe": "short_to_mid_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "2195d15373b4d26d",
@@ -118,44 +156,6 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "89d812841fdcb648",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment",
-      "summary": "TSMC is expanding its semiconductor footprint in Japan, extending its Kumamoto investment from mature-process foundry manufacturing to 3nm advanced processes. In February 2026, TSMC announced it would upgrade the process technology planned for JASM's second K…",
-      "original_title": "TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment",
-      "url": "https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-04T05:45:30Z",
-      "importance": 78,
-      "impact": "positive",
-      "timeframe": "short_to_mid_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "ad564eb8019de094",
@@ -380,17 +380,17 @@
       "reason": "屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
-      "id": "474d0633e2ce141d",
+      "id": "89d812841fdcb648",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "半導體先進製程",
-      "title": "YMTC chairman: scale alone won't win China AI chip packaging",
-      "summary": "YMTC chairman Chen Nanxiang told the 2026 Advanced Packaging Developers Conference (APDC), which opened in Hong Kong on December 3, that AI is pushing chipmaking toward heterogeneous integration. In that shift, advanced packaging is no longer a back-end step.…",
-      "original_title": "YMTC chairman: scale alone won't win China AI chip packaging",
-      "url": "https://www.digitimes.com/news/a20261204PD202/ymtc-chairman-advanced-packaging-2026.html",
+      "title": "TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment",
+      "summary": "TSMC is expanding its semiconductor footprint in Japan, extending its Kumamoto investment from mature-process foundry manufacturing to 3nm advanced processes. In February 2026, TSMC announced it would upgrade the process technology planned for JASM's second K…",
+      "original_title": "TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment",
+      "url": "https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html",
       "source": "Digitimes",
       "domain": "digitimes.com",
-      "published_at": "2026-12-04T04:36:25Z",
+      "published_at": "2026-12-04T05:45:30Z",
       "importance": 73,
       "impact": "positive",
       "timeframe": "short_term",
@@ -562,6 +562,44 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "474d0633e2ce141d",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "YMTC chairman: scale alone won't win China AI chip packaging",
+      "summary": "YMTC chairman Chen Nanxiang told the 2026 Advanced Packaging Developers Conference (APDC), which opened in Hong Kong on December 3, that AI is pushing chipmaking toward heterogeneous integration. In that shift, advanced packaging is no longer a back-end step.…",
+      "original_title": "YMTC chairman: scale alone won't win China AI chip packaging",
+      "url": "https://www.digitimes.com/news/a20261204PD202/ymtc-chairman-advanced-packaging-2026.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-04T04:36:25Z",
+      "importance": 68,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "e7f733b4d50554c3",
@@ -748,44 +786,6 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "db41901ea94c0581",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines",
-      "summary": "JCET Group, China's largest outsourced semiconductor assembly and test (OSAT) firm, unveiled XDIPE (X-Dimensional Integration of Photonics and Electronics), a photonics-electronics packaging platform for AI optical interconnects, at the 2026 Advanced Packagin…",
-      "original_title": "JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines",
-      "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-04T17:48:00Z",
-      "importance": 63,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "cced9f2bea8b6130",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -822,41 +822,6 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "678fb231eeecd1be",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "AWS in talks with Samsung, SK Hynix for next-gen HBM",
-      "summary": "Amazon Web Services (AWS) is in talks with Samsung Electronics and SK Hynix over supplies of next-generation high-bandwidth memory (HBM), including HBM4 and HBM4E, for its Trainium4 artificial intelligence (AI) accelerator, South Korea's Korea Economic Daily …",
-      "original_title": "AWS in talks with Samsung, SK Hynix for next-gen HBM",
-      "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-04T03:53:14Z",
-      "importance": 63,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "20025f9fb1e10be1",
@@ -1117,6 +1082,41 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "678fb231eeecd1be",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "AWS in talks with Samsung, SK Hynix for next-gen HBM",
+      "summary": "Amazon Web Services (AWS) is in talks with Samsung Electronics and SK Hynix over supplies of next-generation high-bandwidth memory (HBM), including HBM4 and HBM4E, for its Trainium4 artificial intelligence (AI) accelerator, South Korea's Korea Economic Daily …",
+      "original_title": "AWS in talks with Samsung, SK Hynix for next-gen HBM",
+      "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-04T03:53:14Z",
+      "importance": 58,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "8ca857469e563021",
@@ -1689,44 +1689,6 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "44e82891058c83cb",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "机构：GPU与ASIC加速竞逐，AI芯片液冷渗透率将逾60%",
-      "summary": "36氪获悉，根据TrendForce集邦咨询最新分析，尽管2026年末市场出现一些变化，但是考虑到云端服务供应商（CSP）等对于Agentic AI、大语言模型训练及AI推理等需求仍有一定支撑，估计2027年全球AI芯片出货量可望维持双位数成长，以GPU、ASIC两大AI阵营竞争将日趋白热化。另一方面，液冷散热自NVIDIA GB200起成为AI服务器机柜标配，2027年Vera Rubin整柜放量，Google TPU、AWS Trainium、Meta MTIA与AMD Helios等平台也陆续转向液冷，预计…",
-      "original_title": "机构：GPU与ASIC加速竞逐，AI芯片液冷渗透率将逾60%",
-      "url": "https://36kr.com/newsflashes/4103176982775561?f=rss",
-      "source": "36kr.com",
-      "domain": "36kr.com",
-      "published_at": "2026-12-08T06:07:28Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "77680d6dee5bb8d9",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2178,6 +2140,44 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "44e82891058c83cb",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "机构：GPU与ASIC加速竞逐，AI芯片液冷渗透率将逾60%",
+      "summary": "36氪获悉，根据TrendForce集邦咨询最新分析，尽管2026年末市场出现一些变化，但是考虑到云端服务供应商（CSP）等对于Agentic AI、大语言模型训练及AI推理等需求仍有一定支撑，估计2027年全球AI芯片出货量可望维持双位数成长，以GPU、ASIC两大AI阵营竞争将日趋白热化。另一方面，液冷散热自NVIDIA GB200起成为AI服务器机柜标配，2027年Vera Rubin整柜放量，Google TPU、AWS Trainium、Meta MTIA与AMD Helios等平台也陆续转向液冷，预计…",
+      "original_title": "机构：GPU与ASIC加速竞逐，AI芯片液冷渗透率将逾60%",
+      "url": "https://36kr.com/newsflashes/4103176982775561?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-08T06:07:28Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "e28a88f11c0eedef",

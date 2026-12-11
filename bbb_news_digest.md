@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-11T02:21:31.317831+00:00
+> 更新時間：2026-12-11T06:14:27.311795+00:00
 
 ### 🚀 JCET unveils five advanced packaging technology strategies for AI, HPC, HBM
 - **題材**: `半導體先進製程` | **重要性**: `83`
@@ -7,6 +7,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: As demand for AI infrastructure, high-performance computing (HPC), data centers, and high-bandwidth memory (HBM) heats up, these applications have become important growth drivers for the global semiconductor market. China's OSAT leader JCET said it is investi…
 - [原文連結](https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html)
+
+---
+
+### 🚀 Siward targets 1.6T optical communications with NT$200 million capacity expansion
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-10T03:32:34Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Siward Crystal Technology president Jung-meng Tseng said the quartz component maker plans to invest NT$200 million (US$6.1 million) in 2027 to expand optical communications capacity, targeting monthly output of 2 million units. Production of its 312.5MHz osci…
+- [原文連結](https://www.digitimes.com/news/a20261209PD238/communications-siward-2027-quartz-component.html)
 
 ---
 
@@ -25,15 +34,6 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027, with supply unlikely to ease significantly before 2029 as chipmakers step up efforts to secure key components for AI data centers.
 - [原文連結](https://www.digitimes.com/news/a20261202VL235/laser-optics-cpo-production-shipments-2027.html)
-
----
-
-### 🚀 TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-04T05:45:30Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: TSMC is expanding its semiconductor footprint in Japan, extending its Kumamoto investment from mature-process foundry manufacturing to 3nm advanced processes. In February 2026, TSMC announced it would upgrade the process technology planned for JASM's second K…
-- [原文連結](https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html)
 
 ---
 
@@ -91,12 +91,12 @@
 
 ---
 
-### 🚀 YMTC chairman: scale alone won't win China AI chip packaging
+### 🚀 TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment
 - **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-04T04:36:25Z)
+- **來源**: Digitimes (2026-12-04T05:45:30Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: YMTC chairman Chen Nanxiang told the 2026 Advanced Packaging Developers Conference (APDC), which opened in Hong Kong on December 3, that AI is pushing chipmaking toward heterogeneous integration. In that shift, advanced packaging is no longer a back-end step.…
-- [原文連結](https://www.digitimes.com/news/a20261204PD202/ymtc-chairman-advanced-packaging-2026.html)
+- **摘要**: TSMC is expanding its semiconductor footprint in Japan, extending its Kumamoto investment from mature-process foundry manufacturing to 3nm advanced processes. In February 2026, TSMC announced it would upgrade the process technology planned for JASM's second K…
+- [原文連結](https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html)
 
 ---
 
@@ -133,6 +133,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: SK Hynix is stepping up development of high-bandwidth flash (HBF) to meet demand for high-capacity, high-bandwidth memory for artificial intelligence (AI) inference. However, NAND access latency, write endurance, stacked packaging and integration with computi…
 - [原文連結](https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html)
+
+---
+
+### 🚀 YMTC chairman: scale alone won't win China AI chip packaging
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-04T04:36:25Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: YMTC chairman Chen Nanxiang told the 2026 Advanced Packaging Developers Conference (APDC), which opened in Hong Kong on December 3, that AI is pushing chipmaking toward heterogeneous integration. In that shift, advanced packaging is no longer a back-end step.…
+- [原文連結](https://www.digitimes.com/news/a20261204PD202/ymtc-chairman-advanced-packaging-2026.html)
 
 ---
 
@@ -173,15 +182,6 @@ It says last month saw the first fall in component pr…
 - **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: SpaceX is getting AI rental rates of $40–60B per GW-year wiuth current high-end GB300 (~$12–14/GPU-hr). New tests of Vera Rubin are showing triple the revenue. (~$36/GPU-hr, ~3× B300 on the shown DeepSeek V4.1 Flash EP8 decode workload. New Vera Rubin chips h…
 - [原文連結](https://www.nextbigfuture.com/2026/12/vera-rubin-monetizing-at-3x-nvidia-gb300.html)
-
----
-
-### ⚖️ SK Hynix taps TSMC, Japanese suppliers in race for custom HBM
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-07T09:12:35Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: SK Hynix is strengthening its operations in Japan and expanding research and development (R&D) in Taiwan to work more closely with materials suppliers, foundries, and chip designers as major technology companies seek high-bandwidth memory (HBM) tailored to th…
-- [原文連結](https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html)
 
 ---
 
