@@ -1,30 +1,12 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-10T14:56:47.517394+00:00
+> 更新時間：2026-12-11T02:21:31.317831+00:00
 
-### 🚀 MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge
-- **題材**: `光通訊與矽光子` | **重要性**: `83`
-- **來源**: Digitimes (2026-12-03T23:39:54Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Semiconductor testing and analysis provider Materials Analysis Technology (MA-tek) entered a pivotal transformation phase in 2026, posting simultaneous growth in revenue, gross profit, and operating profit during the first three quarters. With Japan and the U…
-- [原文連結](https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html)
-
----
-
-### ⚖️ Intel Foundry expands EMIB, Foveros advanced packaging push
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-08T01:59:25Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: As AI chips move toward larger, chiplet-based architectures, Intel Foundry is expanding its advanced packaging efforts through EMIB, Foveros, and Foveros Direct, while accelerating development of glass substrates and co-packaged optics (CPO).
-- [原文連結](https://www.digitimes.com/news/a20261207PD225/packaging-intel-foundry-chips-intel-silicon.html)
-
----
-
-### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
-- **題材**: `光通訊與矽光子` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-07T06:41:22Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: MicroLED market development remains constrained by costs and mass-production difficulties. With adoption in large-size TVs, smartwatches, and automotive displays delayed, the supply chain is expanding into augmented reality (AR) glasses and areas such as co-p…
-- [原文連結](https://www.digitimes.com/news/a20261207PD210/ar-shipments-market-development-large-size.html)
+### 🚀 JCET unveils five advanced packaging technology strategies for AI, HPC, HBM
+- **題材**: `半導體先進製程` | **重要性**: `83`
+- **來源**: Digitimes (2026-12-09T01:22:30Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: As demand for AI infrastructure, high-performance computing (HPC), data centers, and high-bandwidth memory (HBM) heats up, these applications have become important growth drivers for the global semiconductor market. China's OSAT leader JCET said it is investi…
+- [原文連結](https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html)
 
 ---
 
@@ -55,6 +37,33 @@
 
 ---
 
+### 🚀 Ligitek bets on silicon photonics, AI imaging, energy engineering to drive 2027 growth
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-10T01:02:07Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: LED packaging supplier Ligitek Electronics has completed a phase of its organizational and production line transformation and will focus on three major growth engines from 2027: silicon photonics-based optical communications, intelligent image recognition, an…
+- [原文連結](https://www.digitimes.com/news/a20261209PD219/ligitek-led-packaging-silicon-2027-growth.html)
+
+---
+
+### ⚖️ Micron seeks HBM designers in Seoul
+- **題材**: `HBM記憶體` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-10T00:40:50Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Micron Technology has advertised three high-bandwidth memory (HBM) engineering positions in Seoul, including a senior architecture role that would allow an experienced engineer to design DRAM circuits for the US chipmaker without leaving South Korea. The recr…
+- [原文連結](https://www.digitimes.com/news/a20261209VL240/micron-hbm-design-dram-sk-hynix.html)
+
+---
+
+### ⚖️ Intel Foundry expands EMIB, Foveros advanced packaging push
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-08T01:59:25Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: As AI chips move toward larger, chiplet-based architectures, Intel Foundry is expanding its advanced packaging efforts through EMIB, Foveros, and Foveros Direct, while accelerating development of glass substrates and co-packaged optics (CPO).
+- [原文連結](https://www.digitimes.com/news/a20261207PD225/packaging-intel-foundry-chips-intel-silicon.html)
+
+---
+
 ### ⚖️ Intel begins mass-producing 9x-mask-area AI packages with HBM cleared
 - **題材**: `半導體先進製程` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-07T04:02:09Z)
@@ -82,12 +91,12 @@
 
 ---
 
-### 🚀 Exclusive: Taiwan lens maker Calin wins CPO orders while rivals are still testing
-- **題材**: `光通訊與矽光子` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-04T02:20:50Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Calin Technology has begun mass-producing V-grooves for co-packaged optics (CPO). Chairman Liu Chia-pin revealed the Taiwanese lens maker's silicon photonics business for the first time at an investor conference on December 3, his first in two or three years.
-- [原文連結](https://www.digitimes.com/news/a20261204PD206/calin-cpo-taiwan-lens-maker-optics.html)
+### 🚀 YMTC chairman: scale alone won't win China AI chip packaging
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-04T04:36:25Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: YMTC chairman Chen Nanxiang told the 2026 Advanced Packaging Developers Conference (APDC), which opened in Hong Kong on December 3, that AI is pushing chipmaking toward heterogeneous integration. In that shift, advanced packaging is no longer a back-end step.…
+- [原文連結](https://www.digitimes.com/news/a20261204PD202/ymtc-chairman-advanced-packaging-2026.html)
 
 ---
 
@@ -127,6 +136,15 @@
 
 ---
 
+### 🚀 Exclusive: Taiwan lens maker Calin wins CPO orders while rivals are still testing
+- **題材**: `光通訊與矽光子` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-04T02:20:50Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Calin Technology has begun mass-producing V-grooves for co-packaged optics (CPO). Chairman Liu Chia-pin revealed the Taiwanese lens maker's silicon photonics business for the first time at an investor conference on December 3, his first in two or three years.
+- [原文連結](https://www.digitimes.com/news/a20261204PD206/calin-cpo-taiwan-lens-maker-optics.html)
+
+---
+
 ### ⚠️ Memory pricing may be peaking, but will Apple product prices fall?
 - **題材**: `HBM記憶體` | **重要性**: `65`
 - **來源**: 9to5Mac (2026-12-09T12:16:29Z)
@@ -149,12 +167,12 @@ It says last month saw the first fall in component pr…
 
 ---
 
-### 🚀 Samsung now has to pay more to make its own memory chips
-- **題材**: `HBM記憶體` | **重要性**: `65`
-- **來源**: GSMArena.com (2026-12-08T00:31:02Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Surging memory prices have already made phones more expensive, and they've put smartphone shipments on course for a record drop this year. Now even Samsung, the biggest memory maker, has to pay more for the parts that go into its own chips. It has agreed with…
-- [原文連結](https://www.gsmarena.com/samsung_now_has_to_pay_more_to_make_its_own_memory_chips-news-75806.php)
+### 🚀 Vera Rubin Monetizing at 3X Nvidia GB300
+- **題材**: `AI伺服器` | **重要性**: `65`
+- **來源**: Next Big Future (2026-12-04T07:42:06Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SpaceX is getting AI rental rates of $40–60B per GW-year wiuth current high-end GB300 (~$12–14/GPU-hr). New tests of Vera Rubin are showing triple the revenue. (~$36/GPU-hr, ~3× B300 on the shown DeepSeek V4.1 Flash EP8 decode workload. New Vera Rubin chips h…
+- [原文連結](https://www.nextbigfuture.com/2026/12/vera-rubin-monetizing-at-3x-nvidia-gb300.html)
 
 ---
 
@@ -164,24 +182,6 @@ It says last month saw the first fall in component pr…
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: SK Hynix is strengthening its operations in Japan and expanding research and development (R&D) in Taiwan to work more closely with materials suppliers, foundries, and chip designers as major technology companies seek high-bandwidth memory (HBM) tailored to th…
 - [原文連結](https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html)
-
----
-
-### ⚖️ JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines
-- **題材**: `光通訊與矽光子` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-04T17:48:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: JCET Group, China's largest outsourced semiconductor assembly and test (OSAT) firm, unveiled XDIPE (X-Dimensional Integration of Photonics and Electronics), a photonics-electronics packaging platform for AI optical interconnects, at the 2026 Advanced Packagin…
-- [原文連結](https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html)
-
----
-
-### ⚖️ AWS in talks with Samsung, SK Hynix for next-gen HBM
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-04T03:53:14Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Amazon Web Services (AWS) is in talks with Samsung Electronics and SK Hynix over supplies of next-generation high-bandwidth memory (HBM), including HBM4 and HBM4E, for its Trainium4 artificial intelligence (AI) accelerator, South Korea's Korea Economic Daily …
-- [原文連結](https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html)
 
 ---
 
