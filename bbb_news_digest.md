@@ -1,5 +1,23 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-11T15:57:58.773088+00:00
+> 更新時間：2026-12-12T02:11:15.492281+00:00
+
+### 🚀 EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap
+- **題材**: `半導體先進製程` | **重要性**: `93`
+- **來源**: Digitimes (2026-12-10T23:52:47Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
+- **摘要**: Advanced packaging is taking on a growing role in the post-Moore era. Ravi Mahajan, a retired Intel Fellow known as the "father of EMIB", said advanced packaging must advance in five areas to support the continued surge in AI computing demand: interconnect sc…
+- [原文連結](https://www.digitimes.com/news/a20261210PD226/packaging-roadmap-materials-technology-demand.html)
+
+---
+
+### ⚖️ Amigo Technology moves into AI optical transceivers, targets 800G mass production by end-2026
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-11T00:55:18Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Taiwanese networking equipment maker Amigo Technology is branching out from Wi-Fi and mobile communications products into high-speed optical communications for AI data centers, with mass production of 800G optical transceiver modules slated to begin by the en…
+- [原文連結](https://www.digitimes.com/news/a20261211PD202/data-production-communications-genai-taiwan.html)
+
+---
 
 ### ⚖️ Rapidus unveils chiplet prototype with eight HBM stacks
 - **題材**: `半導體先進製程` | **重要性**: `78`
@@ -16,6 +34,24 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Siward Crystal Technology president Jung-meng Tseng said the quartz component maker plans to invest NT$200 million (US$6.1 million) in 2027 to expand optical communications capacity, targeting monthly output of 2 million units. Production of its 312.5MHz osci…
 - [原文連結](https://www.digitimes.com/news/a20261209PD238/communications-siward-2027-quartz-component.html)
+
+---
+
+### 🚀 JCET unveils five advanced packaging technology strategies for AI, HPC, HBM
+- **題材**: `半導體先進製程` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-09T01:22:30Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: As demand for AI infrastructure, high-performance computing (HPC), data centers, and high-bandwidth memory (HBM) heats up, these applications have become important growth drivers for the global semiconductor market. China's OSAT leader JCET said it is investi…
+- [原文連結](https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html)
+
+---
+
+### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-07T06:41:22Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: MicroLED market development remains constrained by costs and mass-production difficulties. With adoption in large-size TVs, smartwatches, and automotive displays delayed, the supply chain is expanding into augmented reality (AR) glasses and areas such as co-p…
+- [原文連結](https://www.digitimes.com/news/a20261207PD210/ar-shipments-market-development-large-size.html)
 
 ---
 
@@ -55,6 +91,15 @@
 
 ---
 
+### ⚠️ HBM hybrid bonding could slip to HBM5
+- **題材**: `HBM記憶體` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-11T02:05:43Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (HBM) until HBM5, prolonging the use of conventional chip-stacking technologies at Samsung Electronics and SK Hynix.
+- [原文連結](https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html)
+
+---
+
 ### ⚖️ Samsung, SK Hynix, Micron to showcase AI memory at CES 2027
 - **題材**: `HBM記憶體` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-10T10:19:05Z)
@@ -82,6 +127,15 @@
 
 ---
 
+### ⚖️ Touch Taiwan to become Tech Taiwan in 2027, spotlighting advanced packaging and SiPh
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-09T07:15:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Touch Taiwan, an event originally centered on displays, will be renamed "Tech Taiwan" starting in 2027 as AI drives demand for high-performance computing (HPC), advanced packaging, heterogeneous integration, and high-speed optical communications. The exhibiti…
+- [原文連結](https://www.digitimes.com/news/a20261208PD236/packaging-touch-taiwan-taiwan-siph-2027.html)
+
+---
+
 ### ⚖️ Intel Foundry expands EMIB, Foveros advanced packaging push
 - **題材**: `半導體先進製程` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-08T01:59:25Z)
@@ -92,9 +146,9 @@
 ---
 
 ### ⚖️ Intel begins mass-producing 9x-mask-area AI packages with HBM cleared
-- **題材**: `HBM記憶體` | **重要性**: `73`
+- **題材**: `半導體先進製程` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-07T04:02:09Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: As advanced packaging capacity at TSMC remains tight, Intel is using embedded multi-die interconnect bridge (EMIB) technology to expand its push into the AI infrastructure market. Intel Foundry said it has completed high-bandwidth memory (HBM) verification wi…
 - [原文連結](https://www.digitimes.com/news/a20261207PD217/intel-packaging-hbm-tsmc-technology.html)
 
@@ -106,33 +160,6 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: China's biggest effort to fix its shortage of AI memory has reached a milestone. According to a Morgan Stanley report, ChangXin Memory Technologies (CXMT) began mass-producing HBM3E in November, with initial yields of about 40%. For Chinese AI accelerators, h…
 - [原文連結](https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html)
-
----
-
-### 🚀 Calin targets LEO satellites, drones, CPO; leaves door open for Southeast Asia expansion
-- **題材**: `光通訊與矽光子` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-04T16:49:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Optical lens manufacturer Calin Technology (Calin) announced at an investor conference on December 3 that it expects automotive orders to enter a new growth phase between 2027 and 2028, alongside rising demand for infrared-related products. The company also p…
-- [原文連結](https://www.digitimes.com/news/a20261204PD223/calin-leo-cpo-expansion-asia.html)
-
----
-
-### 🚀 TSMC upgrades Kumamoto fab to 3nm with US$17 billion investment
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-04T05:45:30Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: TSMC is expanding its semiconductor footprint in Japan, extending its Kumamoto investment from mature-process foundry manufacturing to 3nm advanced processes. In February 2026, TSMC announced it would upgrade the process technology planned for JASM's second K…
-- [原文連結](https://www.digitimes.com/news/a20261204PD210/tsmc-kumamoto-fab-investment-3nm.html)
-
----
-
-### ⚖️ Custom AI chips could account for 57% of HBM demand by 2028, HSBC says
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-09T00:20:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Custom AI chips could account for 57% of global high-bandwidth memory (HBM) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, South Korea's Money Today reported, citing HSBC. New accelerators from Amazon and Google could give Samsung Electronic…
-- [原文連結](https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html)
 
 ---
 
@@ -151,37 +178,6 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: High costs and manufacturing challenges facing co-packaged optics (CPO) are creating an opportunity for near-packaged optics (NPO) as AI data center operators seek to reduce networking costs.
 - [原文連結](https://www.digitimes.com/news/a20261202VL230/cpo-2027-manufacturing-optics-production.html)
-
----
-
-### 🚀 Exclusive: Taiwan lens maker Calin wins CPO orders while rivals are still testing
-- **題材**: `光通訊與矽光子` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-04T02:20:50Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Calin Technology has begun mass-producing V-grooves for co-packaged optics (CPO). Chairman Liu Chia-pin revealed the Taiwanese lens maker's silicon photonics business for the first time at an investor conference on December 3, his first in two or three years.
-- [原文連結](https://www.digitimes.com/news/a20261204PD206/calin-cpo-taiwan-lens-maker-optics.html)
-
----
-
-### ⚠️ Nvidia just put a giant warning label on its own stock
-- **題材**: `AI伺服器` | **重要性**: `65`
-- **來源**: Yahoo Entertainment (2026-12-10T11:05:35Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Nvidia (NVDA) bulls may want to read the new fine print.Stifel analyst Ruben Roy has a message for investors after Nvidia dropped its delayed 10-Q late Wednesday: The company's operating story hasn't changed. The risks attached to owning its stock have."The 1…
-- [原文連結](https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html)
-
----
-
-### ⚠️ Memory pricing may be peaking, but will Apple product prices fall?
-- **題材**: `HBM記憶體` | **重要性**: `65`
-- **來源**: 9to5Mac (2026-12-09T12:16:29Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: It had previously been expected that the shortage of memory chips would extend into the next decade, but a new report says three factors mean we may be approaching the pricing peak faster than expected.
-
-
-
-It says last month saw the first fall in component pr…
-- [原文連結](https://9to5mac.com/2026/12/09/memory-pricing-may-be-peaking-but-will-apple-product-prices-fall/)
 
 ---
 
