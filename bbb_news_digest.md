@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-12T06:12:30.570713+00:00
+> 更新時間：2026-12-12T15:13:01.746080+00:00
 
 ### 🚀 EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap
 - **題材**: `半導體先進製程` | **重要性**: `93`
@@ -118,15 +118,6 @@
 
 ---
 
-### ⚖️ Touch Taiwan to become Tech Taiwan in 2027, spotlighting advanced packaging and SiPh
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-09T07:15:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Touch Taiwan, an event originally centered on displays, will be renamed "Tech Taiwan" starting in 2027 as AI drives demand for high-performance computing (HPC), advanced packaging, heterogeneous integration, and high-speed optical communications. The exhibiti…
-- [原文連結](https://www.digitimes.com/news/a20261208PD236/packaging-touch-taiwan-taiwan-siph-2027.html)
-
----
-
 ### ⚖️ Intel Foundry expands EMIB, Foveros advanced packaging push
 - **題材**: `半導體先進製程` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-08T01:59:25Z)
@@ -151,6 +142,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: China's biggest effort to fix its shortage of AI memory has reached a milestone. According to a Morgan Stanley report, ChangXin Memory Technologies (CXMT) began mass-producing HBM3E in November, with initial yields of about 40%. For Chinese AI accelerators, h…
 - [原文連結](https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html)
+
+---
+
+### ⚖️ Touch Taiwan to become Tech Taiwan in 2027, spotlighting advanced packaging and SiPh
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-09T07:15:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Touch Taiwan, an event originally centered on displays, will be renamed "Tech Taiwan" starting in 2027 as AI drives demand for high-performance computing (HPC), advanced packaging, heterogeneous integration, and high-speed optical communications. The exhibiti…
+- [原文連結](https://www.digitimes.com/news/a20261208PD236/packaging-touch-taiwan-taiwan-siph-2027.html)
 
 ---
 
