@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-12T02:11:15.492281+00:00
+> 更新時間：2026-12-12T06:12:30.570713+00:00
 
 ### 🚀 EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap
 - **題材**: `半導體先進製程` | **重要性**: `93`
@@ -43,15 +43,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: As demand for AI infrastructure, high-performance computing (HPC), data centers, and high-bandwidth memory (HBM) heats up, these applications have become important growth drivers for the global semiconductor market. China's OSAT leader JCET said it is investi…
 - [原文連結](https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html)
-
----
-
-### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
-- **題材**: `光通訊與矽光子` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-07T06:41:22Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: MicroLED market development remains constrained by costs and mass-production difficulties. With adoption in large-size TVs, smartwatches, and automotive displays delayed, the supply chain is expanding into augmented reality (AR) glasses and areas such as co-p…
-- [原文連結](https://www.digitimes.com/news/a20261207PD210/ar-shipments-market-development-large-size.html)
 
 ---
 
@@ -178,6 +169,15 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: High costs and manufacturing challenges facing co-packaged optics (CPO) are creating an opportunity for near-packaged optics (NPO) as AI data center operators seek to reduce networking costs.
 - [原文連結](https://www.digitimes.com/news/a20261202VL230/cpo-2027-manufacturing-optics-production.html)
+
+---
+
+### 🚀 Rivian’s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering
+- **題材**: `光通訊與矽光子` | **重要性**: `65`
+- **來源**: CNET (2026-12-11T01:14:12Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Rivian is going full-throttle on AI next year, prepping new hardware, revamping its in-car software and integrating new AI models and services into Rivian Assistant.
+- [原文連結](https://www.cnet.com/home/electric-vehicles/rivian-ai-assistant-openai-gpt-live-claude-starbucks/)
 
 ---
 
