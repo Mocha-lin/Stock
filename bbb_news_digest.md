@@ -1,12 +1,12 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-13T04:56:59.600816+00:00
+> 更新時間：2026-12-13T13:59:47.487064+00:00
 
-### 🚀 EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap
-- **題材**: `半導體先進製程` | **重要性**: `93`
-- **來源**: Digitimes (2026-12-10T23:52:47Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
-- **摘要**: Advanced packaging is taking on a growing role in the post-Moore era. Ravi Mahajan, a retired Intel Fellow known as the "father of EMIB", said advanced packaging must advance in five areas to support the continued surge in AI computing demand: interconnect sc…
-- [原文連結](https://www.digitimes.com/news/a20261210PD226/packaging-roadmap-materials-technology-demand.html)
+### ⚖️ Samsung, TSMC, Tesla compete for engineers in Texas
+- **題材**: `半導體先進製程` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-12T06:19:29Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The cons…
+- [原文連結](https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html)
 
 ---
 
@@ -16,24 +16,6 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Taiwanese networking equipment maker Amigo Technology is branching out from Wi-Fi and mobile communications products into high-speed optical communications for AI data centers, with mass production of 800G optical transceiver modules slated to begin by the en…
 - [原文連結](https://www.digitimes.com/news/a20261211PD202/data-production-communications-genai-taiwan.html)
-
----
-
-### ⚖️ Rapidus unveils chiplet prototype with eight HBM stacks
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-10T09:11:19Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Japan's Rapidus unveiled a chiplet prototype combining eight high-bandwidth memory (HBM) stacks and two logic chips at SEMICON Japan 2026, as the company develops advanced packaging technology alongside its planned 2nm foundry business.
-- [原文連結](https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html)
-
----
-
-### 🚀 JCET unveils five advanced packaging technology strategies for AI, HPC, HBM
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-09T01:22:30Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: As demand for AI infrastructure, high-performance computing (HPC), data centers, and high-bandwidth memory (HBM) heats up, these applications have become important growth drivers for the global semiconductor market. China's OSAT leader JCET said it is investi…
-- [原文連結](https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html)
 
 ---
 
@@ -55,24 +37,6 @@
 
 ---
 
-### 🚀 Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume
-- **題材**: `半導體先進製程` | **重要性**: `77`
-- **來源**: Tom's Hardware UK (2026-12-10T11:00:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: The foundry wants to use a digital twin in an effort to cut the time needed to bring chips to market.
-- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume)
-
----
-
-### 🚀 Hyundai’s new ADAS chip could use Samsung’s 2nm fabrication technology
-- **題材**: `半導體先進製程` | **重要性**: `75`
-- **來源**: SamMobile (2026-12-10T08:26:49Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Samsung is close to turning around its struggling foundry business. After winning a massive $16.5 billion order from Tesla to produce 2nm chips, the South Korean firm has reportedly proposed manufacturing Hyundai’s next-generation Advanced Driver Assistance S…
-- [原文連結](https://www.sammobile.com/news/hyundai-new-adas-chip-use-samsung-2nm-fabrication-technology/)
-
----
-
 ### ⚠️ HBM hybrid bonding could slip to HBM5
 - **題材**: `HBM記憶體` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-11T02:05:43Z)
@@ -82,12 +46,12 @@
 
 ---
 
-### ⚖️ Samsung, SK Hynix, Micron to showcase AI memory at CES 2027
-- **題材**: `HBM記憶體` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-10T10:19:05Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Samsung Electronics, SK Hynix, and Micron Technology are expected to showcase next-generation memory products at CES 2027 in Las Vegas, as competition for AI server memory expands beyond high-bandwidth memory (HBM) to low-power modules and higher-capacity DRA…
-- [原文連結](https://www.digitimes.com/news/a20261209VL242/samsung-sk-hynix-micron-ces-2027.html)
+### ⚖️ Rapidus unveils chiplet prototype with eight HBM stacks
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-10T09:11:19Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Japan's Rapidus unveiled a chiplet prototype combining eight high-bandwidth memory (HBM) stacks and two logic chips at SEMICON Japan 2026, as the company develops advanced packaging technology alongside its planned 2nm foundry business.
+- [原文連結](https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html)
 
 ---
 
@@ -127,6 +91,33 @@
 
 ---
 
+### 🚀 Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume
+- **題材**: `半導體先進製程` | **重要性**: `72`
+- **來源**: Tom's Hardware UK (2026-12-10T11:00:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: The foundry wants to use a digital twin in an effort to cut the time needed to bring chips to market.
+- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume)
+
+---
+
+### 🚀 Hyundai’s new ADAS chip could use Samsung’s 2nm fabrication technology
+- **題材**: `半導體先進製程` | **重要性**: `70`
+- **來源**: SamMobile (2026-12-10T08:26:49Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Samsung is close to turning around its struggling foundry business. After winning a massive $16.5 billion order from Tesla to produce 2nm chips, the South Korean firm has reportedly proposed manufacturing Hyundai’s next-generation Advanced Driver Assistance S…
+- [原文連結](https://www.sammobile.com/news/hyundai-new-adas-chip-use-samsung-2nm-fabrication-technology/)
+
+---
+
+### ⚖️ Samsung, SK Hynix, Micron to showcase AI memory at CES 2027
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-10T10:19:05Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics, SK Hynix, and Micron Technology are expected to showcase next-generation memory products at CES 2027 in Las Vegas, as competition for AI server memory expands beyond high-bandwidth memory (HBM) to low-power modules and higher-capacity DRA…
+- [原文連結](https://www.digitimes.com/news/a20261209VL242/samsung-sk-hynix-micron-ces-2027.html)
+
+---
+
 ### 🚀 Ligitek bets on silicon photonics, AI imaging, energy engineering to drive 2027 growth
 - **題材**: `光通訊與矽光子` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-10T01:02:07Z)
@@ -142,15 +133,6 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Micron Technology has advertised three high-bandwidth memory (HBM) engineering positions in Seoul, including a senior architecture role that would allow an experienced engineer to design DRAM circuits for the US chipmaker without leaving South Korea. The recr…
 - [原文連結](https://www.digitimes.com/news/a20261209VL240/micron-hbm-design-dram-sk-hynix.html)
-
----
-
-### ⚖️ Touch Taiwan to become Tech Taiwan in 2027, spotlighting advanced packaging and SiPh
-- **題材**: `半導體先進製程` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-09T07:15:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Touch Taiwan, an event originally centered on displays, will be renamed "Tech Taiwan" starting in 2027 as AI drives demand for high-performance computing (HPC), advanced packaging, heterogeneous integration, and high-speed optical communications. The exhibiti…
-- [原文連結](https://www.digitimes.com/news/a20261208PD236/packaging-touch-taiwan-taiwan-siph-2027.html)
 
 ---
 
@@ -178,6 +160,24 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Rivian is going full-throttle on AI next year, prepping new hardware, revamping its in-car software and integrating new AI models and services into Rivian Assistant.
 - [原文連結](https://www.cnet.com/home/electric-vehicles/rivian-ai-assistant-openai-gpt-live-claude-starbucks/)
+
+---
+
+### ⚖️ Custom AI chips could account for 57% of HBM demand by 2028, HSBC says
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-09T00:20:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Custom AI chips could account for 57% of global high-bandwidth memory (HBM) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, South Korea's Money Today reported, citing HSBC. New accelerators from Amazon and Google could give Samsung Electronic…
+- [原文連結](https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html)
+
+---
+
+### ⚖️ SK Hynix taps TSMC, Japanese suppliers in race for custom HBM
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-07T09:12:35Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SK Hynix is strengthening its operations in Japan and expanding research and development (R&D) in Taiwan to work more closely with materials suppliers, foundries, and chip designers as major technology companies seek high-bandwidth memory (HBM) tailored to th…
+- [原文連結](https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html)
 
 ---
 
