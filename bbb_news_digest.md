@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-12T15:13:01.746080+00:00
+> 更新時間：2026-12-13T00:54:52.583646+00:00
 
 ### 🚀 EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap
 - **題材**: `半導體先進製程` | **重要性**: `93`
@@ -46,21 +46,21 @@
 
 ---
 
+### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-07T06:41:22Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: MicroLED market development remains constrained by costs and mass-production difficulties. With adoption in large-size TVs, smartwatches, and automotive displays delayed, the supply chain is expanding into augmented reality (AR) glasses and areas such as co-p…
+- [原文連結](https://www.digitimes.com/news/a20261207PD210/ar-shipments-market-development-large-size.html)
+
+---
+
 ### 🚀 AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion
 - **題材**: `半導體先進製程` | **重要性**: `78`
 - **來源**: Digitimes (2026-12-07T01:50:55Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Amazon Web Services (AWS) stated that its preferred partners remain Taiwanese suppliers, amid capacity constraints for chip-on-wafer-on-substrate (CoWoS) advanced packaging driven by artificial intelligence (AI) demand. The response comes as industry observer…
 - [原文連結](https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html)
-
----
-
-### ⚠️ Tech Forum 2027: Laser shortages for AI optics could last until 2029
-- **題材**: `光通訊與矽光子` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-05T16:45:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027, with supply unlikely to ease significantly before 2029 as chipmakers step up efforts to secure key components for AI data centers.
-- [原文連結](https://www.digitimes.com/news/a20261202VL235/laser-optics-cpo-production-shipments-2027.html)
 
 ---
 
@@ -109,15 +109,6 @@
 
 ---
 
-### ⚖️ Micron seeks HBM designers in Seoul
-- **題材**: `HBM記憶體` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-10T00:40:50Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Micron Technology has advertised three high-bandwidth memory (HBM) engineering positions in Seoul, including a senior architecture role that would allow an experienced engineer to design DRAM circuits for the US chipmaker without leaving South Korea. The recr…
-- [原文連結](https://www.digitimes.com/news/a20261209VL240/micron-hbm-design-dram-sk-hynix.html)
-
----
-
 ### ⚖️ Intel Foundry expands EMIB, Foveros advanced packaging push
 - **題材**: `半導體先進製程` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-08T01:59:25Z)
@@ -142,6 +133,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: China's biggest effort to fix its shortage of AI memory has reached a milestone. According to a Morgan Stanley report, ChangXin Memory Technologies (CXMT) began mass-producing HBM3E in November, with initial yields of about 40%. For Chinese AI accelerators, h…
 - [原文連結](https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html)
+
+---
+
+### ⚖️ Micron seeks HBM designers in Seoul
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-10T00:40:50Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Micron Technology has advertised three high-bandwidth memory (HBM) engineering positions in Seoul, including a senior architecture role that would allow an experienced engineer to design DRAM circuits for the US chipmaker without leaving South Korea. The recr…
+- [原文連結](https://www.digitimes.com/news/a20261209VL240/micron-hbm-design-dram-sk-hynix.html)
 
 ---
 
