@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-13T00:54:52.583646+00:00
+> 更新時間：2026-12-13T04:56:59.600816+00:00
 
 ### 🚀 EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap
 - **題材**: `半導體先進製程` | **重要性**: `93`
@@ -25,15 +25,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Japan's Rapidus unveiled a chiplet prototype combining eight high-bandwidth memory (HBM) stacks and two logic chips at SEMICON Japan 2026, as the company develops advanced packaging technology alongside its planned 2nm foundry business.
 - [原文連結](https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html)
-
----
-
-### 🚀 Siward targets 1.6T optical communications with NT$200 million capacity expansion
-- **題材**: `光通訊與矽光子` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-10T03:32:34Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Siward Crystal Technology president Jung-meng Tseng said the quartz component maker plans to invest NT$200 million (US$6.1 million) in 2027 to expand optical communications capacity, targeting monthly output of 2 million units. Production of its 312.5MHz osci…
-- [原文連結](https://www.digitimes.com/news/a20261209PD238/communications-siward-2027-quartz-component.html)
 
 ---
 
@@ -100,12 +91,12 @@
 
 ---
 
-### 🚀 Ligitek bets on silicon photonics, AI imaging, energy engineering to drive 2027 growth
+### 🚀 Siward targets 1.6T optical communications with NT$200 million capacity expansion
 - **題材**: `光通訊與矽光子` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-10T01:02:07Z)
+- **來源**: Digitimes (2026-12-10T03:32:34Z)
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: LED packaging supplier Ligitek Electronics has completed a phase of its organizational and production line transformation and will focus on three major growth engines from 2027: silicon photonics-based optical communications, intelligent image recognition, an…
-- [原文連結](https://www.digitimes.com/news/a20261209PD219/ligitek-led-packaging-silicon-2027-growth.html)
+- **摘要**: Siward Crystal Technology president Jung-meng Tseng said the quartz component maker plans to invest NT$200 million (US$6.1 million) in 2027 to expand optical communications capacity, targeting monthly output of 2 million units. Production of its 312.5MHz osci…
+- [原文連結](https://www.digitimes.com/news/a20261209PD238/communications-siward-2027-quartz-component.html)
 
 ---
 
@@ -133,6 +124,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: China's biggest effort to fix its shortage of AI memory has reached a milestone. According to a Morgan Stanley report, ChangXin Memory Technologies (CXMT) began mass-producing HBM3E in November, with initial yields of about 40%. For Chinese AI accelerators, h…
 - [原文連結](https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html)
+
+---
+
+### 🚀 Ligitek bets on silicon photonics, AI imaging, energy engineering to drive 2027 growth
+- **題材**: `光通訊與矽光子` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-10T01:02:07Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: LED packaging supplier Ligitek Electronics has completed a phase of its organizational and production line transformation and will focus on three major growth engines from 2027: silicon photonics-based optical communications, intelligent image recognition, an…
+- [原文連結](https://www.digitimes.com/news/a20261209PD219/ligitek-led-packaging-silicon-2027-growth.html)
 
 ---
 
