@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-14T00:33:55.069387+00:00
+> 更新時間：2026-12-14T04:01:10.263154+00:00
 
 ### ⚖️ Samsung, TSMC, Tesla compete for engineers in Texas
 - **題材**: `半導體先進製程` | **重要性**: `78`
@@ -7,15 +7,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The cons…
 - [原文連結](https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html)
-
----
-
-### ⚖️ Amigo Technology moves into AI optical transceivers, targets 800G mass production by end-2026
-- **題材**: `光通訊與矽光子` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-11T00:55:18Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Taiwanese networking equipment maker Amigo Technology is branching out from Wi-Fi and mobile communications products into high-speed optical communications for AI data centers, with mass production of 800G optical transceiver modules slated to begin by the en…
-- [原文連結](https://www.digitimes.com/news/a20261211PD202/data-production-communications-genai-taiwan.html)
 
 ---
 
@@ -28,21 +19,12 @@
 
 ---
 
-### 🚀 AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-07T01:50:55Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Amazon Web Services (AWS) stated that its preferred partners remain Taiwanese suppliers, amid capacity constraints for chip-on-wafer-on-substrate (CoWoS) advanced packaging driven by artificial intelligence (AI) demand. The response comes as industry observer…
-- [原文連結](https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html)
-
----
-
-### ⚠️ HBM hybrid bonding could slip to HBM5
-- **題材**: `HBM記憶體` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-11T02:05:43Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (HBM) until HBM5, prolonging the use of conventional chip-stacking technologies at Samsung Electronics and SK Hynix.
-- [原文連結](https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html)
+### ⚖️ Amigo Technology moves into AI optical transceivers, targets 800G mass production by end-2026
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-11T00:55:18Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Taiwanese networking equipment maker Amigo Technology is branching out from Wi-Fi and mobile communications products into high-speed optical communications for AI data centers, with mass production of 800G optical transceiver modules slated to begin by the en…
+- [原文連結](https://www.digitimes.com/news/a20261211PD202/data-production-communications-genai-taiwan.html)
 
 ---
 
@@ -91,12 +73,12 @@
 
 ---
 
-### ⚠️ CXMT launches HBM3E at 40% yield, ahead of where Samsung, SK Hynix started
-- **題材**: `HBM記憶體` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-07T03:42:06Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: China's biggest effort to fix its shortage of AI memory has reached a milestone. According to a Morgan Stanley report, ChangXin Memory Technologies (CXMT) began mass-producing HBM3E in November, with initial yields of about 40%. For Chinese AI accelerators, h…
-- [原文連結](https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html)
+### 🚀 AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-07T01:50:55Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Amazon Web Services (AWS) stated that its preferred partners remain Taiwanese suppliers, amid capacity constraints for chip-on-wafer-on-substrate (CoWoS) advanced packaging driven by artificial intelligence (AI) demand. The response comes as industry observer…
+- [原文連結](https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html)
 
 ---
 
@@ -115,6 +97,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Samsung is close to turning around its struggling foundry business. After winning a massive $16.5 billion order from Tesla to produce 2nm chips, the South Korean firm has reportedly proposed manufacturing Hyundai’s next-generation Advanced Driver Assistance S…
 - [原文連結](https://www.sammobile.com/news/hyundai-new-adas-chip-use-samsung-2nm-fabrication-technology/)
+
+---
+
+### ⚠️ HBM hybrid bonding could slip to HBM5
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-11T02:05:43Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (HBM) until HBM5, prolonging the use of conventional chip-stacking technologies at Samsung Electronics and SK Hynix.
+- [原文連結](https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html)
 
 ---
 
@@ -154,12 +145,12 @@
 
 ---
 
-### 🚀 Rivian’s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering
-- **題材**: `光通訊與矽光子` | **重要性**: `65`
-- **來源**: CNET (2026-12-11T01:14:12Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Rivian is going full-throttle on AI next year, prepping new hardware, revamping its in-car software and integrating new AI models and services into Rivian Assistant.
-- [原文連結](https://www.cnet.com/home/electric-vehicles/rivian-ai-assistant-openai-gpt-live-claude-starbucks/)
+### ⚠️ CXMT launches HBM3E at 40% yield, ahead of where Samsung, SK Hynix started
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-07T03:42:06Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: China's biggest effort to fix its shortage of AI memory has reached a milestone. According to a Morgan Stanley report, ChangXin Memory Technologies (CXMT) began mass-producing HBM3E in November, with initial yields of about 40%. For Chinese AI accelerators, h…
+- [原文連結](https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html)
 
 ---
 
@@ -178,6 +169,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: SK Hynix is strengthening its operations in Japan and expanding research and development (R&D) in Taiwan to work more closely with materials suppliers, foundries, and chip designers as major technology companies seek high-bandwidth memory (HBM) tailored to th…
 - [原文連結](https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html)
+
+---
+
+### ⚖️ Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations
+- **題材**: `半導體先進製程` | **重要性**: `62`
+- **來源**: Tom's Hardware UK (2026-12-12T11:05:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Both TSMC and Elon Musk's TeraFab are reportedly trying to poach Samsung's Texas-based engineers amid a dearth of local talent. That intense competition could threaten Samsung's 2027 ramp of 2nm chip production.
+- [原文連結](https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp)
 
 ---
 
