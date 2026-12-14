@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-13T13:59:47.487064+00:00
+> 更新時間：2026-12-14T00:33:55.069387+00:00
 
 ### ⚖️ Samsung, TSMC, Tesla compete for engineers in Texas
 - **題材**: `半導體先進製程` | **重要性**: `78`
@@ -43,6 +43,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (HBM) until HBM5, prolonging the use of conventional chip-stacking technologies at Samsung Electronics and SK Hynix.
 - [原文連結](https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html)
+
+---
+
+### 🚀 Taiwan LED makers Epileds, AOT target optical communications and automotive growth
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-10T23:52:08Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Taiwan LED makers Epileds and AOT are reducing low-margin traditional consumer backlight operations and focusing on automotive lighting and displays, as well as niche sensing applications. The companies are also expanding into high-speed optical communication…
+- [原文連結](https://www.digitimes.com/news/a20261210PD215/epileds-taiwan-aot-communications-automotive.html)
 
 ---
 
@@ -142,15 +151,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Japan's semiconductor revival strategy is expanding beyond its existing strengths in equipment and materials, with the government and industry extending investments from foundries to advanced packaging, chiplets, 3D ICs, high-end IC substrates, and optical in…
 - [原文連結](https://www.digitimes.com/news/a20261204PD225/japan-2nm-packaging-equipment-materials-technology.html)
-
----
-
-### ⚖️ Tech Forum 2027: NPO gains traction as CPO costs remain high
-- **題材**: `光通訊與矽光子` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-06T16:45:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: High costs and manufacturing challenges facing co-packaged optics (CPO) are creating an opportunity for near-packaged optics (NPO) as AI data center operators seek to reduce networking costs.
-- [原文連結](https://www.digitimes.com/news/a20261202VL230/cpo-2027-manufacturing-optics-production.html)
 
 ---
 

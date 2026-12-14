@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-13T13:59:47.487064+00:00",
+  "generated_at": "2026-12-14T00:33:55.069387+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 72,
@@ -191,6 +191,44 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "20e913edbaf29e37",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Taiwan LED makers Epileds, AOT target optical communications and automotive growth",
+      "summary": "Taiwan LED makers Epileds and AOT are reducing low-margin traditional consumer backlight operations and focusing on automotive lighting and displays, as well as niche sensing applications. The companies are also expanding into high-speed optical communication…",
+      "original_title": "Taiwan LED makers Epileds, AOT target optical communications and automotive growth",
+      "url": "https://www.digitimes.com/news/a20261210PD215/epileds-taiwan-aot-communications-automotive.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-10T23:52:08Z",
+      "importance": 73,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "4a6010876f3eccb2",
@@ -602,44 +640,6 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "884686887a0f05f9",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Tech Forum 2027: NPO gains traction as CPO costs remain high",
-      "summary": "High costs and manufacturing challenges facing co-packaged optics (CPO) are creating an opportunity for near-packaged optics (NPO) as AI data center operators seek to reduce networking costs.",
-      "original_title": "Tech Forum 2027: NPO gains traction as CPO costs remain high",
-      "url": "https://www.digitimes.com/news/a20261202VL230/cpo-2027-manufacturing-optics-production.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-06T16:45:00Z",
-      "importance": 68,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "3cf14b6a2f77d2f7",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -900,120 +900,6 @@
       "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "8449c188ddc00f4b",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "original_title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "source": "Wired",
-      "domain": "wired.com",
-      "published_at": "2026-12-10T20:31:32Z",
-      "importance": 60,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "abf5d64107422d0a",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "U.S. stocks slide after inflation report as Nvidia falls ahead of Huang's hearing",
-      "summary": "US stocks fell on Thursday as investors weighed Nvidia's (NVDA) delayed 10-Q filing and upcoming congressional hearing while digesting the latest monthly inflation report. The Dow Jones Industrial Average (^DJI) dropped by 2%, while the S&P 500 (^GSPC) declin…",
-      "original_title": "U.S. stocks slide after inflation report as Nvidia falls ahead of Huang's hearing",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-10T16:18:19Z",
-      "importance": 60,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "fc71346ff78e83e4",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Inflation remains stubbornly high as holiday shopping season hits",
-      "summary": "New inflation data showed that prices fell in November, driven by lower oil prices, but inflation excluding the volatile food and energy sectors remained sticky. Prices declined 0.1% in November from a month earlier, matching economists' expectations and leav…",
-      "original_title": "Inflation remains stubbornly high as holiday shopping season hits",
-      "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-inflation-trend-still-looks-worrying-141115511.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-10T14:11:15Z",
-      "importance": 60,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "6e6ec22b389e5d74",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1160,44 +1046,6 @@
       "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "2aa265e1adc2312e",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of th…",
-      "original_title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge",
-      "domain": "theverge.com",
-      "published_at": "2026-12-10T21:28:16Z",
-      "importance": 58,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "d5168442ccd63889",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1274,32 +1122,32 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "958bdfe20e9b20d1",
+      "id": "8449c188ddc00f4b",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "光通訊互聯商機　台廠27檔一次看",
-      "summary": "AI資料中心加速朝高速互連架構發展，推動1.6T交換器、高速銅纜與光通訊需求急升。法人指出，台灣供應鏈共有27家業者全面布局相關商機，涵蓋交換器整機、高速板材、連接器、光收發模組、矽光子與CPO封裝檢測等領域，隨著運算規模擴大，台廠全面受惠於傳輸規格升級。",
-      "original_title": "光通訊互聯商機　台廠27檔一次看",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_97f04368-2c9b-487e-b4a2-c953be28de40",
-      "source": "Yahoo Entertainment",
-      "domain": "consent.yahoo.com",
-      "published_at": "2026-12-10T22:50:00Z",
+      "theme": "AI伺服器",
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+      "original_title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "source": "Wired",
+      "domain": "wired.com",
+      "published_at": "2026-12-10T20:31:32Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "negative",
       "timeframe": "short_term",
       "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
+        "AI",
+        "伺服器",
+        "資料中心"
       ],
       "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
       ],
       "related_models": [
         "003",
@@ -1309,22 +1157,22 @@
         "009",
         "010"
       ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "aab8c7636491edf7",
+      "id": "abf5d64107422d0a",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "總體風險",
-      "title": "Trump blames Fed's interest rate hike for sharp Wall Street sell-off",
-      "summary": "President Trump tore into the Federal Reserve for raising interest rates this week, blaming the central bank for Thursday's sharp sell-off on Wall Street.\"The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars,\" Trump …",
-      "original_title": "Trump blames Fed's interest rate hike for sharp Wall Street sell-off",
-      "url": "https://finance.yahoo.com/economy/article/trump-blames-fed-for-steep-stock-market-sell-off-calls-fed-interest-rate-policy-insane-221259420.html",
+      "title": "U.S. stocks slide after inflation report as Nvidia falls ahead of Huang's hearing",
+      "summary": "US stocks fell on Thursday as investors weighed Nvidia's (NVDA) delayed 10-Q filing and upcoming congressional hearing while digesting the latest monthly inflation report. The Dow Jones Industrial Average (^DJI) dropped by 2%, while the S&P 500 (^GSPC) declin…",
+      "original_title": "U.S. stocks slide after inflation report as Nvidia falls ahead of Huang's hearing",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
       "source": "Yahoo Entertainment",
       "domain": "finance.yahoo.com",
-      "published_at": "2026-12-10T22:12:59Z",
+      "published_at": "2026-12-10T16:18:19Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "negative",
       "timeframe": "short_term",
       "tags": [
         "總體",
@@ -1347,35 +1195,35 @@
         "009",
         "010"
       ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "bbe1e53a58cbd565",
+      "id": "fc71346ff78e83e4",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Asteroid Sleuths Identify 6,200 New Prospects in Rubin Observatory Data",
-      "summary": "Astronomers have added 6,200 objects to their list of potentially new asteroids and comets, thanks to an automated search program that sifted through millions of observations made by the Vera C. Rubin Observatory in just one month.",
-      "original_title": "Asteroid Sleuths Identify 6,200 New Prospects in Rubin Observatory Data",
-      "url": "https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data",
-      "source": "Universe Today",
-      "domain": "universetoday.com",
-      "published_at": "2026-12-10T18:26:39Z",
+      "theme": "總體風險",
+      "title": "Inflation remains stubbornly high as holiday shopping season hits",
+      "summary": "New inflation data showed that prices fell in November, driven by lower oil prices, but inflation excluding the volatile food and energy sectors remained sticky. Prices declined 0.1% in November from a month earlier, matching economists' expectations and leav…",
+      "original_title": "Inflation remains stubbornly high as holiday shopping season hits",
+      "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-inflation-trend-still-looks-worrying-141115511.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-10T14:11:15Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "negative",
       "timeframe": "short_term",
       "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
       ],
       "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
       ],
       "related_models": [
         "003",
@@ -1385,45 +1233,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "c1e021d750598986",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Tủ AI ăn điện gấp 16 lần tủ thường, Samsung chi kỷ lục 14,5 tỷ USD mua hãng làm mát Modexus",
-      "summary": "Ai từng chơi game nặng trên laptop đều quen cảnh máy nóng ran, quạt quay ầm ầm rồi khung hình tụt dần vì chip buộc phải tự giảm tốc để khỏi quá nhiệt. Lúc đó, muốn máy chạy nhanh trở lại chỉ có một cách là đẩy lượng nhiệt ấy ra ngoài càng nhanh…",
-      "original_title": "Tủ AI ăn điện gấp 16 lần tủ thường, Samsung chi kỷ lục 14,5 tỷ USD mua hãng làm mát Modexus",
-      "url": "https://tinhte.vn/thread/tu-ai-an-dien-gap-16-lan-tu-thuong-samsung-chi-ky-luc-14-5-ty-usd-mua-hang-lam-mat-modexus.4199960/",
-      "source": "Tinhte.vn",
-      "domain": "tinhte.vn",
-      "published_at": "2026-12-10T15:50:04Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "76b7829baee42b9b",
@@ -1839,6 +1649,196 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "2aa265e1adc2312e",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of th…",
+      "original_title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "published_at": "2026-12-10T21:28:16Z",
+      "importance": 53,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "958bdfe20e9b20d1",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "光通訊互聯商機　台廠27檔一次看",
+      "summary": "AI資料中心加速朝高速互連架構發展，推動1.6T交換器、高速銅纜與光通訊需求急升。法人指出，台灣供應鏈共有27家業者全面布局相關商機，涵蓋交換器整機、高速板材、連接器、光收發模組、矽光子與CPO封裝檢測等領域，隨著運算規模擴大，台廠全面受惠於傳輸規格升級。",
+      "original_title": "光通訊互聯商機　台廠27檔一次看",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_97f04368-2c9b-487e-b4a2-c953be28de40",
+      "source": "Yahoo Entertainment",
+      "domain": "consent.yahoo.com",
+      "published_at": "2026-12-10T22:50:00Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "aab8c7636491edf7",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Trump blames Fed's interest rate hike for sharp Wall Street sell-off",
+      "summary": "President Trump tore into the Federal Reserve for raising interest rates this week, blaming the central bank for Thursday's sharp sell-off on Wall Street.\"The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars,\" Trump …",
+      "original_title": "Trump blames Fed's interest rate hike for sharp Wall Street sell-off",
+      "url": "https://finance.yahoo.com/economy/article/trump-blames-fed-for-steep-stock-market-sell-off-calls-fed-interest-rate-policy-insane-221259420.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-10T22:12:59Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "bbe1e53a58cbd565",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Asteroid Sleuths Identify 6,200 New Prospects in Rubin Observatory Data",
+      "summary": "Astronomers have added 6,200 objects to their list of potentially new asteroids and comets, thanks to an automated search program that sifted through millions of observations made by the Vera C. Rubin Observatory in just one month.",
+      "original_title": "Asteroid Sleuths Identify 6,200 New Prospects in Rubin Observatory Data",
+      "url": "https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data",
+      "source": "Universe Today",
+      "domain": "universetoday.com",
+      "published_at": "2026-12-10T18:26:39Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "c1e021d750598986",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Tủ AI ăn điện gấp 16 lần tủ thường, Samsung chi kỷ lục 14,5 tỷ USD mua hãng làm mát Modexus",
+      "summary": "Ai từng chơi game nặng trên laptop đều quen cảnh máy nóng ran, quạt quay ầm ầm rồi khung hình tụt dần vì chip buộc phải tự giảm tốc để khỏi quá nhiệt. Lúc đó, muốn máy chạy nhanh trở lại chỉ có một cách là đẩy lượng nhiệt ấy ra ngoài càng nhanh…",
+      "original_title": "Tủ AI ăn điện gấp 16 lần tủ thường, Samsung chi kỷ lục 14,5 tỷ USD mua hãng làm mát Modexus",
+      "url": "https://tinhte.vn/thread/tu-ai-an-dien-gap-16-lan-tu-thuong-samsung-chi-ky-luc-14-5-ty-usd-mua-hang-lam-mat-modexus.4199960/",
+      "source": "Tinhte.vn",
+      "domain": "tinhte.vn",
+      "published_at": "2026-12-10T15:50:04Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "7c73424951e995c2",
@@ -2402,6 +2402,44 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "09c132e817e585fd",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers",
+      "summary": "If artificial intelligence and quantum computing are ever going to fulfill their immense potential, the world is going to need a load more lasers, and that means the industry can’t keep building them by hand. That’s why a startup called Beacon Photonics Inc. …",
+      "original_title": "Beacon Photonics shines with $20M in seed funding to build chip-scale lasers for AI and quantum computers",
+      "url": "https://siliconangle.com/2026/12/08/beacon-photonics-shines-with-20m-in-seed-funding-to-build-chip-scale-lasers-for-ai-and-quantum-computers/",
+      "source": "SiliconANGLE News",
+      "domain": "siliconangle.com",
+      "published_at": "2026-12-08T13:00:43Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "44e82891058c83cb",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2638,7 +2676,7 @@
       "source": "BBC News",
       "domain": "bbc.co.uk",
       "published_at": "2026-12-07T00:28:13Z",
-      "importance": 50,
+      "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -2659,45 +2697,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "44cdd40ae456b7e1",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "快意电梯：拟4.68亿元取得江木智能60%股权",
-      "summary": "36氪获悉，快意电梯公告，公司拟以自有及自筹资金4.68亿元取得江木智能60%股权并取得其控制权，标的公司是国内领先的光通信检测解决方案供应商，在CPO、NPO及高速率光模块测试设备领域具备核心技术优势。本次交易设置业绩承诺，标的公司原股东承诺标的公司在2026—2028年度累计实现净利润不低于2.1亿元，交易完成后，标的公司纳入公司合并报表范围，预计将对公司未来财务状况和经营成果产生积极影响。由于本次交易初步预计将形成约3.6亿元的商誉，最终金额以购买日（取得控制权之日）确定的合并成本及可辨认净资产公允价值为准…",
-      "original_title": "快意电梯：拟4.68亿元取得江木智能60%股权",
-      "url": "https://36kr.com/newsflashes/4100470920856833?f=rss",
-      "source": "36kr.com",
-      "domain": "36kr.com",
-      "published_at": "2026-12-06T09:27:03Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+      "reason": "屬「HBM記憶體」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     }
   ]
 }
