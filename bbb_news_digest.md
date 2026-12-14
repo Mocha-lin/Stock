@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-14T04:01:10.263154+00:00
+> 更新時間：2026-12-14T15:02:34.978396+00:00
 
 ### ⚖️ Samsung, TSMC, Tesla compete for engineers in Texas
 - **題材**: `半導體先進製程` | **重要性**: `78`
@@ -7,15 +7,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The cons…
 - [原文連結](https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html)
-
----
-
-### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
-- **題材**: `光通訊與矽光子` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-07T06:41:22Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: MicroLED market development remains constrained by costs and mass-production difficulties. With adoption in large-size TVs, smartwatches, and automotive displays delayed, the supply chain is expanding into augmented reality (AR) glasses and areas such as co-p…
-- [原文連結](https://www.digitimes.com/news/a20261207PD210/ar-shipments-market-development-large-size.html)
 
 ---
 
@@ -64,12 +55,12 @@
 
 ---
 
-### ⚖️ Intel begins mass-producing 9x-mask-area AI packages with HBM cleared
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-07T04:02:09Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: As advanced packaging capacity at TSMC remains tight, Intel is using embedded multi-die interconnect bridge (EMIB) technology to expand its push into the AI infrastructure market. Intel Foundry said it has completed high-bandwidth memory (HBM) verification wi…
-- [原文連結](https://www.digitimes.com/news/a20261207PD217/intel-packaging-hbm-tsmc-technology.html)
+### ⚠️ MicroLED shipments keep falling as supply chain pivots to AR, optical links
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-07T06:41:22Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: MicroLED market development remains constrained by costs and mass-production difficulties. With adoption in large-size TVs, smartwatches, and automotive displays delayed, the supply chain is expanding into augmented reality (AR) glasses and areas such as co-p…
+- [原文連結](https://www.digitimes.com/news/a20261207PD210/ar-shipments-market-development-large-size.html)
 
 ---
 
@@ -136,12 +127,12 @@
 
 ---
 
-### ⚖️ Japan expands semiconductor push beyond 2nm to advanced packaging and optical interconnects
+### ⚖️ Intel begins mass-producing 9x-mask-area AI packages with HBM cleared
 - **題材**: `半導體先進製程` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-07T06:41:34Z)
+- **來源**: Digitimes (2026-12-07T04:02:09Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Japan's semiconductor revival strategy is expanding beyond its existing strengths in equipment and materials, with the government and industry extending investments from foundries to advanced packaging, chiplets, 3D ICs, high-end IC substrates, and optical in…
-- [原文連結](https://www.digitimes.com/news/a20261204PD225/japan-2nm-packaging-equipment-materials-technology.html)
+- **摘要**: As advanced packaging capacity at TSMC remains tight, Intel is using embedded multi-die interconnect bridge (EMIB) technology to expand its push into the AI infrastructure market. Intel Foundry said it has completed high-bandwidth memory (HBM) verification wi…
+- [原文連結](https://www.digitimes.com/news/a20261207PD217/intel-packaging-hbm-tsmc-technology.html)
 
 ---
 
@@ -154,6 +145,15 @@
 
 ---
 
+### ⚠️ The AI infrastructure trade set for 2 key rebuttals as Lutnick heads to Congress
+- **題材**: `HBM記憶體` | **重要性**: `65`
+- **來源**: Yahoo Entertainment (2026-12-13T11:00:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: After yet another dramatic week filled with more Nvidia intrigue and scandal, a turbulent stock market, and a more hawkish Fed, investors go into their last full week before Christmas feeling just a little on edge.While Friday's positive performance for stock…
+- [原文連結](https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html)
+
+---
+
 ### ⚖️ Custom AI chips could account for 57% of HBM demand by 2028, HSBC says
 - **題材**: `HBM記憶體` | **重要性**: `63`
 - **來源**: Digitimes (2026-12-09T00:20:00Z)
@@ -163,12 +163,12 @@
 
 ---
 
-### ⚖️ SK Hynix taps TSMC, Japanese suppliers in race for custom HBM
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-07T09:12:35Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: SK Hynix is strengthening its operations in Japan and expanding research and development (R&D) in Taiwan to work more closely with materials suppliers, foundries, and chip designers as major technology companies seek high-bandwidth memory (HBM) tailored to th…
-- [原文連結](https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html)
+### ⚖️ Japan expands semiconductor push beyond 2nm to advanced packaging and optical interconnects
+- **題材**: `半導體先進製程` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-07T06:41:34Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Japan's semiconductor revival strategy is expanding beyond its existing strengths in equipment and materials, with the government and industry extending investments from foundries to advanced packaging, chiplets, 3D ICs, high-end IC substrates, and optical in…
+- [原文連結](https://www.digitimes.com/news/a20261204PD225/japan-2nm-packaging-equipment-materials-technology.html)
 
 ---
 
