@@ -1,10 +1,48 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-14T15:02:34.978396+00:00",
+  "generated_at": "2026-12-15T06:11:08.883986+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
-  "total_count": 71,
+  "total_count": 70,
   "items": [
+    {
+      "id": "bfa3c13c7db30a8d",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap",
+      "summary": "Advanced packaging is taking on a growing role in the post-Moore era. Ravi Mahajan, a retired Intel Fellow known as the \"father of EMIB\", said advanced packaging must advance in five areas to support the continued surge in AI computing demand: interconnect sc…",
+      "original_title": "EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap",
+      "url": "https://www.digitimes.com/news/a20261210PD226/packaging-roadmap-materials-technology-demand.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-10T23:52:47Z",
+      "importance": 88,
+      "impact": "positive",
+      "timeframe": "short_to_mid_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。"
+    },
     {
       "id": "ed0ef5acb0b66e69",
       "dataset": "market_news",
@@ -20,6 +58,82 @@
       "importance": 78,
       "impact": "neutral",
       "timeframe": "short_to_mid_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "ea57799cebc5a991",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "JCET unveils five advanced packaging technology strategies for AI, HPC, HBM",
+      "summary": "As demand for AI infrastructure, high-performance computing (HPC), data centers, and high-bandwidth memory (HBM) heats up, these applications have become important growth drivers for the global semiconductor market. China's OSAT leader JCET said it is investi…",
+      "original_title": "JCET unveils five advanced packaging technology strategies for AI, HPC, HBM",
+      "url": "https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-09T01:22:30Z",
+      "importance": 78,
+      "impact": "positive",
+      "timeframe": "short_to_mid_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "7bc1d42be8928b60",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Trumpf targets CPO, diamond cooling with laser tech for advanced packaging",
+      "summary": "Berthold Schmidt, chief technology officer (CTO) of German laser and high-tech equipment giant Trumpf, outlined the company's global semiconductor strategy on December 10, highlighting its latest laser applications in co-packaged optics (CPO) and synthetic di…",
+      "original_title": "Trumpf targets CPO, diamond cooling with laser tech for advanced packaging",
+      "url": "https://www.digitimes.com/news/a20261211PD224/laser-cpo-packaging-technology-cooling.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-14T01:49:51Z",
+      "importance": 73,
+      "impact": "neutral",
+      "timeframe": "short_term",
       "tags": [
         "半導體",
         "CoWoS",
@@ -196,70 +310,29 @@
       "reason": "屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
-      "id": "9bb8255930477870",
+      "id": "b6cc680cb7dc9624",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Intel Foundry expands EMIB, Foveros advanced packaging push",
-      "summary": "As AI chips move toward larger, chiplet-based architectures, Intel Foundry is expanding its advanced packaging efforts through EMIB, Foveros, and Foveros Direct, while accelerating development of glass substrates and co-packaged optics (CPO).",
-      "original_title": "Intel Foundry expands EMIB, Foveros advanced packaging push",
-      "url": "https://www.digitimes.com/news/a20261207PD225/packaging-intel-foundry-chips-intel-silicon.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-08T01:59:25Z",
-      "importance": 73,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "259db3280b94f548",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "MicroLED shipments keep falling as supply chain pivots to AR, optical links",
-      "summary": "MicroLED market development remains constrained by costs and mass-production difficulties. With adoption in large-size TVs, smartwatches, and automotive displays delayed, the supply chain is expanding into augmented reality (AR) glasses and areas such as co-p…",
-      "original_title": "MicroLED shipments keep falling as supply chain pivots to AR, optical links",
-      "url": "https://www.digitimes.com/news/a20261207PD210/ar-shipments-market-development-large-size.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-07T06:41:22Z",
-      "importance": 73,
+      "theme": "HBM記憶體",
+      "title": "With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online",
+      "summary": "Flash memory made headlines again this week, as one report suggests a 20% drop in spot prices for TLC 512Gb wafers and a larger downward trend in spot prices over the course of the month. We analyze the current state of the market, and where it might be heade…",
+      "original_title": "With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online",
+      "url": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online",
+      "source": "Tom's Hardware UK",
+      "domain": "tomshardware.com",
+      "published_at": "2026-12-11T12:00:00Z",
+      "importance": 72,
       "impact": "negative",
       "timeframe": "short_term",
       "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
+        "HBM",
+        "記憶體"
       ],
       "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
       ],
       "related_models": [
         "003",
@@ -269,45 +342,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "2195d15373b4d26d",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion",
-      "summary": "Amazon Web Services (AWS) stated that its preferred partners remain Taiwanese suppliers, amid capacity constraints for chip-on-wafer-on-substrate (CoWoS) advanced packaging driven by artificial intelligence (AI) demand. The response comes as industry observer…",
-      "original_title": "AWS still bets on TSMC, Taiwan suppliers amid CoWoS crunch, urges faster capacity expansion",
-      "url": "https://www.digitimes.com/news/a20261206PD201/aws-tsmc-amazon-cowos-taiwan.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-07T01:50:55Z",
-      "importance": 73,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+      "reason": "屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "c95d229798dc8ec4",
@@ -529,17 +564,17 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "42bf1767be39b112",
+      "id": "0498e38ab8a98ac4",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "半導體先進製程",
-      "title": "Intel begins mass-producing 9x-mask-area AI packages with HBM cleared",
-      "summary": "As advanced packaging capacity at TSMC remains tight, Intel is using embedded multi-die interconnect bridge (EMIB) technology to expand its push into the AI infrastructure market. Intel Foundry said it has completed high-bandwidth memory (HBM) verification wi…",
-      "original_title": "Intel begins mass-producing 9x-mask-area AI packages with HBM cleared",
-      "url": "https://www.digitimes.com/news/a20261207PD217/intel-packaging-hbm-tsmc-technology.html",
+      "title": "Touch Taiwan to become Tech Taiwan in 2027, spotlighting advanced packaging and SiPh",
+      "summary": "Touch Taiwan, an event originally centered on displays, will be renamed \"Tech Taiwan\" starting in 2027 as AI drives demand for high-performance computing (HPC), advanced packaging, heterogeneous integration, and high-speed optical communications. The exhibiti…",
+      "original_title": "Touch Taiwan to become Tech Taiwan in 2027, spotlighting advanced packaging and SiPh",
+      "url": "https://www.digitimes.com/news/a20261208PD236/packaging-touch-taiwan-taiwan-siph-2027.html",
       "source": "Digitimes",
       "domain": "digitimes.com",
-      "published_at": "2026-12-07T04:02:09Z",
+      "published_at": "2026-12-09T07:15:00Z",
       "importance": 68,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -567,29 +602,32 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "36cdab8ce5426586",
+      "id": "9bb8255930477870",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "CXMT launches HBM3E at 40% yield, ahead of where Samsung, SK Hynix started",
-      "summary": "China's biggest effort to fix its shortage of AI memory has reached a milestone. According to a Morgan Stanley report, ChangXin Memory Technologies (CXMT) began mass-producing HBM3E in November, with initial yields of about 40%. For Chinese AI accelerators, h…",
-      "original_title": "CXMT launches HBM3E at 40% yield, ahead of where Samsung, SK Hynix started",
-      "url": "https://www.digitimes.com/news/a20261207VL216/hbm3e-cxmt-sk-hynix-hbm-samsung.html",
+      "theme": "半導體先進製程",
+      "title": "Intel Foundry expands EMIB, Foveros advanced packaging push",
+      "summary": "As AI chips move toward larger, chiplet-based architectures, Intel Foundry is expanding its advanced packaging efforts through EMIB, Foveros, and Foveros Direct, while accelerating development of glass substrates and co-packaged optics (CPO).",
+      "original_title": "Intel Foundry expands EMIB, Foveros advanced packaging push",
+      "url": "https://www.digitimes.com/news/a20261207PD225/packaging-intel-foundry-chips-intel-silicon.html",
       "source": "Digitimes",
       "domain": "digitimes.com",
-      "published_at": "2026-12-07T03:42:06Z",
+      "published_at": "2026-12-08T01:59:25Z",
       "importance": 68,
-      "impact": "negative",
+      "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "HBM",
-        "記憶體"
+        "半導體",
+        "CoWoS",
+        "先進製程"
       ],
       "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
       ],
       "related_models": [
         "003",
@@ -599,7 +637,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "2827442310517e33",
@@ -670,44 +708,6 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "4aa73be3c938c411",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Japan expands semiconductor push beyond 2nm to advanced packaging and optical interconnects",
-      "summary": "Japan's semiconductor revival strategy is expanding beyond its existing strengths in equipment and materials, with the government and industry extending investments from foundries to advanced packaging, chiplets, 3D ICs, high-end IC substrates, and optical in…",
-      "original_title": "Japan expands semiconductor push beyond 2nm to advanced packaging and optical interconnects",
-      "url": "https://www.digitimes.com/news/a20261204PD225/japan-2nm-packaging-equipment-materials-technology.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-07T06:41:34Z",
-      "importance": 63,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "90fb27d87f711be8",
@@ -822,82 +822,6 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "a63da801f1a76158",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "I tested RTX Spark and Snapdragon X2 Elite Extreme, and each chip wins a different fight",
-      "summary": "Nvidia's AI-focused laptop chips are here.",
-      "original_title": "I tested RTX Spark and Snapdragon X2 Elite Extreme, and each chip wins a different fight",
-      "url": "https://www.makeuseof.com/i-benchmarked-rtx-spark-snapdragon-x2-elite-extreme/",
-      "source": "MakeUseOf",
-      "domain": "makeuseof.com",
-      "published_at": "2026-12-11T20:30:16Z",
-      "importance": 60,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "a072227697cf593b",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Acer Swift Spin 14 AI Review: A Practical Convertible With Compromises",
-      "summary": "As a practical convertible laptop, the Acer Swift Spin 14 AI remains affordable and competitive, though not without some downsides in performance.",
-      "original_title": "Acer Swift Spin 14 AI Review: A Practical Convertible With Compromises",
-      "url": "https://www.bgr.com/2343417/acer-swift-spin-14-ai-review/",
-      "source": "BGR",
-      "domain": "bgr.com",
-      "published_at": "2026-12-11T16:02:23Z",
-      "importance": 60,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "3cf14b6a2f77d2f7",
@@ -1049,87 +973,17 @@
       "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "31794d5742d8f567",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Samsung now has to pay more to make its own memory chips",
-      "summary": "Surging memory prices have already made phones more expensive, and they've put smartphone shipments on course for a record drop this year. Now even Samsung, the biggest memory maker, has to pay more for the parts that go into its own chips. It has agreed with…",
-      "original_title": "Samsung now has to pay more to make its own memory chips",
-      "url": "https://www.gsmarena.com/samsung_now_has_to_pay_more_to_make_its_own_memory_chips-news-75806.php",
-      "source": "GSMArena.com",
-      "domain": "gsmarena.com",
-      "published_at": "2026-12-08T00:31:02Z",
-      "importance": 60,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "1c4781f33ee9386b",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "SK Hynix taps TSMC, Japanese suppliers in race for custom HBM",
-      "summary": "SK Hynix is strengthening its operations in Japan and expanding research and development (R&D) in Taiwan to work more closely with materials suppliers, foundries, and chip designers as major technology companies seek high-bandwidth memory (HBM) tailored to th…",
-      "original_title": "SK Hynix taps TSMC, Japanese suppliers in race for custom HBM",
-      "url": "https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-07T09:12:35Z",
-      "importance": 58,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "208e15715e3c23b2",
+      "id": "f9b01f78c1af67a9",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "光通訊與矽光子",
-      "title": "layouttk 0.6.0",
+      "title": "layouttk 0.9.0",
       "summary": "Generate, inspect and verify GDSII and OASIS layouts with Python and Rust, from silicon photonics to mask test patterns",
-      "original_title": "layouttk 0.6.0",
-      "url": "https://pypi.org/project/layouttk/0.6.0/",
+      "original_title": "layouttk 0.9.0",
+      "url": "https://pypi.org/project/layouttk/0.9.0/",
       "source": "Pypi.org",
       "domain": "pypi.org",
-      "published_at": "2026-12-13T04:40:23Z",
+      "published_at": "2026-12-14T01:43:50Z",
       "importance": 55,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -1193,6 +1047,82 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "a63da801f1a76158",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "I tested RTX Spark and Snapdragon X2 Elite Extreme, and each chip wins a different fight",
+      "summary": "Nvidia's AI-focused laptop chips are here.",
+      "original_title": "I tested RTX Spark and Snapdragon X2 Elite Extreme, and each chip wins a different fight",
+      "url": "https://www.makeuseof.com/i-benchmarked-rtx-spark-snapdragon-x2-elite-extreme/",
+      "source": "MakeUseOf",
+      "domain": "makeuseof.com",
+      "published_at": "2026-12-11T20:30:16Z",
+      "importance": 55,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "a072227697cf593b",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Acer Swift Spin 14 AI Review: A Practical Convertible With Compromises",
+      "summary": "As a practical convertible laptop, the Acer Swift Spin 14 AI remains affordable and competitive, though not without some downsides in performance.",
+      "original_title": "Acer Swift Spin 14 AI Review: A Practical Convertible With Compromises",
+      "url": "https://www.bgr.com/2343417/acer-swift-spin-14-ai-review/",
+      "source": "BGR",
+      "domain": "bgr.com",
+      "published_at": "2026-12-11T16:02:23Z",
+      "importance": 55,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "8449c188ddc00f4b",
@@ -1686,6 +1616,41 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "31794d5742d8f567",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Samsung now has to pay more to make its own memory chips",
+      "summary": "Surging memory prices have already made phones more expensive, and they've put smartphone shipments on course for a record drop this year. Now even Samsung, the biggest memory maker, has to pay more for the parts that go into its own chips. It has agreed with…",
+      "original_title": "Samsung now has to pay more to make its own memory chips",
+      "url": "https://www.gsmarena.com/samsung_now_has_to_pay_more_to_make_its_own_memory_chips-news-75806.php",
+      "source": "GSMArena.com",
+      "domain": "gsmarena.com",
+      "published_at": "2026-12-08T00:31:02Z",
+      "importance": 55,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "2aa265e1adc2312e",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1698,6 +1663,44 @@
       "domain": "theverge.com",
       "published_at": "2026-12-10T21:28:16Z",
       "importance": 53,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "de6beddee8651a17",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Bears put DB Josh Blackwell on injured reserve",
+      "summary": "The Bears ruled defensive back Josh Blackwell out for Sunday's game against the Dolphins with an ankle injury and Blackwell's absence from the lineup will go beyond this weekend.",
+      "original_title": "Bears put DB Josh Blackwell on injured reserve",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-put-db-josh-blackwell-on-injured-reserve",
+      "source": "NBCSports.com",
+      "domain": "nbcsports.com",
+      "published_at": "2026-12-11T21:21:47Z",
+      "importance": 50,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -1760,6 +1763,41 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "756b36de61089425",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Posts falsely claim South Korean tech giant SK hynix cutting up to 15,000 jobs - AFP Fact Check",
+      "summary": "Posts falsely claim South Korean tech giant SK hynix cutting up to 15,000 jobs  AFP Fact Check",
+      "original_title": "Posts falsely claim South Korean tech giant SK hynix cutting up to 15,000 jobs - AFP Fact Check",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZWDl5R01pNEZQQklZSFR6VkNLMDJ2R0RacWZSaERwNmFqOFRTaXpKLXV2MHpZVl9qWHVzYjZHaWtPUmIyR3BwdXNCWnNFMjFPSFlfVGt6U2U?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDb9_ddmDCjHykSsSoyIHnmxc6sMk2vygce9exh6AKo7J89SnCyKVU2aAT28f2tx-9086VJk2_acPaNlLb89-204xOkLNac",
+      "source": "Google News",
+      "domain": "consent.google.com",
+      "published_at": "2026-12-11T05:29:56Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "958bdfe20e9b20d1",
@@ -1950,6 +1988,41 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "d2735e6941d84563",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Samsung is already planning 500-layer NAND as rivals catch up with 400-layer chips",
+      "summary": "Samsung currently produces the highest-layer NAND flash memory on the market, with its 400-layer-class V10 (10th-generation) V-NAND. While competitors such as SK Hynix and Micron are still working toward matching that technology, Samsung is already preparing …",
+      "original_title": "Samsung is already planning 500-layer NAND as rivals catch up with 400-layer chips",
+      "url": "https://www.sammobile.com/news/samsung-planning-500-layer-nand/",
+      "source": "SamMobile",
+      "domain": "sammobile.com",
+      "published_at": "2026-12-10T06:31:09Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "8ca857469e563021",
@@ -2175,6 +2248,79 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "1da1a5274d270964",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Trump reportedly emails Fed governors directly to press for lower interest rates",
+      "summary": "Federal Reserve officials are convening for their final policy meeting of the year, and Wall Street is bracing for another rate hike.The Federal Open Market Committee is widely expected to raise interest rates by 25 basis points, bringing the target range to …",
+      "original_title": "Trump reportedly emails Fed governors directly to press for lower interest rates",
+      "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-trump-pushes-for-lower-interest-rates-ahead-of-feds-final-interest-rate-decision-of-2026-122045283.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-09T12:20:45Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "1058864c8e48dfbc",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Tensordyne is making AI more efficient using logarithms",
+      "summary": "But is compute efficiency the thing that matters?",
+      "original_title": "Tensordyne is making AI more efficient using logarithms",
+      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+      "source": "Zach.be",
+      "domain": "zach.be",
+      "published_at": "2026-12-09T06:11:44Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "5586cbf4d85cfcef",
@@ -2416,120 +2562,6 @@
       "source": "36kr.com",
       "domain": "36kr.com",
       "published_at": "2026-12-08T06:07:28Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "e28a88f11c0eedef",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Josh Blackwell has MRI on injury ankle",
-      "summary": "Chicago Bears cornerback Josh Blackwell had an MRI on his injured ankle after exiting early in Week 13",
-      "original_title": "Josh Blackwell has MRI on injury ankle",
-      "url": "https://www.usatoday.com/story/sports/fantasy/player-updates/2026/12/07/josh-blackwell-has-mri-on-injury-ankle/93137055007/",
-      "source": "USA Today",
-      "domain": "usatoday.com",
-      "published_at": "2026-12-08T00:49:38Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "2d777d60eda584e9",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Wall Street's new overnight trading helped Nvidia claw back nearly $80 billion",
-      "summary": "The stock market's new night shift clocked in at 9 p.m. ET Sunday with a mess waiting: Nvidia's (NVDA) late-filing notice and congressional hearing transcript had knocked more than $120 billion off its market value after Friday's close.By 4 a.m., the night sh…",
-      "original_title": "Wall Street's new overnight trading helped Nvidia claw back nearly $80 billion",
-      "url": "https://finance.yahoo.com/markets/article/235-tradings-first-night-nvidias-overnight-traders-won-back-nearly-80-billion-125448042.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-07T12:54:48Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "3e483e85cdeae4ad",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Meet the female scientists that Nvidia named its most famous products after",
-      "summary": "Jensen Huang and his company, Nvidia, have named several of their products after notable female figures in STEM fields, such as Marie Curie.",
-      "original_title": "Meet the female scientists that Nvidia named its most famous products after",
-      "url": "https://www.businessinsider.com/female-scientists-nvidia-named-products-after-2026-12",
-      "source": "Business Insider",
-      "domain": "businessinsider.com",
-      "published_at": "2026-12-07T14:47:01Z",
       "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -2557,32 +2589,32 @@
       "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
-      "id": "69ed6bd31a003be6",
+      "id": "e28a88f11c0eedef",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "The Fed is poised to raise rates again. The bigger question is how high they'll go.",
-      "summary": "The Federal Reserve is widely expected to raise interest rates on Wednesday — the second hike this year. The central bank is caught in a delicate balancing act: Inflation has heated up more than expected this fall, even as a sharp pullback in the massive AI-l…",
-      "original_title": "The Fed is poised to raise rates again. The bigger question is how high they'll go.",
-      "url": "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-07T12:00:00Z",
+      "theme": "AI伺服器",
+      "title": "Josh Blackwell has MRI on injury ankle",
+      "summary": "Chicago Bears cornerback Josh Blackwell had an MRI on his injured ankle after exiting early in Week 13",
+      "original_title": "Josh Blackwell has MRI on injury ankle",
+      "url": "https://www.usatoday.com/story/sports/fantasy/player-updates/2026/12/07/josh-blackwell-has-mri-on-injury-ankle/93137055007/",
+      "source": "USA Today",
+      "domain": "usatoday.com",
+      "published_at": "2026-12-08T00:49:38Z",
       "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
+        "AI",
+        "伺服器",
+        "資料中心"
       ],
       "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
       ],
       "related_models": [
         "003",
@@ -2592,77 +2624,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "a09ae9cc18ac0ba5",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Making memory chips is getting pricier for Samsung itself",
-      "summary": "Due to the ongoing AI boom, memory chip prices have increased several-fold over the past couple of years. As a result, consumer electronics like computers, phones, and tablets have become costlier. Now, the cycle has reached a stage where making memory chips …",
-      "original_title": "Making memory chips is getting pricier for Samsung itself",
-      "url": "https://www.sammobile.com/news/making-memory-chips-getting-pricier-samsung-itself/",
-      "source": "SamMobile",
-      "domain": "sammobile.com",
-      "published_at": "2026-12-07T07:04:24Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "585c7080d64c832f",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-      "original_title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
-      "source": "BBC News",
-      "domain": "bbc.co.uk",
-      "published_at": "2026-12-07T00:28:13Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     }
   ]
 }
