@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-15T06:11:08.883986+00:00
+> 更新時間：2026-12-15T10:22:08.277043+00:00
 
 ### 🚀 EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap
 - **題材**: `半導體先進製程` | **重要性**: `88`
@@ -7,15 +7,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
 - **摘要**: Advanced packaging is taking on a growing role in the post-Moore era. Ravi Mahajan, a retired Intel Fellow known as the "father of EMIB", said advanced packaging must advance in five areas to support the continued surge in AI computing demand: interconnect sc…
 - [原文連結](https://www.digitimes.com/news/a20261210PD226/packaging-roadmap-materials-technology-demand.html)
-
----
-
-### ⚖️ Samsung, TSMC, Tesla compete for engineers in Texas
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-12T06:19:29Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The cons…
-- [原文連結](https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html)
 
 ---
 
@@ -34,6 +25,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Berthold Schmidt, chief technology officer (CTO) of German laser and high-tech equipment giant Trumpf, outlined the company's global semiconductor strategy on December 10, highlighting its latest laser applications in co-packaged optics (CPO) and synthetic di…
 - [原文連結](https://www.digitimes.com/news/a20261211PD224/laser-cpo-packaging-technology-cooling.html)
+
+---
+
+### ⚖️ Samsung, TSMC, Tesla compete for engineers in Texas
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-12T06:19:29Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The cons…
+- [原文連結](https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html)
 
 ---
 
@@ -73,15 +73,6 @@
 
 ---
 
-### ⚠️ With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online
-- **題材**: `HBM記憶體` | **重要性**: `72`
-- **來源**: Tom's Hardware UK (2026-12-11T12:00:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Flash memory made headlines again this week, as one report suggests a 20% drop in spot prices for TLC 512Gb wafers and a larger downward trend in spot prices over the course of the month. We analyze the current state of the market, and where it might be heade…
-- [原文連結](https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online)
-
----
-
 ### 🚀 Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume
 - **題材**: `半導體先進製程` | **重要性**: `72`
 - **來源**: Tom's Hardware UK (2026-12-10T11:00:00Z)
@@ -97,6 +88,24 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Samsung is close to turning around its struggling foundry business. After winning a massive $16.5 billion order from Tesla to produce 2nm chips, the South Korean firm has reportedly proposed manufacturing Hyundai’s next-generation Advanced Driver Assistance S…
 - [原文連結](https://www.sammobile.com/news/hyundai-new-adas-chip-use-samsung-2nm-fabrication-technology/)
+
+---
+
+### ⚖️ Samsung narrows SK Hynix's HBM lead to 9 points
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-14T08:07:26Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market to nine percentage points in the third quarter of 2026, down from 33 points a year earlier, while expanding sales of its HBM4 memory chips.
+- [原文連結](https://www.digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html)
+
+---
+
+### ⚖️ Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips
+- **題材**: `AI伺服器` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-14T07:50:13Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Tencent's Hy4-flash and Alibaba's Qwen4-35B-A3B carry the numerical fingerprint of Nvidia's export-controlled Blackwell GPUs, according to former OpenAI researcher Will DePue. That makes six Chinese AI labs whose latest open-weight models appear to have been …
+- [原文連結](https://www.digitimes.com/news/a20261214VL204/tencent-alibaba-nvidia-blackwell-chips.html)
 
 ---
 
@@ -133,15 +142,6 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Micron Technology has advertised three high-bandwidth memory (HBM) engineering positions in Seoul, including a senior architecture role that would allow an experienced engineer to design DRAM circuits for the US chipmaker without leaving South Korea. The recr…
 - [原文連結](https://www.digitimes.com/news/a20261209VL240/micron-hbm-design-dram-sk-hynix.html)
-
----
-
-### ⚖️ Touch Taiwan to become Tech Taiwan in 2027, spotlighting advanced packaging and SiPh
-- **題材**: `半導體先進製程` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-09T07:15:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Touch Taiwan, an event originally centered on displays, will be renamed "Tech Taiwan" starting in 2027 as AI drives demand for high-performance computing (HPC), advanced packaging, heterogeneous integration, and high-speed optical communications. The exhibiti…
-- [原文連結](https://www.digitimes.com/news/a20261208PD236/packaging-touch-taiwan-taiwan-siph-2027.html)
 
 ---
 
