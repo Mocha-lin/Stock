@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-15T10:22:08.277043+00:00
+> 更新時間：2026-12-15T19:55:32.502564+00:00
 
 ### 🚀 EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap
 - **題材**: `半導體先進製程` | **重要性**: `88`
@@ -7,15 +7,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
 - **摘要**: Advanced packaging is taking on a growing role in the post-Moore era. Ravi Mahajan, a retired Intel Fellow known as the "father of EMIB", said advanced packaging must advance in five areas to support the continued surge in AI computing demand: interconnect sc…
 - [原文連結](https://www.digitimes.com/news/a20261210PD226/packaging-roadmap-materials-technology-demand.html)
-
----
-
-### 🚀 JCET unveils five advanced packaging technology strategies for AI, HPC, HBM
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-09T01:22:30Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: As demand for AI infrastructure, high-performance computing (HPC), data centers, and high-bandwidth memory (HBM) heats up, these applications have become important growth drivers for the global semiconductor market. China's OSAT leader JCET said it is investi…
-- [原文連結](https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html)
 
 ---
 
@@ -91,15 +82,6 @@
 
 ---
 
-### ⚖️ Samsung narrows SK Hynix's HBM lead to 9 points
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-14T08:07:26Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market to nine percentage points in the third quarter of 2026, down from 33 points a year earlier, while expanding sales of its HBM4 memory chips.
-- [原文連結](https://www.digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html)
-
----
-
 ### ⚖️ Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips
 - **題材**: `AI伺服器` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-14T07:50:13Z)
@@ -172,12 +154,30 @@
 
 ---
 
-### ⚖️ Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations
+### ⚖️ TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM
 - **題材**: `半導體先進製程` | **重要性**: `62`
-- **來源**: Tom's Hardware UK (2026-12-12T11:05:00Z)
+- **來源**: Tom's Hardware UK (2026-12-14T15:37:18Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Both TSMC and Elon Musk's TeraFab are reportedly trying to poach Samsung's Texas-based engineers amid a dearth of local talent. That intense competition could threaten Samsung's 2027 ramp of 2nm chip production.
-- [原文連結](https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp)
+- **摘要**: Larger CoWoS packages, advanced HBM base dies, and vertically integrated memory enable unprecedented bandwidth for future AI accelerators.
+- [原文連結](https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2)
+
+---
+
+### ⚖️ DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs
+- **題材**: `AI伺服器` | **重要性**: `60`
+- **來源**: Theregister.com (2026-12-14T19:15:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Chinese model house reveals DeepSeek V4.1-Flash trained on combination of Nvidia GPUs, Huawei NPUs
+- [原文連結](https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510)
+
+---
+
+### ⚠️ Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'
+- **題材**: `總體風險` | **重要性**: `60`
+- **來源**: BBC News (2026-12-14T18:17:42Z)
+- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.
+- [原文連結](https://www.bbc.co.uk/news/articles/cwe9kepe14mdo)
 
 ---
 
