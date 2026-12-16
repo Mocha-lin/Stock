@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-16T19:18:10.865371+00:00",
+  "generated_at": "2026-12-16T21:26:27.077728+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 73,
@@ -2291,82 +2291,6 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "6bba917e7c80ca27",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Fed raises interest rates for the 2nd time this year despite pressure from Trump",
-      "summary": "The Federal Reserve raised interest rates on Wednesday for the second time this fall to arrest sticky inflation as concerns mount over broadening price pressures.  The central bank voted unanimously to raise its benchmark interest rate to the range of 4% to 4…",
-      "original_title": "Fed raises interest rates for the 2nd time this year despite pressure from Trump",
-      "url": "https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-quarter-percentage-point-projects-at-least-2-more-hikes-next-year-205600290.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-09T20:19:00Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "e97b838cb5645d9a",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Fed raises interest rates for the 2nd time this year despite pressure from Trump",
-      "summary": "The Federal Reserve raised interest rates on Wednesday for the second time this fall to arrest sticky inflation as concerns mount over broadening price pressures.  The central bank voted in a unanimous decision to raise its benchmark interest rate to the rang…",
-      "original_title": "Fed raises interest rates for the 2nd time this year despite pressure from Trump",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_98767883-1c92-4515-8aaa-1d27c63fe907",
-      "source": "Yahoo Entertainment",
-      "domain": "consent.yahoo.com",
-      "published_at": "2026-12-09T19:22:27Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "af449ba37f53d56f",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2514,6 +2438,82 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "6bba917e7c80ca27",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Fed raises interest rates for the 2nd time this year despite pressure from Trump",
+      "summary": "The Federal Reserve raised interest rates on Wednesday for the second time this fall to arrest sticky inflation as concerns mount over broadening price pressures.  The central bank voted unanimously to raise its benchmark interest rate to the range of 4% to 4…",
+      "original_title": "Fed raises interest rates for the 2nd time this year despite pressure from Trump",
+      "url": "https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-quarter-percentage-point-projects-at-least-2-more-hikes-next-year-205600290.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-09T20:19:00Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+    },
+    {
+      "id": "e97b838cb5645d9a",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Fed raises interest rates for the 2nd time this year despite pressure from Trump",
+      "summary": "The Federal Reserve raised interest rates on Wednesday for the second time this fall to arrest sticky inflation as concerns mount over broadening price pressures.  The central bank voted in a unanimous decision to raise its benchmark interest rate to the rang…",
+      "original_title": "Fed raises interest rates for the 2nd time this year despite pressure from Trump",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_98767883-1c92-4515-8aaa-1d27c63fe907",
+      "source": "Yahoo Entertainment",
+      "domain": "consent.yahoo.com",
+      "published_at": "2026-12-09T19:22:27Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "fc5d05eb814a8973",

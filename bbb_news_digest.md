@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-16T19:18:10.865371+00:00
+> 更新時間：2026-12-16T21:26:27.077728+00:00
 
 ### ⚖️ MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case
 - **題材**: `半導體先進製程` | **重要性**: `83`
