@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-16T04:08:51.790727+00:00
+> 更新時間：2026-12-16T06:10:17.896338+00:00
 
 ### 🚀 EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap
 - **題材**: `半導體先進製程` | **重要性**: `88`
@@ -73,15 +73,6 @@
 
 ---
 
-### 🚀 JCET unveils five advanced packaging technology strategies for AI, HPC, HBM
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-09T01:22:30Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: As demand for AI infrastructure, high-performance computing (HPC), data centers, and high-bandwidth memory (HBM) heats up, these applications have become important growth drivers for the global semiconductor market. China's OSAT leader JCET said it is investi…
-- [原文連結](https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html)
-
----
-
 ### 🚀 Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume
 - **題材**: `半導體先進製程` | **重要性**: `72`
 - **來源**: Tom's Hardware UK (2026-12-10T11:00:00Z)
@@ -151,6 +142,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Micron Technology has advertised three high-bandwidth memory (HBM) engineering positions in Seoul, including a senior architecture role that would allow an experienced engineer to design DRAM circuits for the US chipmaker without leaving South Korea. The recr…
 - [原文連結](https://www.digitimes.com/news/a20261209VL240/micron-hbm-design-dram-sk-hynix.html)
+
+---
+
+### ⚖️ Samsung could design and make Google’s next-generation 2nm server processor
+- **題材**: `半導體先進製程` | **重要性**: `65`
+- **來源**: SamMobile (2026-12-15T05:46:16Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Foundry, Samsung Electronics’ chip manufacturing division, could design and manufacture Google’s next-generation Axion series Arm-based server processor. If this happens, it would accelerate Samsung Foundry’s path to profitability. Google’s Axion 3-LP…
+- [原文連結](https://www.sammobile.com/news/samsung-foundry-design-make-google-axion-3-lpu-2nm-server-processor/)
 
 ---
 
