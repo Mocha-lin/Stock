@@ -1,11 +1,11 @@
 {
   "id": "6831",
   "name": "邁科",
-  "lastUpdated": "2026-12-15 11:01:57",
+  "lastUpdated": "2026-12-16 10:44:22",
   "basicInfo": {
-    "price": "205.50",
-    "change": "-1.50",
-    "changePercent": "-0.72%"
+    "price": "190.00",
+    "change": "-15.50",
+    "changePercent": "-7.54%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-15",
+        "foreign_lots": -6.737,
+        "it_lots": 0.0,
+        "dealer_lots": 0.051,
+        "sum_lots": -6.686,
+        "pct_float": -0.0009905185185185186
+      },
+      {
         "date": "2026-12-14",
         "foreign_lots": -42.35,
         "it_lots": 0.0,
@@ -389,21 +397,13 @@
         "dealer_lots": 1.9,
         "sum_lots": 3.0,
         "pct_float": 0.0004444444444444444
-      },
-      {
-        "date": "2026-11-24",
-        "foreign_lots": 1.0,
-        "it_lots": 0.0,
-        "dealer_lots": 0.0,
-        "sum_lots": 1.0,
-        "pct_float": 0.00014814814814814815
       }
     ],
     "returns_table": [
       {
         "year": 2026,
-        "return_pct": -28.214416454588186,
-        "period": "01/02~12/14"
+        "return_pct": -28.734601842598416,
+        "period": "01/02~12/15"
       },
       {
         "year": 2025,
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "6831",
       "ticker": "6831.TW",
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "c_score": 3.5212402050859066,
       "benchmark_pe": 72.76645087239672,
       "source": [
@@ -635,14 +635,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 48.69434611002604,
+          "avg_price": 48.68586349487305,
           "eps": 0.37,
           "revenue_q": null,
-          "pe_ratio": 131.60634083790822,
+          "pe_ratio": 131.58341485100823,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 1.8086128876711765,
+          "deviation": 1.808297825075363,
           "theo_price": 26.923586822786785
         }
       ],
@@ -656,28 +656,6 @@
       "stock_name": "邁科"
     },
     "kline_data": [
-      {
-        "date": "2026-06-24",
-        "symbol": "6831.TW",
-        "open": 820.0,
-        "high": 885.0,
-        "low": 800.0,
-        "close": 852.0,
-        "volume": 1742004.0,
-        "adjclose": 852.0,
-        "dividends": 0.0,
-        "splits": 0.0,
-        "MA5": 802.4,
-        "MA20": 755.9,
-        "MA60": 613.425,
-        "bb_mid": 755.9,
-        "bb_up": 844.6173038363987,
-        "bb_dn": 667.1826961636012,
-        "DIF": 40.11834624750168,
-        "DEA": 36.339525715496585,
-        "HIST": 7.557641064010184,
-        "volume_lot": 1742.004
-      },
       {
         "date": "2026-06-25",
         "symbol": "6831.TW",
@@ -3281,7 +3259,7 @@
         "high": 219.5,
         "low": 200.0,
         "close": 205.5,
-        "volume": 161810.0,
+        "volume": 288002.0,
         "adjclose": 205.5,
         "dividends": 0.0,
         "splits": 0.0,
@@ -3294,7 +3272,29 @@
         "DIF": -31.026674314725057,
         "DEA": -30.87176245555186,
         "HIST": -0.3098237183463936,
-        "volume_lot": 161.81
+        "volume_lot": 288.002
+      },
+      {
+        "date": "2026-12-16",
+        "symbol": "6831.TW",
+        "open": 200.0,
+        "high": 201.5,
+        "low": 186.0,
+        "close": 190.0,
+        "volume": 177723.0,
+        "adjclose": 190.0,
+        "dividends": 0.0,
+        "splits": 0.0,
+        "MA5": 211.6,
+        "MA20": 244.425,
+        "MA60": 353.4583333333333,
+        "bb_mid": 244.425,
+        "bb_up": 295.35659628363504,
+        "bb_dn": 193.49340371636492,
+        "DIF": -32.52593756096937,
+        "DEA": -31.202597476635365,
+        "HIST": -2.6466801686680057,
+        "volume_lot": 177.723
       }
     ]
   }
