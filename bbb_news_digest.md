@@ -1,14 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-16T11:59:08.583413+00:00
-
-### 🚀 EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap
-- **題材**: `半導體先進製程` | **重要性**: `88`
-- **來源**: Digitimes (2026-12-10T23:52:47Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
-- **摘要**: Advanced packaging is taking on a growing role in the post-Moore era. Ravi Mahajan, a retired Intel Fellow known as the "father of EMIB", said advanced packaging must advance in five areas to support the continued surge in AI computing demand: interconnect sc…
-- [原文連結](https://www.digitimes.com/news/a20261210PD226/packaging-roadmap-materials-technology-demand.html)
-
----
+> 更新時間：2026-12-16T19:18:10.865371+00:00
 
 ### ⚖️ MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case
 - **題材**: `半導體先進製程` | **重要性**: `83`
@@ -109,15 +100,6 @@
 
 ---
 
-### ⚖️ Samsung narrows SK Hynix's HBM lead to 9 points
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-14T08:07:26Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market to nine percentage points in the third quarter of 2026, down from 33 points a year earlier, while expanding sales of its HBM4 memory chips.
-- [原文連結](https://www.digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html)
-
----
-
 ### ⚖️ Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips
 - **題材**: `AI伺服器` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-14T07:50:13Z)
@@ -169,6 +151,24 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.
 - [原文連結](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts)
+
+---
+
+### ⚖️ Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March
+- **題材**: `半導體先進製程` | **重要性**: `65`
+- **來源**: GSMArena.com (2026-12-15T15:47:02Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Apple’s first order of business for 2027 is to fill out the iPhone 18 generation with the vanilla and affordable “e” models, plus launching the new Air. The three new models are expected to launch in the spring. Chinese publication Economic Daily News reports…
+- [原文連結](https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php)
+
+---
+
+### ⚖️ Hotter-than-expected inflation keeps January rate hike in play
+- **題材**: `總體風險` | **重要性**: `65`
+- **來源**: Yahoo Entertainment (2026-12-15T15:29:42Z)
+- **AI 判讀**: 屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: US wholesale prices cooled in November as a drop in fuel prices gave businesses a break. But absent energy, wholesale prices rose more than expected across manufacturing and supply chains, suggesting that inflation is persisting and keeping the Federal Reserv…
+- [原文連結](https://finance.yahoo.com/economy/policy/article/ppi-hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-152942880.html)
 
 ---
 
