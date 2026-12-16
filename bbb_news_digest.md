@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-15T19:55:32.502564+00:00
+> 更新時間：2026-12-16T04:08:51.790727+00:00
 
 ### 🚀 EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap
 - **題材**: `半導體先進製程` | **重要性**: `88`
@@ -7,6 +7,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
 - **摘要**: Advanced packaging is taking on a growing role in the post-Moore era. Ravi Mahajan, a retired Intel Fellow known as the "father of EMIB", said advanced packaging must advance in five areas to support the continued surge in AI computing demand: interconnect sc…
 - [原文連結](https://www.digitimes.com/news/a20261210PD226/packaging-roadmap-materials-technology-demand.html)
+
+---
+
+### ⚖️ TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle
+- **題材**: `半導體先進製程` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-14T22:45:14Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: As the US tightens AI chip export controls, Chinese companies are finding it harder to continue outsourcing wafer production to TSMC, while also facing restrictions on HBM and advanced packaging resources outside China. Supply chain sources said China's AI ch…
+- [原文連結](https://www.digitimes.com/news/a20261214PD229/ai-chip-capacity-tsmc-smic-huawei.html)
 
 ---
 
@@ -64,6 +73,15 @@
 
 ---
 
+### 🚀 JCET unveils five advanced packaging technology strategies for AI, HPC, HBM
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-09T01:22:30Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: As demand for AI infrastructure, high-performance computing (HPC), data centers, and high-bandwidth memory (HBM) heats up, these applications have become important growth drivers for the global semiconductor market. China's OSAT leader JCET said it is investi…
+- [原文連結](https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html)
+
+---
+
 ### 🚀 Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume
 - **題材**: `半導體先進製程` | **重要性**: `72`
 - **來源**: Tom's Hardware UK (2026-12-10T11:00:00Z)
@@ -79,6 +97,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Samsung is close to turning around its struggling foundry business. After winning a massive $16.5 billion order from Tesla to produce 2nm chips, the South Korean firm has reportedly proposed manufacturing Hyundai’s next-generation Advanced Driver Assistance S…
 - [原文連結](https://www.sammobile.com/news/hyundai-new-adas-chip-use-samsung-2nm-fabrication-technology/)
+
+---
+
+### ⚖️ Samsung narrows SK Hynix's HBM lead to 9 points
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-14T08:07:26Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market to nine percentage points in the third quarter of 2026, down from 33 points a year earlier, while expanding sales of its HBM4 memory chips.
+- [原文連結](https://www.digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html)
 
 ---
 
@@ -127,30 +154,12 @@
 
 ---
 
-### ⚖️ Intel Foundry expands EMIB, Foveros advanced packaging push
-- **題材**: `半導體先進製程` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-08T01:59:25Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: As AI chips move toward larger, chiplet-based architectures, Intel Foundry is expanding its advanced packaging efforts through EMIB, Foveros, and Foveros Direct, while accelerating development of glass substrates and co-packaged optics (CPO).
-- [原文連結](https://www.digitimes.com/news/a20261207PD225/packaging-intel-foundry-chips-intel-silicon.html)
-
----
-
 ### ⚠️ The AI infrastructure trade set for 2 key rebuttals as Lutnick heads to Congress
 - **題材**: `HBM記憶體` | **重要性**: `65`
 - **來源**: Yahoo Entertainment (2026-12-13T11:00:00Z)
 - **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: After yet another dramatic week filled with more Nvidia intrigue and scandal, a turbulent stock market, and a more hawkish Fed, investors go into their last full week before Christmas feeling just a little on edge.While Friday's positive performance for stock…
 - [原文連結](https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html)
-
----
-
-### ⚖️ Custom AI chips could account for 57% of HBM demand by 2028, HSBC says
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-09T00:20:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Custom AI chips could account for 57% of global high-bandwidth memory (HBM) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, South Korea's Money Today reported, citing HSBC. New accelerators from Amazon and Google could give Samsung Electronic…
-- [原文連結](https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html)
 
 ---
 
@@ -163,21 +172,12 @@
 
 ---
 
-### ⚖️ DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs
-- **題材**: `AI伺服器` | **重要性**: `60`
-- **來源**: Theregister.com (2026-12-14T19:15:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Chinese model house reveals DeepSeek V4.1-Flash trained on combination of Nvidia GPUs, Huawei NPUs
-- [原文連結](https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510)
-
----
-
-### ⚠️ Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'
+### ⚠️ Trump denies link between Vietnam trade deal and his company's $920 million tower
 - **題材**: `總體風險` | **重要性**: `60`
-- **來源**: BBC News (2026-12-14T18:17:42Z)
+- **來源**: Yahoo Entertainment (2026-12-14T23:21:07Z)
 - **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.
-- [原文連結](https://www.bbc.co.uk/news/articles/cwe9kepe14mdo)
+- **摘要**: The Trump administration signed agreements marking "substantial conclusion" of trade negotiations with both Vietnam and India on Monday at the G20 summit in Florida as the two trade partners rushed to lock in tariff rates ahead of potential new US duties next…
+- [原文連結](https://finance.yahoo.com/markets/article/im-not-involved-trump-denies-conflict-of-interest-in-vietnam-trade-deal-after-trump-tower-in-hanoi-gets-green-light-232107326.html)
 
 ---
 

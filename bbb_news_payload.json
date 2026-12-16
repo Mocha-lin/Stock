@@ -1,9 +1,9 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-15T19:55:32.502564+00:00",
+  "generated_at": "2026-12-16T04:08:51.790727+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
-  "total_count": 70,
+  "total_count": 71,
   "items": [
     {
       "id": "bfa3c13c7db30a8d",
@@ -42,6 +42,44 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。"
+    },
+    {
+      "id": "423db91fa0274b59",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle",
+      "summary": "As the US tightens AI chip export controls, Chinese companies are finding it harder to continue outsourcing wafer production to TSMC, while also facing restrictions on HBM and advanced packaging resources outside China. Supply chain sources said China's AI ch…",
+      "original_title": "TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle",
+      "url": "https://www.digitimes.com/news/a20261214PD229/ai-chip-capacity-tsmc-smic-huawei.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-14T22:45:14Z",
+      "importance": 78,
+      "impact": "neutral",
+      "timeframe": "short_to_mid_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "7bc1d42be8928b60",
@@ -272,6 +310,44 @@
       "reason": "屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
+      "id": "ea57799cebc5a991",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "JCET unveils five advanced packaging technology strategies for AI, HPC, HBM",
+      "summary": "As demand for AI infrastructure, high-performance computing (HPC), data centers, and high-bandwidth memory (HBM) heats up, these applications have become important growth drivers for the global semiconductor market. China's OSAT leader JCET said it is investi…",
+      "original_title": "JCET unveils five advanced packaging technology strategies for AI, HPC, HBM",
+      "url": "https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-09T01:22:30Z",
+      "importance": 73,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
       "id": "c95d229798dc8ec4",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -346,6 +422,41 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "d29f9f994be2ecad",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Samsung narrows SK Hynix's HBM lead to 9 points",
+      "summary": "Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market to nine percentage points in the third quarter of 2026, down from 33 points a year earlier, while expanding sales of its HBM4 memory chips.",
+      "original_title": "Samsung narrows SK Hynix's HBM lead to 9 points",
+      "url": "https://www.digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-14T08:07:26Z",
+      "importance": 68,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "985a81e0c2f87193",
@@ -529,44 +640,6 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "9bb8255930477870",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Intel Foundry expands EMIB, Foveros advanced packaging push",
-      "summary": "As AI chips move toward larger, chiplet-based architectures, Intel Foundry is expanding its advanced packaging efforts through EMIB, Foveros, and Foveros Direct, while accelerating development of glass substrates and co-packaged optics (CPO).",
-      "original_title": "Intel Foundry expands EMIB, Foveros advanced packaging push",
-      "url": "https://www.digitimes.com/news/a20261207PD225/packaging-intel-foundry-chips-intel-silicon.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-08T01:59:25Z",
-      "importance": 68,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "2827442310517e33",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -600,41 +673,6 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "7f247cbe456f7a43",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Custom AI chips could account for 57% of HBM demand by 2028, HSBC says",
-      "summary": "Custom AI chips could account for 57% of global high-bandwidth memory (HBM) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, South Korea's Money Today reported, citing HSBC. New accelerators from Amazon and Google could give Samsung Electronic…",
-      "original_title": "Custom AI chips could account for 57% of HBM demand by 2028, HSBC says",
-      "url": "https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-09T00:20:00Z",
-      "importance": 63,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "64d6a15168cfbbef",
@@ -673,6 +711,44 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "58acfeb0ae7c3dfe",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Trump denies link between Vietnam trade deal and his company's $920 million tower",
+      "summary": "The Trump administration signed agreements marking \"substantial conclusion\" of trade negotiations with both Vietnam and India on Monday at the G20 summit in Florida as the two trade partners rushed to lock in tariff rates ahead of potential new US duties next…",
+      "original_title": "Trump denies link between Vietnam trade deal and his company's $920 million tower",
+      "url": "https://finance.yahoo.com/markets/article/im-not-involved-trump-denies-conflict-of-interest-in-vietnam-trade-deal-after-trump-tower-in-hanoi-gets-green-light-232107326.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-14T23:21:07Z",
+      "importance": 60,
+      "impact": "negative",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "9b1a2d4eb080efc2",
@@ -1125,6 +1201,41 @@
       "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "7f247cbe456f7a43",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Custom AI chips could account for 57% of HBM demand by 2028, HSBC says",
+      "summary": "Custom AI chips could account for 57% of global high-bandwidth memory (HBM) demand in 2028, up from 31% in 2025 and a projected 47% in 2027, South Korea's Money Today reported, citing HSBC. New accelerators from Amazon and Google could give Samsung Electronic…",
+      "original_title": "Custom AI chips could account for 57% of HBM demand by 2028, HSBC says",
+      "url": "https://www.digitimes.com/news/a20261208VL222/hbm-chips-2028-demand-google.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-09T00:20:00Z",
+      "importance": 58,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "90fb27d87f711be8",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1161,6 +1272,44 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "7f6aee0c7d4cd3ec",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "閎康攜是德科技強化矽光子驗證！瞄準200Gbps單通道，串接光電量測與失效分析",
+      "summary": "AI資料中心光互連從800G朝1.6T演進，矽光子元件的傳輸特性、光學損耗與封裝耦合品質，成為產品開發的重要驗證課題。閎康（3587）宣布深化與是德科技（Keysight Technologies，NYSE：KEYS）的矽光子策略合作，導入XP1級N4372E光波元件分析儀，建置光發射器與光接收器測試系統，針對單通道最高200Gbps的應用需求，提供高頻參數......",
+      "original_title": "閎康攜是德科技強化矽光子驗證！瞄準200Gbps單通道，串接光電量測與失效分析",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_255ec7cc-3d1d-4d57-a148-dffb3635f04c",
+      "source": "Yahoo Entertainment",
+      "domain": "consent.yahoo.com",
+      "published_at": "2026-12-14T16:06:46Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "e7b18f9afa95ace6",
@@ -1234,6 +1383,82 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "f9b01f78c1af67a9",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "layouttk 0.9.0",
+      "summary": "Generate, inspect and verify GDSII and OASIS layouts with Python and Rust, from silicon photonics to mask test patterns",
+      "original_title": "layouttk 0.9.0",
+      "url": "https://pypi.org/project/layouttk/0.9.0/",
+      "source": "Pypi.org",
+      "domain": "pypi.org",
+      "published_at": "2026-12-14T01:43:50Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "208e15715e3c23b2",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "layouttk 0.6.0",
+      "summary": "Generate, inspect and verify GDSII and OASIS layouts with Python and Rust, from silicon photonics to mask test patterns",
+      "original_title": "layouttk 0.6.0",
+      "url": "https://pypi.org/project/layouttk/0.6.0/",
+      "source": "Pypi.org",
+      "domain": "pypi.org",
+      "published_at": "2026-12-13T04:40:23Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "a31d630341161e88",
@@ -1540,32 +1765,32 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "20025f9fb1e10be1",
+      "id": "2c3d5f1af0ae2933",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Trump accuses Fed of trying to 'kill' U.S. economy with rate hike",
-      "summary": "(Bloomberg) -- President Donald Trump accused the Federal Reserve of “doing everything possible to kill” the US economy after the central bank unanimously raised interest rates, ignoring his call for lower borrowing costs. Most Read from Bloomberg<ul><li>Mamd…",
-      "original_title": "Trump accuses Fed of trying to 'kill' U.S. economy with rate hike",
-      "url": "https://finance.yahoo.com/economy/policy/articles/trump-accuses-fed-trying-kill-212907362.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-09T21:29:07Z",
+      "theme": "AI伺服器",
+      "title": "When the Nobel Prize flops—a brief history of prestigious failures",
+      "summary": "The Nobel Prize is among most prestigious awards in science. But there have been some notable missteps in its 125-year history",
+      "original_title": "When the Nobel Prize flops—a brief history of prestigious failures",
+      "url": "https://www.scientificamerican.com/article/when-the-nobel-prize-flops-a-brief-history-of-prestigious-failures/",
+      "source": "Scientific American",
+      "domain": "scientificamerican.com",
+      "published_at": "2026-12-10T11:00:00Z",
       "importance": 55,
-      "impact": "positive",
+      "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
+        "AI",
+        "伺服器",
+        "資料中心"
       ],
       "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
       ],
       "related_models": [
         "003",
@@ -1575,7 +1800,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "af449ba37f53d56f",
@@ -1690,76 +1915,6 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "9cf0a2062f3943fc",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Car Prices To Tick Up As AI Data Centers Gobble Up Chips Needed By Automakers",
-      "summary": "An anonymous reader quotes a report from Ars Technica: The average cost of a new car will be $300 higher in 2027 because automakers are struggling to compete with tech companies in securing chip supplies, according to the automotive intelligence firm Mobility…",
-      "original_title": "Car Prices To Tick Up As AI Data Centers Gobble Up Chips Needed By Automakers",
-      "url": "https://tech.slashdot.org/story/26/12/08/239238/car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-by-automakers",
-      "source": "Slashdot.org",
-      "domain": "tech.slashdot.org",
-      "published_at": "2026-12-09T03:30:00Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "31794d5742d8f567",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Samsung now has to pay more to make its own memory chips",
-      "summary": "Surging memory prices have already made phones more expensive, and they've put smartphone shipments on course for a record drop this year. Now even Samsung, the biggest memory maker, has to pay more for the parts that go into its own chips. It has agreed with…",
-      "original_title": "Samsung now has to pay more to make its own memory chips",
-      "url": "https://www.gsmarena.com/samsung_now_has_to_pay_more_to_make_its_own_memory_chips-news-75806.php",
-      "source": "GSMArena.com",
-      "domain": "gsmarena.com",
-      "published_at": "2026-12-08T00:31:02Z",
-      "importance": 55,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "2aa265e1adc2312e",
@@ -2399,6 +2554,44 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "84650461dd487f28",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "三星电子、SK海力士将在CES 2027上展示最新的AI内存芯片",
+      "summary": "三星电子、SK海力士和美光科技将利用2027年1月6日至9日在拉斯维加斯举行的国际消费电子展（CES 2027）上，展示其除高带宽内存之外的更多内存产品。其中，三星电子有望展出512GB DDR5服务器模块、SOCAMM2和UFS 5.0，并可能展出HBM4E。SK海力士预计将详细介绍其为英伟达Rubin Ultra平台提供的16层48GB HBM4的后续产品，并公布定制化HBM、SOCAMM2、LPDDR6的商业化进展。（财联社）",
+      "original_title": "三星电子、SK海力士将在CES 2027上展示最新的AI内存芯片",
+      "url": "https://36kr.com/newsflashes/4104587352311555?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-09T06:02:10Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "d674d47ceebf1ce1",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2437,32 +2630,29 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "f69eec454ba33b52",
+      "id": "9cf0a2062f3943fc",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Apple’s cheapest iPhone will finally get the Dynamic Island in 2027",
-      "summary": "https://www.youtube.com/watch?v=S7p0H4IgfAU If you've been holding off on the iPhone 17e because of that notch, the wait might pay off. A leaked iPhone 18e dummy unit, shared by Sonny Dickson on December 1, shows Apple's budget phone switching to the Dynamic …",
-      "original_title": "Apple’s cheapest iPhone will finally get the Dynamic Island in 2027",
-      "url": "https://www.yankodesign.com/2026/12/08/apples-cheapest-iphone-will-finally-get-the-dynamic-island-in-2027/",
-      "source": "Yanko Design",
-      "domain": "yankodesign.com",
-      "published_at": "2026-12-08T22:30:22Z",
+      "theme": "HBM記憶體",
+      "title": "Car Prices To Tick Up As AI Data Centers Gobble Up Chips Needed By Automakers",
+      "summary": "An anonymous reader quotes a report from Ars Technica: The average cost of a new car will be $300 higher in 2027 because automakers are struggling to compete with tech companies in securing chip supplies, according to the automotive intelligence firm Mobility…",
+      "original_title": "Car Prices To Tick Up As AI Data Centers Gobble Up Chips Needed By Automakers",
+      "url": "https://tech.slashdot.org/story/26/12/08/239238/car-prices-to-tick-up-as-ai-data-centers-gobble-up-chips-needed-by-automakers",
+      "source": "Slashdot.org",
+      "domain": "tech.slashdot.org",
+      "published_at": "2026-12-09T03:30:00Z",
       "importance": 50,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
+        "HBM",
+        "記憶體"
       ],
       "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
       ],
       "related_models": [
         "003",
@@ -2472,159 +2662,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "9dfdca2b5652cb03",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Windows 11 version of open-source NVIDIA driver enters development",
-      "summary": "Sick of NVIDIA's official drivers? Ready to test out something free and open-source, without limitations? The developer behind the Linux-based nvdriver is now working on a Windows 11 version, but it's not quite ready for prime time.",
-      "original_title": "Windows 11 version of open-source NVIDIA driver enters development",
-      "url": "https://www.windowscentral.com/hardware/nvidia/nvdriver-windows-nvidia-gpus",
-      "source": "Windows Central",
-      "domain": "windowscentral.com",
-      "published_at": "2026-12-08T16:00:12Z",
-      "importance": 50,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "2a3802332ee7c5c6",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "2027年EPS上看111元！「這大廠」通吃AI機櫃＋1.6T液冷　目標價曝光",
-      "summary": "網通大廠智邦公布11月合併營收達465.99億元，月增4.3%、年增106.6%，連3月創歷史新高。法人看好受惠AI晶片需求與高速網路升級，預期1.6T交換器放量、積極卡位CPO光學技術，並切入次世代AI機櫃供電與液冷整合業務，營運動能強勁。本土投顧維持買進評等，目標價上看2000元，後市表現備受市場期待。",
-      "original_title": "2027年EPS上看111元！「這大廠」通吃AI機櫃＋1.6T液冷　目標價曝光",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8ec621f8-8263-4761-9571-7b57d96a7d31",
-      "source": "Yahoo Entertainment",
-      "domain": "consent.yahoo.com",
-      "published_at": "2026-12-08T10:35:00Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "9b1f51a74ab90c14",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Silicon photonics startup Ceres raises $65M to accelerate AI inference at light speed",
-      "summary": "Computing artificial intelligence workloads with light instead of electricity might sound like a pretty far-out concept, but not according to a startup called Ceres Compute Inc., which has just raised $65 million in funding to make it happen. The Berkeley-bas…",
-      "original_title": "Silicon photonics startup Ceres raises $65M to accelerate AI inference at light speed",
-      "url": "https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding/",
-      "source": "SiliconANGLE News",
-      "domain": "siliconangle.com",
-      "published_at": "2026-12-08T14:00:14Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "44e82891058c83cb",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "机构：GPU与ASIC加速竞逐，AI芯片液冷渗透率将逾60%",
-      "summary": "36氪获悉，根据TrendForce集邦咨询最新分析，尽管2026年末市场出现一些变化，但是考虑到云端服务供应商（CSP）等对于Agentic AI、大语言模型训练及AI推理等需求仍有一定支撑，估计2027年全球AI芯片出货量可望维持双位数成长，以GPU、ASIC两大AI阵营竞争将日趋白热化。另一方面，液冷散热自NVIDIA GB200起成为AI服务器机柜标配，2027年Vera Rubin整柜放量，Google TPU、AWS Trainium、Meta MTIA与AMD Helios等平台也陆续转向液冷，预计…",
-      "original_title": "机构：GPU与ASIC加速竞逐，AI芯片液冷渗透率将逾60%",
-      "url": "https://36kr.com/newsflashes/4103176982775561?f=rss",
-      "source": "36kr.com",
-      "domain": "36kr.com",
-      "published_at": "2026-12-08T06:07:28Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     }
   ]
 }
