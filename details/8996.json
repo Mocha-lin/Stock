@@ -1,11 +1,11 @@
 {
   "id": "8996",
   "name": "高力",
-  "lastUpdated": "2026-12-16 10:44:22",
+  "lastUpdated": "2026-12-17 01:42:59",
   "basicInfo": {
-    "price": "1050.00",
-    "change": "-50.00",
-    "changePercent": "-4.55%"
+    "price": "1135.00",
+    "change": "35.00",
+    "changePercent": "3.18%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-16",
+        "foreign_lots": -8.803,
+        "it_lots": -38.565,
+        "dealer_lots": -13.69,
+        "sum_lots": -61.05799999999999,
+        "pct_float": -0.006521388526636995
+      },
+      {
         "date": "2026-12-15",
         "foreign_lots": 383.534,
         "it_lots": -278.0,
@@ -389,14 +397,6 @@
         "dealer_lots": 12.303,
         "sum_lots": 45.53699999999999,
         "pct_float": 0.004863645539281812
-      },
-      {
-        "date": "2026-11-25",
-        "foreign_lots": 328.939,
-        "it_lots": 6.942,
-        "dealer_lots": -12.174,
-        "sum_lots": 323.70700000000005,
-        "pct_float": 0.034573997114089594
       }
     ],
     "returns_table": [
@@ -417,7 +417,7 @@
       },
       {
         "year": 2023,
-        "return_pct": 15.95686947558288,
+        "return_pct": 15.956887176576773,
         "period": "01/03~12/29"
       },
       {
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "8996",
       "ticker": "8996.TW",
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "c_score": 1.7085891135540279,
       "benchmark_pe": 134.19363310768574,
       "source": [
@@ -3231,22 +3231,22 @@
         "date": "2026-12-16",
         "symbol": "8996.TW",
         "open": 1100.0,
-        "high": 1100.0,
+        "high": 1200.0,
         "low": 990.0,
-        "close": 1050.0,
-        "volume": 1744341.0,
-        "adjclose": 1050.0,
+        "close": null,
+        "volume": 4063460.0,
+        "adjclose": null,
         "dividends": 0.0,
-        "MA5": 1164.0,
-        "MA20": 1095.8,
-        "MA60": 1364.4333333333334,
-        "bb_mid": 1095.8,
-        "bb_up": 1391.5333934475495,
-        "bb_dn": 800.0666065524504,
-        "DIF": -32.07370757369995,
-        "DEA": -38.965588203224456,
-        "HIST": 13.783761259049015,
-        "volume_lot": 1744.341
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -23.84554352959799,
+        "DEA": -37.31995539440406,
+        "HIST": 26.948823729612144,
+        "volume_lot": 4063.46
       }
     ]
   }

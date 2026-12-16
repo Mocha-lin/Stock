@@ -1,11 +1,11 @@
 {
   "id": "6732",
   "name": "昇佳電子",
-  "lastUpdated": "2026-12-16 10:44:22",
+  "lastUpdated": "2026-12-17 01:42:59",
   "basicInfo": {
-    "price": "104.00",
-    "change": "2.50",
-    "changePercent": "2.46%"
+    "price": "106.50",
+    "change": "5.00",
+    "changePercent": "4.93%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-16",
+        "foreign_lots": -1.824,
+        "it_lots": 0.0,
+        "dealer_lots": -0.008,
+        "sum_lots": -1.832,
+        "pct_float": -0.00037454561810249307
+      },
+      {
         "date": "2026-12-15",
         "foreign_lots": 6.962,
         "it_lots": 0.0,
@@ -389,14 +397,6 @@
         "dealer_lots": -0.297,
         "sum_lots": -32.306999999999995,
         "pct_float": -0.006605046552422074
-      },
-      {
-        "date": "2026-11-25",
-        "foreign_lots": -75.9,
-        "it_lots": 0.0,
-        "dealer_lots": 0.122,
-        "sum_lots": -75.778,
-        "pct_float": -0.015492531576730742
       }
     ],
     "returns_table": [
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "6732",
       "ticker": "6732.TWO",
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "c_score": 1.1484163958823006,
       "benchmark_pe": 105.07571134956567,
       "source": [
@@ -3231,22 +3231,22 @@
         "date": "2026-12-16",
         "symbol": "6732.TWO",
         "open": 103.0,
-        "high": 104.0,
+        "high": 110.0,
         "low": 100.5,
-        "close": 104.0,
-        "volume": 28265.0,
-        "adjclose": 104.0,
+        "close": null,
+        "volume": 57701.0,
+        "adjclose": null,
         "dividends": 0.0,
-        "MA5": 106.0,
-        "MA20": 109.6,
-        "MA60": 130.70833333333334,
-        "bb_mid": 109.6,
-        "bb_up": 119.00531764482804,
-        "bb_dn": 100.19468235517196,
-        "DIF": -5.366100146568684,
-        "DEA": -5.608496333013678,
-        "HIST": 0.4847923728899879,
-        "volume_lot": 28.265
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -5.3605343699269525,
+        "DEA": -5.607383177685332,
+        "HIST": 0.4936976155167585,
+        "volume_lot": 57.701
       }
     ]
   }

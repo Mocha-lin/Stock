@@ -1,11 +1,11 @@
 {
   "id": "3673",
   "name": "TPK-KY",
-  "lastUpdated": "2026-12-16 10:44:22",
+  "lastUpdated": "2026-12-17 01:42:59",
   "basicInfo": {
-    "price": "46.90",
-    "change": "-1.55",
-    "changePercent": "-3.20%"
+    "price": "50.60",
+    "change": "2.15",
+    "changePercent": "4.44%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-16",
+        "foreign_lots": -673.03,
+        "it_lots": 0.0,
+        "dealer_lots": 1273.607,
+        "sum_lots": 600.577,
+        "pct_float": 0.014768390990297146
+      },
+      {
         "date": "2026-12-15",
         "foreign_lots": 118.451,
         "it_lots": 0.0,
@@ -389,14 +397,6 @@
         "dealer_lots": 50.872,
         "sum_lots": 243.77300000000002,
         "pct_float": 0.00599446028881843
-      },
-      {
-        "date": "2026-11-25",
-        "foreign_lots": -407.868,
-        "it_lots": 0.0,
-        "dealer_lots": -61.388999999999996,
-        "sum_lots": -469.257,
-        "pct_float": -0.011539187899193388
       }
     ],
     "returns_table": [
@@ -422,7 +422,7 @@
       },
       {
         "year": 2022,
-        "return_pct": -27.900202982113377,
+        "return_pct": -27.900210157524096,
         "period": "01/03~12/30"
       }
     ],
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "3673",
       "ticker": "3673.TW",
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "c_score": 1.2143466912512673,
       "benchmark_pe": 67.90948289955779,
       "source": [
@@ -3231,22 +3231,22 @@
         "date": "2026-12-16",
         "symbol": "3673.TW",
         "open": 48.0,
-        "high": 48.45000076293945,
+        "high": 51.20000076293945,
         "low": 45.34999847412109,
-        "close": 46.75,
-        "volume": 1376042.0,
-        "adjclose": 46.75,
+        "close": null,
+        "volume": 5144750.0,
+        "adjclose": null,
         "dividends": 0.0,
-        "MA5": 49.35,
-        "MA20": 50.46749992370606,
-        "MA60": 62.389166895548506,
-        "bb_mid": 50.46749992370606,
-        "bb_up": 55.369670723536366,
-        "bb_dn": 45.56532912387575,
-        "DIF": -3.0620220019850635,
-        "DEA": -3.218955459023023,
-        "HIST": 0.3138669140759189,
-        "volume_lot": 1376.042
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -2.9547847515583143,
+        "DEA": -3.1975080089376733,
+        "HIST": 0.4854465147587179,
+        "volume_lot": 5144.75
       }
     ]
   }

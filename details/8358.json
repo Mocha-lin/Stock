@@ -1,11 +1,11 @@
 {
   "id": "8358",
   "name": "金居",
-  "lastUpdated": "2026-12-16 10:44:22",
+  "lastUpdated": "2026-12-17 01:42:59",
   "basicInfo": {
-    "price": "224.00",
-    "change": "-14.50",
-    "changePercent": "-6.08%"
+    "price": "253.50",
+    "change": "15.00",
+    "changePercent": "6.29%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-16",
+        "foreign_lots": -25.824,
+        "it_lots": 3.0,
+        "dealer_lots": 748.988,
+        "sum_lots": 726.1640000000001,
+        "pct_float": 0.028748950860690136
+      },
+      {
         "date": "2026-12-15",
         "foreign_lots": 466.991,
         "it_lots": 0.0,
@@ -389,14 +397,6 @@
         "dealer_lots": 86.375,
         "sum_lots": 637.317,
         "pct_float": 0.025231483680934964
-      },
-      {
-        "date": "2026-11-25",
-        "foreign_lots": -749.356,
-        "it_lots": -63.0,
-        "dealer_lots": 459.469,
-        "sum_lots": -352.887,
-        "pct_float": -0.013970853722267092
       }
     ],
     "returns_table": [
@@ -422,7 +422,7 @@
       },
       {
         "year": 2022,
-        "return_pct": -28.856331673117463,
+        "return_pct": -28.856334172385278,
         "period": "01/03~12/30"
       }
     ],
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "8358",
       "ticker": "8358.TWO",
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "c_score": 1.2957628577301157,
       "benchmark_pe": 78.45379999485763,
       "source": [
@@ -3231,22 +3231,22 @@
         "date": "2026-12-16",
         "symbol": "8358.TWO",
         "open": 234.0,
-        "high": 234.5,
+        "high": 255.0,
         "low": 215.0,
-        "close": 224.0,
-        "volume": 5793450.0,
-        "adjclose": 224.0,
+        "close": null,
+        "volume": 11956635.0,
+        "adjclose": null,
         "dividends": 0.0,
-        "MA5": 251.6,
-        "MA20": 275.1,
-        "MA60": 388.225,
-        "bb_mid": 275.1,
-        "bb_up": 336.1422804292295,
-        "bb_dn": 214.05771957077053,
-        "DIF": -29.74659820125493,
-        "DEA": -28.07337789580906,
-        "HIST": -3.346440610891733,
-        "volume_lot": 5793.45
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -27.55670133103717,
+        "DEA": -27.63539852176551,
+        "HIST": 0.1573943814566689,
+        "volume_lot": 11956.635
       }
     ]
   }

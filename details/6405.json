@@ -1,11 +1,11 @@
 {
   "id": "6405",
   "name": "悅城",
-  "lastUpdated": "2026-12-16 10:44:22",
+  "lastUpdated": "2026-12-17 01:42:59",
   "basicInfo": {
-    "price": "26.95",
-    "change": "-0.85",
-    "changePercent": "-3.06%"
+    "price": "28.55",
+    "change": "0.75",
+    "changePercent": "2.70%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-16",
+        "foreign_lots": 21.06,
+        "it_lots": 0.0,
+        "dealer_lots": -1.303,
+        "sum_lots": 19.756999999999998,
+        "pct_float": 0.0030025835866261392
+      },
+      {
         "date": "2026-12-15",
         "foreign_lots": -42.0,
         "it_lots": 0.0,
@@ -389,14 +397,6 @@
         "dealer_lots": -0.001,
         "sum_lots": 201.453,
         "pct_float": 0.03061595744680851
-      },
-      {
-        "date": "2026-11-25",
-        "foreign_lots": -0.868,
-        "it_lots": 1.0,
-        "dealer_lots": -1.242,
-        "sum_lots": -1.1099999999999999,
-        "pct_float": -0.000168693009118541
       }
     ],
     "returns_table": [
@@ -422,7 +422,7 @@
       },
       {
         "year": 2022,
-        "return_pct": -16.120791254171596,
+        "return_pct": -16.12078495160776,
         "period": "01/03~12/30"
       }
     ],
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "6405",
       "ticker": "6405.TW",
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "c_score": 1.0,
       "benchmark_pe": 68.19600564456462,
       "source": [
@@ -3231,22 +3231,22 @@
         "date": "2026-12-16",
         "symbol": "6405.TW",
         "open": 27.0,
-        "high": 27.0,
+        "high": 28.549999237060547,
         "low": 26.100000381469727,
-        "close": 26.950000762939453,
-        "volume": 79432.0,
-        "adjclose": 26.950000762939453,
+        "close": null,
+        "volume": 211658.0,
+        "adjclose": null,
         "dividends": 0.0,
-        "MA5": 28.55,
-        "MA20": 28.960000228881835,
-        "MA60": 35.150833193461104,
-        "bb_mid": 28.960000228881835,
-        "bb_up": 33.015071033938995,
-        "bb_dn": 24.90492942382468,
-        "DIF": -1.2835203673460178,
-        "DEA": -1.3227868136687209,
-        "HIST": 0.078532892645406,
-        "volume_lot": 79.432
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -1.1748731036890625,
+        "DEA": -1.3010573609373297,
+        "HIST": 0.2523685144965344,
+        "volume_lot": 211.658
       }
     ]
   }

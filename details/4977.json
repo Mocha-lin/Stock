@@ -1,11 +1,11 @@
 {
   "id": "4977",
   "name": "眾達-KY",
-  "lastUpdated": "2026-12-16 10:44:22",
+  "lastUpdated": "2026-12-17 01:42:59",
   "basicInfo": {
-    "price": "110.50",
-    "change": "-1.50",
-    "changePercent": "-1.34%"
+    "price": "120.00",
+    "change": "8.00",
+    "changePercent": "7.14%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-16",
+        "foreign_lots": 255.817,
+        "it_lots": 0.0,
+        "dealer_lots": 23.676,
+        "sum_lots": 279.493,
+        "pct_float": 0.030716959483370665
+      },
+      {
         "date": "2026-12-15",
         "foreign_lots": 443.938,
         "it_lots": 0.0,
@@ -389,14 +397,6 @@
         "dealer_lots": -10.309,
         "sum_lots": -495.14200000000005,
         "pct_float": -0.05441730831367912
-      },
-      {
-        "date": "2026-11-25",
-        "foreign_lots": -445.845,
-        "it_lots": 0.0,
-        "dealer_lots": -87.31,
-        "sum_lots": -533.155,
-        "pct_float": -0.058595029332958196
       }
     ],
     "returns_table": [
@@ -417,7 +417,7 @@
       },
       {
         "year": 2023,
-        "return_pct": -23.644451742219697,
+        "return_pct": -23.644445559982174,
         "period": "01/03~12/29"
       },
       {
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "4977",
       "ticker": "4977.TW",
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "c_score": 0.8165282651971671,
       "benchmark_pe": 69.91049857366696,
       "source": [
@@ -3231,22 +3231,22 @@
         "date": "2026-12-16",
         "symbol": "4977.TW",
         "open": 111.0,
-        "high": 112.0,
+        "high": 121.5,
         "low": 103.0,
-        "close": 110.0,
-        "volume": 1855907.0,
-        "adjclose": 110.0,
+        "close": null,
+        "volume": 3849931.0,
+        "adjclose": null,
         "dividends": 0.0,
-        "MA5": 118.2,
-        "MA20": 136.7,
-        "MA60": 163.35833333333332,
-        "bb_mid": 136.7,
-        "bb_up": 170.00075074228607,
-        "bb_dn": 103.39924925771392,
-        "DIF": -14.303332246306226,
-        "DEA": -12.177546982668344,
-        "HIST": -4.251570527275764,
-        "volume_lot": 1855.907
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -13.774182313862298,
+        "DEA": -12.07171699617956,
+        "HIST": -3.404930635365478,
+        "volume_lot": 3849.931
       }
     ]
   }

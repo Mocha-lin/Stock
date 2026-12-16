@@ -1,11 +1,11 @@
 {
   "id": "8027",
   "name": "鈦昇",
-  "lastUpdated": "2026-12-16 10:44:22",
+  "lastUpdated": "2026-12-17 01:42:59",
   "basicInfo": {
-    "price": "97.80",
-    "change": "-3.20",
-    "changePercent": "-3.17%"
+    "price": "105.00",
+    "change": "4.00",
+    "changePercent": "3.96%"
   },
   "status": "🟡 FLU",
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-16",
+        "foreign_lots": 64.132,
+        "it_lots": 0.0,
+        "dealer_lots": 0.133,
+        "sum_lots": 64.265,
+        "pct_float": 0.005680622857557045
+      },
+      {
         "date": "2026-12-15",
         "foreign_lots": -21.189,
         "it_lots": 0.0,
@@ -389,14 +397,6 @@
         "dealer_lots": -0.972,
         "sum_lots": -56.055,
         "pct_float": -0.004954910359921577
-      },
-      {
-        "date": "2026-11-25",
-        "foreign_lots": -106.479,
-        "it_lots": 0.0,
-        "dealer_lots": -3.741,
-        "sum_lots": -110.22,
-        "pct_float": -0.00974275657605131
       }
     ],
     "returns_table": [
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "8027",
       "ticker": "8027.TWO",
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "c_score": 4.094824243526282,
       "benchmark_pe": 106.6351568267382,
       "source": [
@@ -3231,22 +3231,22 @@
         "date": "2026-12-16",
         "symbol": "8027.TWO",
         "open": 100.0,
-        "high": 100.5,
+        "high": 106.0,
         "low": 92.3000030517578,
-        "close": 97.6999969482422,
-        "volume": 628751.0,
-        "adjclose": 97.6999969482422,
+        "close": null,
+        "volume": 1076791.0,
+        "adjclose": null,
         "dividends": 0.0,
-        "MA5": 106.13999938964844,
-        "MA20": 110.775,
-        "MA60": 152.88333333333333,
-        "bb_mid": 110.775,
-        "bb_up": 127.77333819356951,
-        "bb_dn": 93.77666180643048,
-        "DIF": -9.926219555341987,
-        "DEA": -10.229400255498424,
-        "HIST": 0.6063614003128741,
-        "volume_lot": 628.751
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -9.457782252060667,
+        "DEA": -10.13571279484216,
+        "HIST": 1.3558610855629851,
+        "volume_lot": 1076.791
       }
     ]
   }

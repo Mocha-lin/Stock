@@ -1,11 +1,11 @@
 {
   "id": "3037",
   "name": "欣興",
-  "lastUpdated": "2026-12-16 10:44:22",
+  "lastUpdated": "2026-12-17 01:42:59",
   "basicInfo": {
-    "price": "528.00",
-    "change": "-36.00",
-    "changePercent": "-6.38%"
+    "price": "597.00",
+    "change": "33.00",
+    "changePercent": "5.85%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-16",
+        "foreign_lots": 1362.345,
+        "it_lots": -1509.062,
+        "dealer_lots": 642.976,
+        "sum_lots": 496.2590000000001,
+        "pct_float": 0.003018760013813353
+      },
+      {
         "date": "2026-12-15",
         "foreign_lots": 1954.529,
         "it_lots": -1315.0,
@@ -389,14 +397,6 @@
         "dealer_lots": 440.382,
         "sum_lots": -45.067000000000064,
         "pct_float": -0.00027414406094907406
-      },
-      {
-        "date": "2026-11-25",
-        "foreign_lots": 644.132,
-        "it_lots": 546.332,
-        "dealer_lots": -758.852,
-        "sum_lots": 431.61199999999997,
-        "pct_float": 0.0026255101611900407
       }
     ],
     "returns_table": [
@@ -422,7 +422,7 @@
       },
       {
         "year": 2022,
-        "return_pct": -46.88453953075575,
+        "return_pct": -46.8845354212672,
         "period": "01/03~12/30"
       }
     ],
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "3037",
       "ticker": "3037.TW",
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "c_score": 10.018074831508686,
       "benchmark_pe": 90.95302452760117,
       "source": [
@@ -3231,22 +3231,22 @@
         "date": "2026-12-16",
         "symbol": "3037.TW",
         "open": 555.0,
-        "high": 555.0,
+        "high": 600.0,
         "low": 508.0,
-        "close": 527.0,
-        "volume": 23320021.0,
-        "adjclose": 527.0,
+        "close": null,
+        "volume": 45275141.0,
+        "adjclose": null,
         "dividends": 0.0,
-        "MA5": 594.2,
-        "MA20": 653.5,
-        "MA60": 906.1833333333332,
-        "bb_mid": 653.5,
-        "bb_up": 823.2415682736513,
-        "bb_dn": 483.7584317263487,
-        "DIF": -63.41497887235301,
-        "DEA": -57.42179258814214,
-        "HIST": -11.986372568421729,
-        "volume_lot": 23320.021
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -57.116901581568186,
+        "DEA": -56.16217712998518,
+        "HIST": -1.909448903166009,
+        "volume_lot": 45275.141
       }
     ]
   }

@@ -1,11 +1,11 @@
 {
   "id": "4770",
   "name": "上品",
-  "lastUpdated": "2026-12-16 10:44:22",
+  "lastUpdated": "2026-12-17 01:42:59",
   "basicInfo": {
-    "price": "225.00",
-    "change": "-5.00",
-    "changePercent": "-2.17%"
+    "price": "233.00",
+    "change": "3.00",
+    "changePercent": "1.30%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-16",
+        "foreign_lots": 119.227,
+        "it_lots": 0.0,
+        "dealer_lots": -2.3609999999999998,
+        "sum_lots": 116.866,
+        "pct_float": 0.01461263379013704
+      },
+      {
         "date": "2026-12-15",
         "foreign_lots": 28.099,
         "it_lots": 0.0,
@@ -389,14 +397,6 @@
         "dealer_lots": 4.4559999999999995,
         "sum_lots": -76.895,
         "pct_float": -0.009614759427828348
-      },
-      {
-        "date": "2026-11-25",
-        "foreign_lots": 84.346,
-        "it_lots": 1.0,
-        "dealer_lots": -5.51,
-        "sum_lots": 79.836,
-        "pct_float": 0.009982494748424527
       }
     ],
     "returns_table": [
@@ -417,12 +417,12 @@
       },
       {
         "year": 2023,
-        "return_pct": 3.2883352808612765,
+        "return_pct": 3.288324663772735,
         "period": "01/03~12/29"
       },
       {
         "year": 2022,
-        "return_pct": 14.670151393803765,
+        "return_pct": 14.670170966481265,
         "period": "01/03~12/30"
       }
     ],
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "4770",
       "ticker": "4770.TW",
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "c_score": 1.2099636234502071,
       "benchmark_pe": 64.51902444769667,
       "source": [
@@ -3231,22 +3231,22 @@
         "date": "2026-12-16",
         "symbol": "4770.TW",
         "open": 225.5,
-        "high": 226.0,
+        "high": 235.0,
         "low": 216.0,
-        "close": 225.0,
-        "volume": 257317.0,
-        "adjclose": 225.0,
+        "close": null,
+        "volume": 419252.0,
+        "adjclose": null,
         "dividends": 0.0,
-        "MA5": 240.3,
-        "MA20": 244.7,
-        "MA60": 268.8833333333333,
-        "bb_mid": 244.7,
-        "bb_up": 264.9987684355418,
-        "bb_dn": 224.40123156445816,
-        "DIF": -8.749363207757739,
-        "DEA": -7.313730708440694,
-        "HIST": -2.871264998634089,
-        "volume_lot": 257.317
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -7.5683880214721455,
+        "DEA": -7.077535671183576,
+        "HIST": -0.98170470057714,
+        "volume_lot": 419.252
       }
     ]
   }

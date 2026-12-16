@@ -1,11 +1,11 @@
 {
   "id": "7828",
   "name": "創新服務",
-  "lastUpdated": "2026-12-16 10:44:22",
+  "lastUpdated": "2026-12-17 01:42:59",
   "basicInfo": {
-    "price": "1150.00",
-    "change": "-20.00",
-    "changePercent": "-1.71%"
+    "price": "1230.00",
+    "change": "60.00",
+    "changePercent": "5.13%"
   },
   "status": null,
   "themes": [],
@@ -250,6 +250,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-16",
+        "foreign_lots": 23.567,
+        "it_lots": 0.0,
+        "dealer_lots": -6.206,
+        "sum_lots": 17.361,
+        "pct_float": 0.004283292912496083
+      },
+      {
         "date": "2026-12-15",
         "foreign_lots": 7.337,
         "it_lots": 0.0,
@@ -360,14 +368,6 @@
         "dealer_lots": -1.381,
         "sum_lots": 25.573999999999998,
         "pct_float": 0.0063095981190124314
-      },
-      {
-        "date": "2026-11-25",
-        "foreign_lots": -19.203,
-        "it_lots": 1.8,
-        "dealer_lots": -0.4209999999999998,
-        "sum_lots": -17.823999999999998,
-        "pct_float": -0.004397523925599342
       }
     ],
     "returns_table": [
@@ -387,7 +387,7 @@
       "dataset": "structure_c_score",
       "stock_id": "7828",
       "ticker": "7828.TWO",
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "c_score": 5.3624523563918185,
       "benchmark_pe": 82.16608632809934,
       "source": [
@@ -3031,22 +3031,22 @@
         "date": "2026-12-16",
         "symbol": "7828.TWO",
         "open": 1150.0,
-        "high": 1180.0,
+        "high": 1260.0,
         "low": 1060.0,
-        "close": 1150.0,
-        "volume": 147591.0,
-        "adjclose": 1150.0,
+        "close": null,
+        "volume": 254785.0,
+        "adjclose": null,
         "dividends": 0.0,
-        "MA5": 1213.0,
-        "MA20": 1298.0,
-        "MA60": 1467.75,
-        "bb_mid": 1298.0,
-        "bb_up": 1479.807590600612,
-        "bb_dn": 1116.192409399388,
-        "DIF": -45.9433702261565,
-        "DEA": -31.599144227137344,
-        "HIST": -28.68845199803832,
-        "volume_lot": 147.591
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -38.56080793933893,
+        "DEA": -30.122631769773832,
+        "HIST": -16.876352339130193,
+        "volume_lot": 254.785
       }
     ]
   }

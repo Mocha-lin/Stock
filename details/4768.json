@@ -1,11 +1,11 @@
 {
   "id": "4768",
   "name": "晶呈科技",
-  "lastUpdated": "2026-12-16 10:44:22",
+  "lastUpdated": "2026-12-17 01:42:59",
   "basicInfo": {
-    "price": "195.50",
-    "change": "-7.50",
-    "changePercent": "-3.69%"
+    "price": "210.50",
+    "change": "7.50",
+    "changePercent": "3.69%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-16",
+        "foreign_lots": 30.804,
+        "it_lots": 0.0,
+        "dealer_lots": 4.776,
+        "sum_lots": 35.58,
+        "pct_float": 0.0073817121090783856
+      },
+      {
         "date": "2026-12-15",
         "foreign_lots": -0.795,
         "it_lots": 0.0,
@@ -389,14 +397,6 @@
         "dealer_lots": -6.448,
         "sum_lots": 18.685,
         "pct_float": 0.003876539931369579
-      },
-      {
-        "date": "2026-11-25",
-        "foreign_lots": 16.475,
-        "it_lots": 0.0,
-        "dealer_lots": -10.765,
-        "sum_lots": 5.710000000000001,
-        "pct_float": 0.0011846423873759862
       }
     ],
     "returns_table": [
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "4768",
       "ticker": "4768.TWO",
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "c_score": 11.60894944743254,
       "benchmark_pe": 112.24505264368426,
       "source": [
@@ -3350,23 +3350,23 @@
         "date": "2026-12-16",
         "symbol": "4768.TWO",
         "open": 202.5,
-        "high": 202.5,
+        "high": 214.5,
         "low": 186.5,
-        "close": 195.5,
-        "volume": 177229.0,
-        "adjclose": 195.5,
+        "close": null,
+        "volume": 387398.0,
+        "adjclose": null,
         "dividends": 0.0,
         "splits": 0.0,
-        "MA5": 214.9,
-        "MA20": 234.5,
-        "MA60": 294.3333333333333,
-        "bb_mid": 234.5,
-        "bb_up": 275.32523729263005,
-        "bb_dn": 193.67476270736992,
-        "DIF": -18.692133178511654,
-        "DEA": -15.968678852142032,
-        "HIST": -5.446908652739243,
-        "volume_lot": 177.229
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -16.95519438126965,
+        "DEA": -15.621291092693632,
+        "HIST": -2.667806577152035,
+        "volume_lot": 387.398
       }
     ]
   }

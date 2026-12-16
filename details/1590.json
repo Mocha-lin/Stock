@@ -1,11 +1,11 @@
 {
   "id": "1590",
   "name": "亞德客-KY",
-  "lastUpdated": "2026-12-16 10:44:22",
+  "lastUpdated": "2026-12-17 01:42:59",
   "basicInfo": {
-    "price": "920.00",
-    "change": "-2.00",
-    "changePercent": "-0.22%"
+    "price": "936.00",
+    "change": "14.00",
+    "changePercent": "1.52%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-16",
+        "foreign_lots": 146.48,
+        "it_lots": -95.0,
+        "dealer_lots": 26.012,
+        "sum_lots": 77.49199999999999,
+        "pct_float": 0.0038745999999999997
+      },
+      {
         "date": "2026-12-15",
         "foreign_lots": -77.254,
         "it_lots": -6.0,
@@ -389,14 +397,6 @@
         "dealer_lots": 7.415,
         "sum_lots": -29.345,
         "pct_float": -0.0014672499999999998
-      },
-      {
-        "date": "2026-11-25",
-        "foreign_lots": 4.473,
-        "it_lots": -1.0,
-        "dealer_lots": -6.163,
-        "sum_lots": -2.6900000000000004,
-        "pct_float": -0.00013450000000000002
       }
     ],
     "returns_table": [
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "1590",
       "ticker": "1590.TW",
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "c_score": 0.9955937946928118,
       "benchmark_pe": 99.09318674574263,
       "source": [
@@ -3231,22 +3231,22 @@
         "date": "2026-12-16",
         "symbol": "1590.TW",
         "open": 922.0,
-        "high": 923.0,
+        "high": 946.0,
         "low": 898.0,
-        "close": 920.0,
-        "volume": 193624.0,
-        "adjclose": 920.0,
+        "close": null,
+        "volume": 684455.0,
+        "adjclose": null,
         "dividends": 0.0,
-        "MA5": 941.0,
-        "MA20": 971.75,
-        "MA60": 1081.0833333333333,
-        "bb_mid": 971.75,
-        "bb_up": 1036.3932517746468,
-        "bb_dn": 907.1067482253532,
-        "DIF": -35.15587930291133,
-        "DEA": -34.35905168591043,
-        "HIST": -1.593655234001801,
-        "volume_lot": 193.624
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -34.12939827227865,
+        "DEA": -34.15375547978389,
+        "HIST": 0.0487144150104796,
+        "volume_lot": 684.455
       }
     ]
   }

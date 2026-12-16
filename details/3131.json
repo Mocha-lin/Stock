@@ -1,11 +1,11 @@
 {
   "id": "3131",
   "name": "弘塑",
-  "lastUpdated": "2026-12-16 10:44:22",
+  "lastUpdated": "2026-12-17 01:42:59",
   "basicInfo": {
-    "price": "1110.00",
-    "change": "-60.00",
-    "changePercent": "-5.13%"
+    "price": "1200.00",
+    "change": "30.00",
+    "changePercent": "2.56%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-16",
+        "foreign_lots": 120.063,
+        "it_lots": -61.0,
+        "dealer_lots": 0.6120000000000001,
+        "sum_lots": 59.675000000000004,
+        "pct_float": 0.019621156324802064
+      },
+      {
         "date": "2026-12-15",
         "foreign_lots": 50.572,
         "it_lots": -27.0,
@@ -389,14 +397,6 @@
         "dealer_lots": 6.262,
         "sum_lots": -15.216999999999999,
         "pct_float": -0.00500335376279033
-      },
-      {
-        "date": "2026-11-25",
-        "foreign_lots": 92.636,
-        "it_lots": 6.0,
-        "dealer_lots": 8.056000000000001,
-        "sum_lots": 106.692,
-        "pct_float": 0.03508035878685851
       }
     ],
     "returns_table": [
@@ -412,17 +412,17 @@
       },
       {
         "year": 2024,
-        "return_pct": 163.86597457467548,
+        "return_pct": 163.86599699085244,
         "period": "01/02~12/31"
       },
       {
         "year": 2023,
-        "return_pct": 168.86035822115412,
+        "return_pct": 168.8603294521834,
         "period": "01/03~12/29"
       },
       {
         "year": 2022,
-        "return_pct": -34.24188391533755,
+        "return_pct": -34.241872917579116,
         "period": "01/03~12/30"
       }
     ],
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "3131",
       "ticker": "3131.TWO",
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "c_score": 1.623542645678475,
       "benchmark_pe": 88.61310271853011,
       "source": [
@@ -3233,20 +3233,20 @@
         "open": 1170.0,
         "high": 1210.0,
         "low": 1060.0,
-        "close": 1100.0,
-        "volume": 163140.0,
-        "adjclose": 1100.0,
+        "close": null,
+        "volume": 879083.0,
+        "adjclose": null,
         "dividends": 0.0,
-        "MA5": 1261.0,
-        "MA20": 1445.0,
-        "MA60": 1869.0,
-        "bb_mid": 1445.0,
-        "bb_up": 1774.2719240992135,
-        "bb_dn": 1115.7280759007865,
-        "DIF": -138.90165362892685,
-        "DEA": -112.0942198806482,
-        "HIST": -53.61486749655728,
-        "volume_lot": 163.14
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -122.96164331645492,
+        "DEA": -108.90621781815382,
+        "HIST": -28.11085099660218,
+        "volume_lot": 879.083
       }
     ]
   }
