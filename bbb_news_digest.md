@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-16T06:10:17.896338+00:00
+> 更新時間：2026-12-16T11:59:08.583413+00:00
 
 ### 🚀 EMIB pioneer outlines five advanced packaging breakthroughs, urges 15-year roadmap
 - **題材**: `半導體先進製程` | **重要性**: `88`
@@ -7,6 +7,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
 - **摘要**: Advanced packaging is taking on a growing role in the post-Moore era. Ravi Mahajan, a retired Intel Fellow known as the "father of EMIB", said advanced packaging must advance in five areas to support the continued surge in AI computing demand: interconnect sc…
 - [原文連結](https://www.digitimes.com/news/a20261210PD226/packaging-roadmap-materials-technology-demand.html)
+
+---
+
+### ⚖️ MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case
+- **題材**: `半導體先進製程` | **重要性**: `83`
+- **來源**: Digitimes (2026-12-15T07:20:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: According to recent semiconductor supply chain information and MediaTek's discussions with institutional investors around its latest earnings call, Google's tensor processing unit (TPU) v9 appears on track to enter mass production in the first quarter of 2028.
+- [原文連結](https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html)
 
 ---
 
@@ -20,9 +29,9 @@
 ---
 
 ### ⚖️ Trumpf targets CPO, diamond cooling with laser tech for advanced packaging
-- **題材**: `半導體先進製程` | **重要性**: `73`
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-14T01:49:51Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Berthold Schmidt, chief technology officer (CTO) of German laser and high-tech equipment giant Trumpf, outlined the company's global semiconductor strategy on December 10, highlighting its latest laser applications in co-packaged optics (CPO) and synthetic di…
 - [原文連結](https://www.digitimes.com/news/a20261211PD224/laser-cpo-packaging-technology-cooling.html)
 
@@ -91,6 +100,15 @@
 
 ---
 
+### ⚖️ Ma-tek expands silicon photonics testing with Keysight's 200Gbps platform
+- **題材**: `光通訊與矽光子` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-15T07:30:00Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Ma-tek is expanding its cooperation with Keysight Technologies to build a turnkey optical transmitter and receiver testing system for silicon photonics and co-packaged optics (CPO). The platform uses Keysight's XP1-class N4372E optical component analyzer and …
+- [原文連結](https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html)
+
+---
+
 ### ⚖️ Samsung narrows SK Hynix's HBM lead to 9 points
 - **題材**: `HBM記憶體` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-14T08:07:26Z)
@@ -145,39 +163,21 @@
 
 ---
 
+### ⚖️ Samsung reportedly fast-tracks 48GB HBM4E to March 2027
+- **題材**: `HBM記憶體` | **重要性**: `67`
+- **來源**: Tom's Hardware UK (2026-12-15T11:35:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.
+- [原文連結](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts)
+
+---
+
 ### ⚖️ Samsung could design and make Google’s next-generation 2nm server processor
 - **題材**: `半導體先進製程` | **重要性**: `65`
 - **來源**: SamMobile (2026-12-15T05:46:16Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung Foundry, Samsung Electronics’ chip manufacturing division, could design and manufacture Google’s next-generation Axion series Arm-based server processor. If this happens, it would accelerate Samsung Foundry’s path to profitability. Google’s Axion 3-LP…
 - [原文連結](https://www.sammobile.com/news/samsung-foundry-design-make-google-axion-3-lpu-2nm-server-processor/)
-
----
-
-### ⚠️ The AI infrastructure trade set for 2 key rebuttals as Lutnick heads to Congress
-- **題材**: `HBM記憶體` | **重要性**: `65`
-- **來源**: Yahoo Entertainment (2026-12-13T11:00:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: After yet another dramatic week filled with more Nvidia intrigue and scandal, a turbulent stock market, and a more hawkish Fed, investors go into their last full week before Christmas feeling just a little on edge.While Friday's positive performance for stock…
-- [原文連結](https://finance.yahoo.com/markets/article/the-ai-infrastructure-trade-set-for-2-key-rebuttals-as-lutnick-heads-for-congress-what-to-watch-this-week-110000359.html)
-
----
-
-### ⚖️ TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM
-- **題材**: `半導體先進製程` | **重要性**: `62`
-- **來源**: Tom's Hardware UK (2026-12-14T15:37:18Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Larger CoWoS packages, advanced HBM base dies, and vertically integrated memory enable unprecedented bandwidth for future AI accelerators.
-- [原文連結](https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2)
-
----
-
-### ⚠️ Trump denies link between Vietnam trade deal and his company's $920 million tower
-- **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Yahoo Entertainment (2026-12-14T23:21:07Z)
-- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: The Trump administration signed agreements marking "substantial conclusion" of trade negotiations with both Vietnam and India on Monday at the G20 summit in Florida as the two trade partners rushed to lock in tariff rates ahead of potential new US duties next…
-- [原文連結](https://finance.yahoo.com/markets/article/im-not-involved-trump-denies-conflict-of-interest-in-vietnam-trade-deal-after-trump-tower-in-hanoi-gets-green-light-232107326.html)
 
 ---
 
