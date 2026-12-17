@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-17T06:46:44.538098+00:00
+> 更新時間：2026-12-17T15:38:33.351519+00:00
 
 ### ⚖️ MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case
 - **題材**: `半導體先進製程` | **重要性**: `83`
@@ -16,15 +16,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: As the US tightens AI chip export controls, Chinese companies are finding it harder to continue outsourcing wafer production to TSMC, while also facing restrictions on HBM and advanced packaging resources outside China. Supply chain sources said China's AI ch…
 - [原文連結](https://www.digitimes.com/news/a20261214PD229/ai-chip-capacity-tsmc-smic-huawei.html)
-
----
-
-### ⚖️ Samsung, TSMC, Tesla compete for engineers in Texas
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-12T06:19:29Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The cons…
-- [原文連結](https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html)
 
 ---
 
@@ -46,66 +37,12 @@
 
 ---
 
-### ⚖️ Rapidus unveils chiplet prototype with eight HBM stacks
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-10T09:11:19Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Japan's Rapidus unveiled a chiplet prototype combining eight high-bandwidth memory (HBM) stacks and two logic chips at SEMICON Japan 2026, as the company develops advanced packaging technology alongside its planned 2nm foundry business.
-- [原文連結](https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html)
-
----
-
-### ⚠️ With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online
-- **題材**: `HBM記憶體` | **重要性**: `72`
-- **來源**: Tom's Hardware UK (2026-12-11T12:00:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Flash memory made headlines again this week, as one report suggests a 20% drop in spot prices for TLC 512Gb wafers and a larger downward trend in spot prices over the course of the month. We analyze the current state of the market, and where it might be heade…
-- [原文連結](https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online)
-
----
-
-### 🚀 Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume
-- **題材**: `半導體先進製程` | **重要性**: `72`
-- **來源**: Tom's Hardware UK (2026-12-10T11:00:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: The foundry wants to use a digital twin in an effort to cut the time needed to bring chips to market.
-- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume)
-
----
-
-### 🚀 Hyundai’s new ADAS chip could use Samsung’s 2nm fabrication technology
-- **題材**: `半導體先進製程` | **重要性**: `70`
-- **來源**: SamMobile (2026-12-10T08:26:49Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Samsung is close to turning around its struggling foundry business. After winning a massive $16.5 billion order from Tesla to produce 2nm chips, the South Korean firm has reportedly proposed manufacturing Hyundai’s next-generation Advanced Driver Assistance S…
-- [原文連結](https://www.sammobile.com/news/hyundai-new-adas-chip-use-samsung-2nm-fabrication-technology/)
-
----
-
 ### ⚖️ Ma-tek expands silicon photonics testing with Keysight's 200Gbps platform
 - **題材**: `光通訊與矽光子` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-15T07:30:00Z)
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Ma-tek is expanding its cooperation with Keysight Technologies to build a turnkey optical transmitter and receiver testing system for silicon photonics and co-packaged optics (CPO). The platform uses Keysight's XP1-class N4372E optical component analyzer and …
 - [原文連結](https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html)
-
----
-
-### ⚖️ Samsung narrows SK Hynix's HBM lead to 9 points
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-14T08:07:26Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market to nine percentage points in the third quarter of 2026, down from 33 points a year earlier, while expanding sales of its HBM4 memory chips.
-- [原文連結](https://www.digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html)
-
----
-
-### ⚖️ Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips
-- **題材**: `AI伺服器` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-14T07:50:13Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Tencent's Hy4-flash and Alibaba's Qwen4-35B-A3B carry the numerical fingerprint of Nvidia's export-controlled Blackwell GPUs, according to former OpenAI researcher Will DePue. That makes six Chinese AI labs whose latest open-weight models appear to have been …
-- [原文連結](https://www.digitimes.com/news/a20261214VL204/tencent-alibaba-nvidia-blackwell-chips.html)
 
 ---
 
@@ -127,12 +64,12 @@
 
 ---
 
-### ⚖️ Samsung, SK Hynix, Micron to showcase AI memory at CES 2027
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-10T10:19:05Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics, SK Hynix, and Micron Technology are expected to showcase next-generation memory products at CES 2027 in Las Vegas, as competition for AI server memory expands beyond high-bandwidth memory (HBM) to low-power modules and higher-capacity DRA…
-- [原文連結](https://www.digitimes.com/news/a20261209VL242/samsung-sk-hynix-micron-ces-2027.html)
+### ⚖️ Rapidus unveils chiplet prototype with eight HBM stacks
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-10T09:11:19Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Japan's Rapidus unveiled a chiplet prototype combining eight high-bandwidth memory (HBM) stacks and two logic chips at SEMICON Japan 2026, as the company develops advanced packaging technology alongside its planned 2nm foundry business.
+- [原文連結](https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html)
 
 ---
 
@@ -146,11 +83,20 @@
 ---
 
 ### ⚖️ Samsung reportedly fast-tracks 48GB HBM4E to March 2027
-- **題材**: `AI伺服器` | **重要性**: `67`
+- **題材**: `HBM記憶體` | **重要性**: `67`
 - **來源**: Tom's Hardware UK (2026-12-15T11:35:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.
 - [原文連結](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts)
+
+---
+
+### 🚀 Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume
+- **題材**: `半導體先進製程` | **重要性**: `67`
+- **來源**: Tom's Hardware UK (2026-12-10T11:00:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: The foundry wants to use a digital twin in an effort to cut the time needed to bring chips to market.
+- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume)
 
 ---
 
@@ -178,6 +124,66 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung Foundry, Samsung Electronics’ chip manufacturing division, could design and manufacture Google’s next-generation Axion series Arm-based server processor. If this happens, it would accelerate Samsung Foundry’s path to profitability. Google’s Axion 3-LP…
 - [原文連結](https://www.sammobile.com/news/samsung-foundry-design-make-google-axion-3-lpu-2nm-server-processor/)
+
+---
+
+### ⚖️ Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips
+- **題材**: `AI伺服器` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-14T07:50:13Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Tencent's Hy4-flash and Alibaba's Qwen4-35B-A3B carry the numerical fingerprint of Nvidia's export-controlled Blackwell GPUs, according to former OpenAI researcher Will DePue. That makes six Chinese AI labs whose latest open-weight models appear to have been …
+- [原文連結](https://www.digitimes.com/news/a20261214VL204/tencent-alibaba-nvidia-blackwell-chips.html)
+
+---
+
+### ⚖️ Samsung, SK Hynix, Micron to showcase AI memory at CES 2027
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-10T10:19:05Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics, SK Hynix, and Micron Technology are expected to showcase next-generation memory products at CES 2027 in Las Vegas, as competition for AI server memory expands beyond high-bandwidth memory (HBM) to low-power modules and higher-capacity DRA…
+- [原文連結](https://www.digitimes.com/news/a20261209VL242/samsung-sk-hynix-micron-ces-2027.html)
+
+---
+
+### 🚀 Ligitek bets on silicon photonics, AI imaging, energy engineering to drive 2027 growth
+- **題材**: `光通訊與矽光子` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-10T01:02:07Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: LED packaging supplier Ligitek Electronics has completed a phase of its organizational and production line transformation and will focus on three major growth engines from 2027: silicon photonics-based optical communications, intelligent image recognition, an…
+- [原文連結](https://www.digitimes.com/news/a20261209PD219/ligitek-led-packaging-silicon-2027-growth.html)
+
+---
+
+### ⚖️ Micron seeks HBM designers in Seoul
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-10T00:40:50Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Micron Technology has advertised three high-bandwidth memory (HBM) engineering positions in Seoul, including a senior architecture role that would allow an experienced engineer to design DRAM circuits for the US chipmaker without leaving South Korea. The recr…
+- [原文連結](https://www.digitimes.com/news/a20261209VL240/micron-hbm-design-dram-sk-hynix.html)
+
+---
+
+### ⚖️ Apple Strikes $8.5 Billion US-Made Memory Deal for Future Modems
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: MacRumors (2026-12-16T14:43:44Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Apple's future 5G modems will feature memory manufactured in the United States under a new $8.5 billion deal with Micron, the two companies today announced.
+
+
+
+
+
+Micron will begin manufacturing LPDDR5X memory for Apple at its plant in Manassas, Virginia, in 2…
+- [原文連結](https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/)
+
+---
+
+### 🚀 Samsung could partner with Google to develop its next-gen chips, and the deal could bring serious benefits to both tech giants
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: Android Central (2026-12-16T14:42:20Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung is tipped to join Google as the designer and manufacturer of its next-gen chipsets.
+- [原文連結](https://www.androidcentral.com/apps-software/samsung-could-partner-with-google-to-develop-its-next-gen-chips-and-the-deal-could-bring-serious-benefits-to-both-tech-giants)
 
 ---
 

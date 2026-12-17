@@ -1,9 +1,9 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-17T06:46:44.538098+00:00",
+  "generated_at": "2026-12-17T15:38:33.351519+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
-  "total_count": 70,
+  "total_count": 71,
   "items": [
     {
       "id": "e8bc20dd365ce1b6",
@@ -58,44 +58,6 @@
       "importance": 78,
       "impact": "neutral",
       "timeframe": "short_to_mid_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "ed0ef5acb0b66e69",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Samsung, TSMC, Tesla compete for engineers in Texas",
-      "summary": "Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The cons…",
-      "original_title": "Samsung, TSMC, Tesla compete for engineers in Texas",
-      "url": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-12T06:19:29Z",
-      "importance": 73,
-      "impact": "neutral",
-      "timeframe": "short_term",
       "tags": [
         "半導體",
         "CoWoS",
@@ -196,155 +158,6 @@
       "reason": "屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
-      "id": "4a6010876f3eccb2",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Rapidus unveils chiplet prototype with eight HBM stacks",
-      "summary": "Japan's Rapidus unveiled a chiplet prototype combining eight high-bandwidth memory (HBM) stacks and two logic chips at SEMICON Japan 2026, as the company develops advanced packaging technology alongside its planned 2nm foundry business.",
-      "original_title": "Rapidus unveils chiplet prototype with eight HBM stacks",
-      "url": "https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-10T09:11:19Z",
-      "importance": 73,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "b6cc680cb7dc9624",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online",
-      "summary": "Flash memory made headlines again this week, as one report suggests a 20% drop in spot prices for TLC 512Gb wafers and a larger downward trend in spot prices over the course of the month. We analyze the current state of the market, and where it might be heade…",
-      "original_title": "With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online",
-      "url": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online",
-      "source": "Tom's Hardware UK",
-      "domain": "tomshardware.com",
-      "published_at": "2026-12-11T12:00:00Z",
-      "importance": 72,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "c95d229798dc8ec4",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
-      "summary": "The foundry wants to use a digital twin in an effort to cut the time needed to bring chips to market.",
-      "original_title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
-      "source": "Tom's Hardware UK",
-      "domain": "tomshardware.com",
-      "published_at": "2026-12-10T11:00:00Z",
-      "importance": 72,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "e719fadc39ac2f76",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Hyundai’s new ADAS chip could use Samsung’s 2nm fabrication technology",
-      "summary": "Samsung is close to turning around its struggling foundry business. After winning a massive $16.5 billion order from Tesla to produce 2nm chips, the South Korean firm has reportedly proposed manufacturing Hyundai’s next-generation Advanced Driver Assistance S…",
-      "original_title": "Hyundai’s new ADAS chip could use Samsung’s 2nm fabrication technology",
-      "url": "https://www.sammobile.com/news/hyundai-new-adas-chip-use-samsung-2nm-fabrication-technology/",
-      "source": "SamMobile",
-      "domain": "sammobile.com",
-      "published_at": "2026-12-10T08:26:49Z",
-      "importance": 70,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
       "id": "1b0e950ada80ec89",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -381,79 +194,6 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "d29f9f994be2ecad",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Samsung narrows SK Hynix's HBM lead to 9 points",
-      "summary": "Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market to nine percentage points in the third quarter of 2026, down from 33 points a year earlier, while expanding sales of its HBM4 memory chips.",
-      "original_title": "Samsung narrows SK Hynix's HBM lead to 9 points",
-      "url": "https://www.digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-14T08:07:26Z",
-      "importance": 68,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "985a81e0c2f87193",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips",
-      "summary": "Tencent's Hy4-flash and Alibaba's Qwen4-35B-A3B carry the numerical fingerprint of Nvidia's export-controlled Blackwell GPUs, according to former OpenAI researcher Will DePue. That makes six Chinese AI labs whose latest open-weight models appear to have been …",
-      "original_title": "Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips",
-      "url": "https://www.digitimes.com/news/a20261214VL204/tencent-alibaba-nvidia-blackwell-chips.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-14T07:50:13Z",
-      "importance": 68,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "7bc1d42be8928b60",
@@ -529,29 +269,32 @@
       "reason": "屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "9322e4c65d6162d5",
+      "id": "4a6010876f3eccb2",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Samsung, SK Hynix, Micron to showcase AI memory at CES 2027",
-      "summary": "Samsung Electronics, SK Hynix, and Micron Technology are expected to showcase next-generation memory products at CES 2027 in Las Vegas, as competition for AI server memory expands beyond high-bandwidth memory (HBM) to low-power modules and higher-capacity DRA…",
-      "original_title": "Samsung, SK Hynix, Micron to showcase AI memory at CES 2027",
-      "url": "https://www.digitimes.com/news/a20261209VL242/samsung-sk-hynix-micron-ces-2027.html",
+      "theme": "半導體先進製程",
+      "title": "Rapidus unveils chiplet prototype with eight HBM stacks",
+      "summary": "Japan's Rapidus unveiled a chiplet prototype combining eight high-bandwidth memory (HBM) stacks and two logic chips at SEMICON Japan 2026, as the company develops advanced packaging technology alongside its planned 2nm foundry business.",
+      "original_title": "Rapidus unveils chiplet prototype with eight HBM stacks",
+      "url": "https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html",
       "source": "Digitimes",
       "domain": "digitimes.com",
-      "published_at": "2026-12-10T10:19:05Z",
+      "published_at": "2026-12-10T09:11:19Z",
       "importance": 68,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "HBM",
-        "記憶體"
+        "半導體",
+        "CoWoS",
+        "先進製程"
       ],
       "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
       ],
       "related_models": [
         "003",
@@ -561,7 +304,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "7ff96915c37138a1",
@@ -605,7 +348,7 @@
       "id": "81a3d9a4d9ebfb12",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
+      "theme": "HBM記憶體",
       "title": "Samsung reportedly fast-tracks 48GB HBM4E to March 2027",
       "summary": "Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.",
       "original_title": "Samsung reportedly fast-tracks 48GB HBM4E to March 2027",
@@ -617,17 +360,14 @@
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
+        "HBM",
+        "記憶體"
       ],
       "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
       ],
       "related_models": [
         "003",
@@ -637,7 +377,45 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "c95d229798dc8ec4",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
+      "summary": "The foundry wants to use a digital twin in an effort to cut the time needed to bring chips to market.",
+      "original_title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
+      "source": "Tom's Hardware UK",
+      "domain": "tomshardware.com",
+      "published_at": "2026-12-10T11:00:00Z",
+      "importance": 67,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "e4f940c922efc125",
@@ -754,6 +532,79 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "985a81e0c2f87193",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips",
+      "summary": "Tencent's Hy4-flash and Alibaba's Qwen4-35B-A3B carry the numerical fingerprint of Nvidia's export-controlled Blackwell GPUs, according to former OpenAI researcher Will DePue. That makes six Chinese AI labs whose latest open-weight models appear to have been …",
+      "original_title": "Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips",
+      "url": "https://www.digitimes.com/news/a20261214VL204/tencent-alibaba-nvidia-blackwell-chips.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-14T07:50:13Z",
+      "importance": 63,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "9322e4c65d6162d5",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Samsung, SK Hynix, Micron to showcase AI memory at CES 2027",
+      "summary": "Samsung Electronics, SK Hynix, and Micron Technology are expected to showcase next-generation memory products at CES 2027 in Las Vegas, as competition for AI server memory expands beyond high-bandwidth memory (HBM) to low-power modules and higher-capacity DRA…",
+      "original_title": "Samsung, SK Hynix, Micron to showcase AI memory at CES 2027",
+      "url": "https://www.digitimes.com/news/a20261209VL242/samsung-sk-hynix-micron-ces-2027.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-10T10:19:05Z",
+      "importance": 63,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "ad564eb8019de094",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -827,18 +678,18 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "64d6a15168cfbbef",
+      "id": "b8ea88e63815115a",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "半導體先進製程",
-      "title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
-      "summary": "Larger CoWoS packages, advanced HBM base dies, and vertically integrated memory enable unprecedented bandwidth for future AI accelerators.",
-      "original_title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
-      "source": "Tom's Hardware UK",
-      "domain": "tomshardware.com",
-      "published_at": "2026-12-14T15:37:18Z",
-      "importance": 62,
+      "title": "Apple Strikes $8.5 Billion US-Made Memory Deal for Future Modems",
+      "summary": "Apple's future 5G modems will feature memory manufactured in the United States under a new $8.5 billion deal with Micron, the two companies today announced.\n\n\n\n\n\nMicron will begin manufacturing LPDDR5X memory for Apple at its plant in Manassas, Virginia, in 2…",
+      "original_title": "Apple Strikes $8.5 Billion US-Made Memory Deal for Future Modems",
+      "url": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/",
+      "source": "MacRumors",
+      "domain": "macrumors.com",
+      "published_at": "2026-12-16T14:43:44Z",
+      "importance": 60,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -863,6 +714,155 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "ecc6ca8e6329c7a4",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Samsung could partner with Google to develop its next-gen chips, and the deal could bring serious benefits to both tech giants",
+      "summary": "Samsung is tipped to join Google as the designer and manufacturer of its next-gen chipsets.",
+      "original_title": "Samsung could partner with Google to develop its next-gen chips, and the deal could bring serious benefits to both tech giants",
+      "url": "https://www.androidcentral.com/apps-software/samsung-could-partner-with-google-to-develop-its-next-gen-chips-and-the-deal-could-bring-serious-benefits-to-both-tech-giants",
+      "source": "Android Central",
+      "domain": "androidcentral.com",
+      "published_at": "2026-12-16T14:42:20Z",
+      "importance": 60,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "ef873eb9d2f96870",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+      "original_title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "source": "Apple Newsroom",
+      "domain": "apple.com",
+      "published_at": "2026-12-16T14:29:14Z",
+      "importance": 60,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "887e32ea72cb154d",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing",
+      "summary": "Apple and Micron have announced plans to develop US-made memory for Apple’s own 5G modems. The deal includes roughly $8.5 billion in financial commitments covering purchases of memory from Micron’s plant in Manassas, Virginia.\n\n\n\n more…",
+      "original_title": "Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing",
+      "url": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/",
+      "source": "9to5Mac",
+      "domain": "9to5mac.com",
+      "published_at": "2026-12-16T14:24:59Z",
+      "importance": 60,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "6c880374b023847a",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Trump warns Jensen Huang could go work for China ‘if you treat him badly enough’",
+      "summary": "(Bloomberg) -- Donald Trump said Nvidia's Jensen Huang is \"10 years ahead\" of any competitor in chip development and warned that mistreating him could drive him to work for China instead, in remarks to a Bloomberg reporter.Most Read from Bloomberg<ul><li>Peps…",
+      "original_title": "Trump warns Jensen Huang could go work for China ‘if you treat him badly enough’",
+      "url": "https://finance.yahoo.com/technology/articles/trump-warns-against-pushing-jensen-010932245.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-16T10:49:50Z",
+      "importance": 60,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "10ea43cb68f877b1",
@@ -939,44 +939,6 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "ddcc19934cae4740",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Intel Doesn’t Have to Beat TSMC to Make Its Foundry Business a Success - Yahoo Finance",
-      "summary": "Intel Doesn’t Have to Beat TSMC to Make Its Foundry Business a Success  Yahoo Finance",
-      "original_title": "Intel Doesn’t Have to Beat TSMC to Make Its Foundry Business a Success - Yahoo Finance",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ2gwQVJEd3VST1Y3U21IaEZGZHVKNmx3U3ZpRUxreDRKa0R6dHEtVElmSjNwTU5iUFlXVXZlSXcyU2R4bGN2bjFmSUhjU0hqV3ZTU2RwNHcyYkxjV0ZCc25wUXVIU1VaTVdnaGpaSzlzdHlqOUFmNVdjd0syZ2lRbFU1ZnV4ZklPai12N09pSGh4Zw?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AXlot9wJPvNjr5kCJwce2QezUfNs6vl1r6ZxHGPHdYc13rvBcSYmewMkiMMask6bKIOOdCPYTuNSS6XrTWxUX4-NmdskExdl2QWH",
-      "source": "Google News",
-      "domain": "consent.google.com",
-      "published_at": "2026-12-15T14:47:17Z",
-      "importance": 60,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "58acfeb0ae7c3dfe",
@@ -1166,120 +1128,6 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "91df34b2ce0c8815",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Pentera Calls on AI Filmmakers to Make Its Big Game Sunday Spot",
-      "summary": "The cybersecurity company plans to air the winning 30-second AI-generated ad in a pregame broadcast on February 14. Entries close December 31.",
-      "original_title": "Pentera Calls on AI Filmmakers to Make Its Big Game Sunday Spot",
-      "url": "https://motionographer.com/news/pentera-big-game-ad-challenge-ai-filmmakers/",
-      "source": "Motionographer.com",
-      "domain": "motionographer.com",
-      "published_at": "2026-12-14T13:29:46Z",
-      "importance": 60,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "44b4139a6acfe966",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Apple Reportedly Planning Major AI Server Upgrade in 2027",
-      "summary": "Apple plans to upgrade its Private Cloud Compute servers in 2027 to accommodate more advanced AI models, according to Bloomberg's Mark Gurman.\n\n\n\n\n\nIn the latest edition of his \"Power On\" newsletter, Gurman said that the M2 Ultra chip continues to handle much…",
-      "original_title": "Apple Reportedly Planning Major AI Server Upgrade in 2027",
-      "url": "https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/",
-      "source": "MacRumors",
-      "domain": "macrumors.com",
-      "published_at": "2026-12-14T12:35:39Z",
-      "importance": 60,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "f498b2649857a8b9",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Tìm hiểu công nghệ đóng gói Intel Foundry (P.2): tỉ lệ thành phẩm, vai trò nhà máy tại Việt Nam",
-      "summary": "Ở phần 1, mình đã cùng anh em đi qua các kiến trúc cốt lõi như EMIB, Foveros và lộ trình mở rộng kích thước gói chip mà Intel đang theo đuổi, từ mức 80x80 mm phổ biến hiện nay cho tới tham vọng gói 240x240 mm với hơn 200 cầu nối.",
-      "original_title": "Tìm hiểu công nghệ đóng gói Intel Foundry (P.2): tỉ lệ thành phẩm, vai trò nhà máy tại Việt Nam",
-      "url": "https://tinhte.vn/thread/tim-hieu-cong-nghe-dong-goi-intel-foundry-p-2-ti-le-thanh-pham-vai-tro-nha-may-tai-viet-nam.4200849/",
-      "source": "Tinhte.vn",
-      "domain": "tinhte.vn",
-      "published_at": "2026-12-14T08:04:25Z",
-      "importance": 60,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "2827442310517e33",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1353,32 +1201,32 @@
       "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "6e6ec22b389e5d74",
+      "id": "64d6a15168cfbbef",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Nvidia just put a giant warning label on its own stock",
-      "summary": "Nvidia (NVDA) bulls may want to read the new fine print.Stifel analyst Ruben Roy has a message for investors after Nvidia dropped its delayed 10-Q late Wednesday: The company's operating story hasn't changed. The risks attached to owning its stock have.\"The 1…",
-      "original_title": "Nvidia just put a giant warning label on its own stock",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-10T11:05:35Z",
-      "importance": 60,
-      "impact": "negative",
+      "theme": "半導體先進製程",
+      "title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
+      "summary": "Larger CoWoS packages, advanced HBM base dies, and vertically integrated memory enable unprecedented bandwidth for future AI accelerators.",
+      "original_title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram-cowos-roadmap-scales-to-24-hbm5e-stacks-on-massive-interposers-over-12-000-mm2",
+      "source": "Tom's Hardware UK",
+      "domain": "tomshardware.com",
+      "published_at": "2026-12-14T15:37:18Z",
+      "importance": 57,
+      "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
+        "半導體",
+        "CoWoS",
+        "先進製程"
       ],
       "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
       ],
       "related_models": [
         "003",
@@ -1388,7 +1236,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "90fb27d87f711be8",
@@ -1429,17 +1277,55 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "f1b8bc381e73d245",
+      "id": "215f3e8420f8b63c",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Retail sales flatten in November from October as shoppers spent less on gas",
+      "summary": "Americans eased back on spending in November as the holiday shopping season kicked off, but the pause in shopping was mostly due to shoppers spending less at the pump as gas prices eased",
+      "original_title": "Retail sales flatten in November from October as shoppers spent less on gas",
+      "url": "https://abcnews.com/US/wireStory/retail-sales-flatten-november-october-shoppers-spent-gas-138970349",
+      "source": "Abcnews.com",
+      "domain": "abcnews.com",
+      "published_at": "2026-12-16T14:04:43Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "773ae1560ab3d680",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "光通訊與矽光子",
-      "title": "China stocks edge up, Hong Kong shares dip as investors focus on US-China talks",
-      "summary": "Investors remained cautious amid tighter US restrictions on advanced chip exports to China and awaited details of Beijing's promised fiscal and monetary support to boost domestic demand.",
-      "original_title": "China stocks edge up, Hong Kong shares dip as investors focus on US-China talks",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/china-stocks-edge-up-hong-kong-shares-dip-as-investors-focus-on-us-china-talks",
-      "source": "Free Malaysia Today",
-      "domain": "freemalaysiatoday.com",
-      "published_at": "2026-12-16T06:09:29Z",
+      "title": "天孚通信：前期部分瓶颈物料供应情况已有所改善，CPO配套产品已进入批量交付阶段",
+      "summary": "36氪获悉，天孚通信发布投资者关系活动记录表，目前，前期部分瓶颈物料供应情况已有所改善，相关积极影响预计将逐步释放。公司持续加强与供应商的沟通协同，并针对关键物料实施专项管理。2026年9月末，公司存货金额为12.74亿元，较年初增长279%，其中主要为原材料库存增加。公司CPO配套产品已进入批量交付阶段，客户需求较为明确，公司正在加紧扩产。公司将持续跟踪终端客户的需求，积极配合客户项目进度，做好产品交付和产能准备。",
+      "original_title": "天孚通信：前期部分瓶颈物料供应情况已有所改善，CPO配套产品已进入批量交付阶段",
+      "url": "https://36kr.com/newsflashes/4114812885648902?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-16T11:24:07Z",
       "importance": 55,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -1465,6 +1351,79 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "34259ab8e4b115ef",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Firmware-Bug: Leistung einiger Micron-SSDs bricht nach 65.535 Betriebsstunden ein",
+      "summary": "Ein saturierter 16-Bit-Zähler bei einigen SSDs verursacht drastische Leistungseinbrüche. Micron selbst hilft teils nur über Umwege. (Solid State Drive, Speichermedien)",
+      "original_title": "Firmware-Bug: Leistung einiger Micron-SSDs bricht nach 65.535 Betriebsstunden ein",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Ffirmware-bug-leistung-einiger-micron-ssds-bricht-nach-65-535-betriebsstunden-ein-2612-216447.html&referer=https%3A%2F%2Ft.co%2F845c28e2fe",
+      "source": "Golem.de",
+      "domain": "golem.de",
+      "published_at": "2026-12-16T10:31:01Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "25405a812e3a9fda",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "UK inflation rate remains at 3.6%",
+      "summary": "The conflict in the Middle East has pushed up oil prices this year, contributing to higher prices.",
+      "original_title": "UK inflation rate remains at 3.6%",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "published_at": "2026-12-16T07:11:53Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "cc7d5c8d36a379a1",
@@ -1689,32 +1648,32 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "141825925057a29e",
+      "id": "91df34b2ce0c8815",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Canada’s inflation rose 2.4% in November: StatsCan",
-      "summary": "The national inflation rate increased 2.4 per cent year-over-year in November, according to data released by Statistics Canada on Monday.",
-      "original_title": "Canada’s inflation rose 2.4% in November: StatsCan",
-      "url": "https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429",
-      "source": "CBC News",
-      "domain": "cbc.ca",
-      "published_at": "2026-12-14T13:36:22Z",
+      "theme": "光通訊與矽光子",
+      "title": "Pentera Calls on AI Filmmakers to Make Its Big Game Sunday Spot",
+      "summary": "The cybersecurity company plans to air the winning 30-second AI-generated ad in a pregame broadcast on February 14. Entries close December 31.",
+      "original_title": "Pentera Calls on AI Filmmakers to Make Its Big Game Sunday Spot",
+      "url": "https://motionographer.com/news/pentera-big-game-ad-challenge-ai-filmmakers/",
+      "source": "Motionographer.com",
+      "domain": "motionographer.com",
+      "published_at": "2026-12-14T13:29:46Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "positive",
       "timeframe": "short_term",
       "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
+        "光通訊",
+        "CPO",
+        "矽光子"
       ],
       "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
       ],
       "related_models": [
         "003",
@@ -1724,32 +1683,35 @@
         "009",
         "010"
       ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "e7b18f9afa95ace6",
+      "id": "44b4139a6acfe966",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Samsung could become the world’s first company to mass-produce HBM4E chips",
-      "summary": "After lagging behind its rivals during the HBM3 and HBM3E eras, Samsung has made major improvements over the past couple of years. After launching its HBM4 chips without major issues, the South Korean tech giant could now become the world’s first chipmaker to…",
-      "original_title": "Samsung could become the world’s first company to mass-produce HBM4E chips",
-      "url": "https://www.sammobile.com/news/samsung-become-world-first-company-make-hbm4e-chips/",
-      "source": "SamMobile",
-      "domain": "sammobile.com",
-      "published_at": "2026-12-14T09:34:31Z",
+      "theme": "AI伺服器",
+      "title": "Apple Reportedly Planning Major AI Server Upgrade in 2027",
+      "summary": "Apple plans to upgrade its Private Cloud Compute servers in 2027 to accommodate more advanced AI models, according to Bloomberg's Mark Gurman.\n\n\n\n\n\nIn the latest edition of his \"Power On\" newsletter, Gurman said that the M2 Ultra chip continues to handle much…",
+      "original_title": "Apple Reportedly Planning Major AI Server Upgrade in 2027",
+      "url": "https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/",
+      "source": "MacRumors",
+      "domain": "macrumors.com",
+      "published_at": "2026-12-14T12:35:39Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "positive",
       "timeframe": "short_term",
       "tags": [
-        "HBM",
-        "記憶體"
+        "AI",
+        "伺服器",
+        "資料中心"
       ],
       "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
       ],
       "related_models": [
         "003",
@@ -1759,35 +1721,35 @@
         "009",
         "010"
       ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "a9f5c94b4c9b64aa",
+      "id": "f498b2649857a8b9",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Canada’s inflation rate expected to ease in November amid lower gas prices - CityNews Toronto",
-      "summary": "<ol><li>Canada’s inflation rate expected to ease in November amid lower gas prices  CityNews Toronto\r\n</li><li>Gas prices see biggest monthly drop since 2020 as inflation cools to 2.4%: StatCan  CBC\r\n</li><li>Inflation falls sharply to 2.4% in November thanks…",
-      "original_title": "Canada’s inflation rate expected to ease in November amid lower gas prices - CityNews Toronto",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiswFBVV95cUxPV1lidzFPdk8wTkp4S2QzOFhqQU1GcWVnN3VoREI1eWZ6dXFvdE84c251b3NsbU13V09XZmpnTXpYNmJ4MnlZc2hyclFkbTVxbS1haWVMYVV6Qi1HQTJFVHBhVmFXLUtJc1NOUkNCSlZBUnhLM2tjR0xaNlduV0drb2hUamwzbmQ3NUZncWdYY3VMZ2lnSlNBby1NMHM0RDlQZHlVLUFuN0wzYndTY0Q3LXc3TQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jB3Mg7EenrNtcFKOHSm_XmlraeHUritafZQAZ-Q8_9fjjD7VuaXT7S4MOJy87N29hAeowhGeVyLZNUYp7O0H_PmxNQ982_C",
-      "source": "Google News",
-      "domain": "consent.google.com",
-      "published_at": "2026-12-14T09:00:00Z",
+      "theme": "半導體先進製程",
+      "title": "Tìm hiểu công nghệ đóng gói Intel Foundry (P.2): tỉ lệ thành phẩm, vai trò nhà máy tại Việt Nam",
+      "summary": "Ở phần 1, mình đã cùng anh em đi qua các kiến trúc cốt lõi như EMIB, Foveros và lộ trình mở rộng kích thước gói chip mà Intel đang theo đuổi, từ mức 80x80 mm phổ biến hiện nay cho tới tham vọng gói 240x240 mm với hơn 200 cầu nối.",
+      "original_title": "Tìm hiểu công nghệ đóng gói Intel Foundry (P.2): tỉ lệ thành phẩm, vai trò nhà máy tại Việt Nam",
+      "url": "https://tinhte.vn/thread/tim-hieu-cong-nghe-dong-goi-intel-foundry-p-2-ti-le-thanh-pham-vai-tro-nha-may-tai-viet-nam.4200849/",
+      "source": "Tinhte.vn",
+      "domain": "tinhte.vn",
+      "published_at": "2026-12-14T08:04:25Z",
       "importance": 55,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
+        "半導體",
+        "CoWoS",
+        "先進製程"
       ],
       "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
       ],
       "related_models": [
         "003",
@@ -1797,7 +1759,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "1a02fd6aab2538d0",
@@ -1914,44 +1876,6 @@
       "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "dcba11f365ea4090",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Americans Are More Worried About Heating Bills Than Christmas Gifts",
-      "summary": "Heating and electricity costs have become top holiday budget stressors in the supposedly energy independent US.",
-      "original_title": "Americans Are More Worried About Heating Bills Than Christmas Gifts",
-      "url": "https://www.nakedcapitalism.com/2026/12/americans-are-more-worried-about-heating-bills-than-christmas-gifts.html",
-      "source": "Nakedcapitalism.com",
-      "domain": "nakedcapitalism.com",
-      "published_at": "2026-12-11T10:22:29Z",
-      "importance": 55,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "8449c188ddc00f4b",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2028,171 +1952,19 @@
       "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "44bf8553dbff1514",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Trump says U.S. will extend China trade truce despite growing friction over AI chips",
-      "summary": "WASHINGTON, Dec 10 (Reuters) - President Donald Trump said on Thursday that the US will extend the trade truce with China, ahead ‌of a meeting with President Xi Jinping next week. The leaders ‌are due to meet for a fourth time this year at the Group of 20 sum…",
-      "original_title": "Trump says U.S. will extend China trade truce despite growing friction over AI chips",
-      "url": "https://www.yahoo.com/news/politics/articles/trump-says-us-extend-trade-144108938.html",
-      "source": "Yahoo Entertainment",
-      "domain": "yahoo.com",
-      "published_at": "2026-12-10T14:50:32Z",
-      "importance": 55,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "fc71346ff78e83e4",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Inflation remains stubbornly high as holiday shopping season hits",
-      "summary": "New inflation data showed that prices fell in November, driven by lower oil prices, but inflation excluding the volatile food and energy sectors remained sticky. Prices declined 0.1% in November from a month earlier, matching economists' expectations and leav…",
-      "original_title": "Inflation remains stubbornly high as holiday shopping season hits",
-      "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-inflation-trend-still-looks-worrying-141115511.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-10T14:11:15Z",
-      "importance": 55,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "76b7829baee42b9b",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Inflation remains stubbornly high as holiday shopping season hits",
-      "summary": "New inflation data showed that prices broadly fell in November, driven by lower oil prices, even though inflation excluding the volatile food and energy sectors remained sticky. Prices declined 0.1% in November from a month earlier, matching economists' expec…",
-      "original_title": "Inflation remains stubbornly high as holiday shopping season hits",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_24cac7f0-bbf0-477e-a698-2ffafc820692",
-      "source": "Yahoo Entertainment",
-      "domain": "consent.yahoo.com",
-      "published_at": "2026-12-10T13:35:12Z",
-      "importance": 55,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "73f97029f00d9a95",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "The Fed is raising rates again. Why your savings may still be losing value.",
-      "summary": "Photo by Saul Loeb / AFP via Getty Images\r\n Moneywise and Yahoo Finance LLC may earn commission or revenue through links in the content below.Your savings account may have more money in it than it did at the beginning of 2026. But that doesn’t necessarily mea…",
-      "original_title": "The Fed is raising rates again. Why your savings may still be losing value.",
-      "url": "https://finance.yahoo.com/economy/policy/articles/reckoning-fed-warning-100-americans-123000520.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-10T12:30:00Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "2c3d5f1af0ae2933",
+      "id": "6e6ec22b389e5d74",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "AI伺服器",
-      "title": "When the Nobel Prize flops—a brief history of prestigious failures",
-      "summary": "The Nobel Prize is among most prestigious awards in science. But there have been some notable missteps in its 125-year history",
-      "original_title": "When the Nobel Prize flops—a brief history of prestigious failures",
-      "url": "https://www.scientificamerican.com/article/when-the-nobel-prize-flops-a-brief-history-of-prestigious-failures/",
-      "source": "Scientific American",
-      "domain": "scientificamerican.com",
-      "published_at": "2026-12-10T11:00:00Z",
+      "title": "Nvidia just put a giant warning label on its own stock",
+      "summary": "Nvidia (NVDA) bulls may want to read the new fine print.Stifel analyst Ruben Roy has a message for investors after Nvidia dropped its delayed 10-Q late Wednesday: The company's operating story hasn't changed. The risks attached to owning its stock have.\"The 1…",
+      "original_title": "Nvidia just put a giant warning label on its own stock",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-10T11:05:35Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "negative",
       "timeframe": "short_term",
       "tags": [
         "AI",
@@ -2215,7 +1987,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "2aa265e1adc2312e",
@@ -2254,6 +2026,79 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "e7b18f9afa95ace6",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Samsung could become the world’s first company to mass-produce HBM4E chips",
+      "summary": "After lagging behind its rivals during the HBM3 and HBM3E eras, Samsung has made major improvements over the past couple of years. After launching its HBM4 chips without major issues, the South Korean tech giant could now become the world’s first chipmaker to…",
+      "original_title": "Samsung could become the world’s first company to mass-produce HBM4E chips",
+      "url": "https://www.sammobile.com/news/samsung-become-world-first-company-make-hbm4e-chips/",
+      "source": "SamMobile",
+      "domain": "sammobile.com",
+      "published_at": "2026-12-14T09:34:31Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "a9f5c94b4c9b64aa",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Canada’s inflation rate expected to ease in November amid lower gas prices - CityNews Toronto",
+      "summary": "<ol><li>Canada’s inflation rate expected to ease in November amid lower gas prices  CityNews Toronto\r\n</li><li>Gas prices see biggest monthly drop since 2020 as inflation cools to 2.4%: StatCan  CBC\r\n</li><li>Inflation falls sharply to 2.4% in November thanks…",
+      "original_title": "Canada’s inflation rate expected to ease in November amid lower gas prices - CityNews Toronto",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiswFBVV95cUxPV1lidzFPdk8wTkp4S2QzOFhqQU1GcWVnN3VoREI1eWZ6dXFvdE84c251b3NsbU13V09XZmpnTXpYNmJ4MnlZc2hyclFkbTVxbS1haWVMYVV6Qi1HQTJFVHBhVmFXLUtJc1NOUkNCSlZBUnhLM2tjR0xaNlduV0drb2hUamwzbmQ3NUZncWdYY3VMZ2lnSlNBby1NMHM0RDlQZHlVLUFuN0wzYndTY0Q3LXc3TQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jB3Mg7EenrNtcFKOHSm_XmlraeHUritafZQAZ-Q8_9fjjD7VuaXT7S4MOJy87N29hAeowhGeVyLZNUYp7O0H_PmxNQ982_C",
+      "source": "Google News",
+      "domain": "consent.google.com",
+      "published_at": "2026-12-14T09:00:00Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "813145de8375c260",
@@ -2484,17 +2329,131 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "7c73424951e995c2",
+      "id": "44bf8553dbff1514",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "總體風險",
-      "title": "Inflation report will land a day after Fed hikes rates",
-      "summary": "An inflation report on Thursday will provide a key gauge of prices, just a day after the Federal Reserve hiked interest rates in an effort to tackle cost woes.",
-      "original_title": "Inflation report will land a day after Fed hikes rates",
-      "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443",
-      "source": "Abcnews.com",
-      "domain": "abcnews.com",
-      "published_at": "2026-12-10T10:52:00Z",
+      "title": "Trump says U.S. will extend China trade truce despite growing friction over AI chips",
+      "summary": "WASHINGTON, Dec 10 (Reuters) - President Donald Trump said on Thursday that the US will extend the trade truce with China, ahead ‌of a meeting with President Xi Jinping next week. The leaders ‌are due to meet for a fourth time this year at the Group of 20 sum…",
+      "original_title": "Trump says U.S. will extend China trade truce despite growing friction over AI chips",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-says-us-extend-trade-144108938.html",
+      "source": "Yahoo Entertainment",
+      "domain": "yahoo.com",
+      "published_at": "2026-12-10T14:50:32Z",
+      "importance": 50,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "fc71346ff78e83e4",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Inflation remains stubbornly high as holiday shopping season hits",
+      "summary": "New inflation data showed that prices fell in November, driven by lower oil prices, but inflation excluding the volatile food and energy sectors remained sticky. Prices declined 0.1% in November from a month earlier, matching economists' expectations and leav…",
+      "original_title": "Inflation remains stubbornly high as holiday shopping season hits",
+      "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-inflation-trend-still-looks-worrying-141115511.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-10T14:11:15Z",
+      "importance": 50,
+      "impact": "negative",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "76b7829baee42b9b",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Inflation remains stubbornly high as holiday shopping season hits",
+      "summary": "New inflation data showed that prices broadly fell in November, driven by lower oil prices, even though inflation excluding the volatile food and energy sectors remained sticky. Prices declined 0.1% in November from a month earlier, matching economists' expec…",
+      "original_title": "Inflation remains stubbornly high as holiday shopping season hits",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_24cac7f0-bbf0-477e-a698-2ffafc820692",
+      "source": "Yahoo Entertainment",
+      "domain": "consent.yahoo.com",
+      "published_at": "2026-12-10T13:35:12Z",
+      "importance": 50,
+      "impact": "negative",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "73f97029f00d9a95",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "The Fed is raising rates again. Why your savings may still be losing value.",
+      "summary": "Photo by Saul Loeb / AFP via Getty Images\r\n Moneywise and Yahoo Finance LLC may earn commission or revenue through links in the content below.Your savings account may have more money in it than it did at the beginning of 2026. But that doesn’t necessarily mea…",
+      "original_title": "The Fed is raising rates again. Why your savings may still be losing value.",
+      "url": "https://finance.yahoo.com/economy/policy/articles/reckoning-fed-warning-100-americans-123000520.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-10T12:30:00Z",
       "importance": 50,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -2520,6 +2479,82 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "2c3d5f1af0ae2933",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "When the Nobel Prize flops—a brief history of prestigious failures",
+      "summary": "The Nobel Prize is among most prestigious awards in science. But there have been some notable missteps in its 125-year history",
+      "original_title": "When the Nobel Prize flops—a brief history of prestigious failures",
+      "url": "https://www.scientificamerican.com/article/when-the-nobel-prize-flops-a-brief-history-of-prestigious-failures/",
+      "source": "Scientific American",
+      "domain": "scientificamerican.com",
+      "published_at": "2026-12-10T11:00:00Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "7c73424951e995c2",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Inflation report will land a day after Fed hikes rates",
+      "summary": "An inflation report on Thursday will provide a key gauge of prices, just a day after the Federal Reserve hiked interest rates in an effort to tackle cost woes.",
+      "original_title": "Inflation report will land a day after Fed hikes rates",
+      "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443",
+      "source": "Abcnews.com",
+      "domain": "abcnews.com",
+      "published_at": "2026-12-10T10:52:00Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "d2735e6941d84563",
