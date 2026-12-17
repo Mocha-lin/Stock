@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-17T15:38:33.351519+00:00
+> 更新時間：2026-12-17T18:06:54.724153+00:00
 
 ### ⚖️ MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case
 - **題材**: `半導體先進製程` | **重要性**: `83`
@@ -163,6 +163,15 @@
 
 ---
 
+### 🚀 Apple + Micron, Sitting in a Tree
+- **題材**: `HBM記憶體` | **重要性**: `60`
+- **來源**: Micron.com (2026-12-16T16:40:53Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: 
+- [原文連結](https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx)
+
+---
+
 ### ⚖️ Apple Strikes $8.5 Billion US-Made Memory Deal for Future Modems
 - **題材**: `半導體先進製程` | **重要性**: `60`
 - **來源**: MacRumors (2026-12-16T14:43:44Z)
@@ -175,15 +184,6 @@
 
 Micron will begin manufacturing LPDDR5X memory for Apple at its plant in Manassas, Virginia, in 2…
 - [原文連結](https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/)
-
----
-
-### 🚀 Samsung could partner with Google to develop its next-gen chips, and the deal could bring serious benefits to both tech giants
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: Android Central (2026-12-16T14:42:20Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung is tipped to join Google as the designer and manufacturer of its next-gen chipsets.
-- [原文連結](https://www.androidcentral.com/apps-software/samsung-could-partner-with-google-to-develop-its-next-gen-chips-and-the-deal-could-bring-serious-benefits-to-both-tech-giants)
 
 ---
 
