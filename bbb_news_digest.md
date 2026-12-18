@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-18T01:57:38.098235+00:00
+> 更新時間：2026-12-18T06:02:47.702379+00:00
 
 ### 🚀 AI server tracker: Taiwan AI server build suppliers extend revenue growth in November 2026
 - **題材**: `AI伺服器` | **重要性**: `83`
@@ -16,6 +16,24 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: According to recent semiconductor supply chain information and MediaTek's discussions with institutional investors around its latest earnings call, Google's tensor processing unit (TPU) v9 appears on track to enter mass production in the first quarter of 2028.
 - [原文連結](https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html)
+
+---
+
+### ⚠️ Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-17T04:15:41Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Glass-fiber fabric maker Glotech said it successfully developed LowDK2 low-dielectric glass in 2026 and plans to submit samples for customer certification in 2027. The company aims to expand shipments of LowDK2 glass-fiber fabric and Q-glass in the second hal…
+- [原文連結](https://www.digitimes.com/news/a20261217PD221/glotech-shipments-2027-2026-price.html)
+
+---
+
+### 🚀 SK Hynix boosts HBM output despite DRAM price surge
+- **題材**: `HBM記憶體` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-17T04:16:21Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: SK Hynix is expanding high-bandwidth memory (HBM) production despite a surge in conventional DRAM prices, as the South Korean chipmaker seeks to defend its market leadership and meet long-term demand from major customers.
+- [原文連結](https://www.digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-production.html)
 
 ---
 
@@ -64,15 +82,6 @@
 
 ---
 
-### ⚠️ HBM hybrid bonding could slip to HBM5
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-11T02:05:43Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (HBM) until HBM5, prolonging the use of conventional chip-stacking technologies at Samsung Electronics and SK Hynix.
-- [原文連結](https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html)
-
----
-
 ### ⚖️ Amigo Technology moves into AI optical transceivers, targets 800G mass production by end-2026
 - **題材**: `光通訊與矽光子` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-11T00:55:18Z)
@@ -109,30 +118,21 @@
 
 ---
 
-### ⚖️ Samsung could design and make Google’s next-generation 2nm server processor
-- **題材**: `半導體先進製程` | **重要性**: `65`
-- **來源**: SamMobile (2026-12-15T05:46:16Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Foundry, Samsung Electronics’ chip manufacturing division, could design and manufacture Google’s next-generation Axion series Arm-based server processor. If this happens, it would accelerate Samsung Foundry’s path to profitability. Google’s Axion 3-LP…
-- [原文連結](https://www.sammobile.com/news/samsung-foundry-design-make-google-axion-3-lpu-2nm-server-processor/)
-
----
-
-### ⚖️ Samsung narrows SK Hynix's HBM lead to 9 points
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-14T08:07:26Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market to nine percentage points in the third quarter of 2026, down from 33 points a year earlier, while expanding sales of its HBM4 memory chips.
-- [原文連結](https://www.digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html)
-
----
-
 ### ⚖️ Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips
 - **題材**: `AI伺服器` | **重要性**: `63`
 - **來源**: Digitimes (2026-12-14T07:50:13Z)
 - **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Tencent's Hy4-flash and Alibaba's Qwen4-35B-A3B carry the numerical fingerprint of Nvidia's export-controlled Blackwell GPUs, according to former OpenAI researcher Will DePue. That makes six Chinese AI labs whose latest open-weight models appear to have been …
 - [原文連結](https://www.digitimes.com/news/a20261214VL204/tencent-alibaba-nvidia-blackwell-chips.html)
+
+---
+
+### ⚠️ HBM hybrid bonding could slip to HBM5
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-11T02:05:43Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (HBM) until HBM5, prolonging the use of conventional chip-stacking technologies at Samsung Electronics and SK Hynix.
+- [原文連結](https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html)
 
 ---
 
