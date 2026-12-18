@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-18T06:02:47.702379+00:00
+> 更新時間：2026-12-18T15:37:07.764947+00:00
 
 ### 🚀 AI server tracker: Taiwan AI server build suppliers extend revenue growth in November 2026
 - **題材**: `AI伺服器` | **重要性**: `83`
@@ -7,15 +7,6 @@
 - **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Demand for AI servers kept revenue rising across Taiwan's server supply chain in November 2026, with five segments posting combined year-over-year gains ranging from 47% to 95%.
 - [原文連結](https://www.digitimes.com/news/a20261215VL223/revenue-taiwan-2026-growth-digitimes.html)
-
----
-
-### ⚖️ MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case
-- **題材**: `半導體先進製程` | **重要性**: `83`
-- **來源**: Digitimes (2026-12-15T07:20:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: According to recent semiconductor supply chain information and MediaTek's discussions with institutional investors around its latest earnings call, Google's tensor processing unit (TPU) v9 appears on track to enter mass production in the first quarter of 2028.
-- [原文連結](https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html)
 
 ---
 
@@ -28,6 +19,15 @@
 
 ---
 
+### ⚖️ MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case
+- **題材**: `半導體先進製程` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-15T07:20:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: According to recent semiconductor supply chain information and MediaTek's discussions with institutional investors around its latest earnings call, Google's tensor processing unit (TPU) v9 appears on track to enter mass production in the first quarter of 2028.
+- [原文連結](https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html)
+
+---
+
 ### 🚀 SK Hynix boosts HBM output despite DRAM price surge
 - **題材**: `HBM記憶體` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-17T04:16:21Z)
@@ -37,39 +37,12 @@
 
 ---
 
-### ⚖️ TSMC raises 2nm SRAM cell current by 7% as A14 advances
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-16T17:05:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: TSMC has increased the cell current of static random-access memory (SRAM) on its production 2nm (N2) platform by 7% without a reported yield penalty, while developing smaller SRAM cells for its next-generation A14 process.
-- [原文連結](https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html)
-
----
-
 ### ⚖️ TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle
 - **題材**: `半導體先進製程` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-14T22:45:14Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: As the US tightens AI chip export controls, Chinese companies are finding it harder to continue outsourcing wafer production to TSMC, while also facing restrictions on HBM and advanced packaging resources outside China. Supply chain sources said China's AI ch…
 - [原文連結](https://www.digitimes.com/news/a20261214PD229/ai-chip-capacity-tsmc-smic-huawei.html)
-
----
-
-### ⚖️ Samsung, TSMC, Tesla compete for engineers in Texas
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-12T06:19:29Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The cons…
-- [原文連結](https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html)
-
----
-
-### ⚖️ Ma-tek expands silicon photonics testing with Keysight's 200Gbps platform
-- **題材**: `光通訊與矽光子` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-15T07:30:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Ma-tek is expanding its cooperation with Keysight Technologies to build a turnkey optical transmitter and receiver testing system for silicon photonics and co-packaged optics (CPO). The platform uses Keysight's XP1-class N4372E optical component analyzer and …
-- [原文連結](https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html)
 
 ---
 
@@ -91,12 +64,39 @@
 
 ---
 
-### ⚖️ Samsung reportedly fast-tracks 48GB HBM4E to March 2027
-- **題材**: `AI伺服器` | **重要性**: `67`
-- **來源**: Tom's Hardware UK (2026-12-15T11:35:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.
-- [原文連結](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts)
+### ⚖️ Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan
+- **題材**: `半導體先進製程` | **重要性**: `67`
+- **來源**: Tom's Hardware UK (2026-12-17T13:05:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung plans three more fabs in Taylor, Texas, raising its investment in the state to as much as $133 billion.
+- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support)
+
+---
+
+### ⚖️ TSMC announces a $22.6 billion 2nm-capable fab in Texas
+- **題材**: `半導體先進製程` | **重要性**: `67`
+- **來源**: Tom's Hardware UK (2026-12-17T11:25:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: TSMC announces plans to build a $22.6-billion 2nm-capable fab in Brazos County, Texas.
+- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab)
+
+---
+
+### ⚖️ Samsung will invest up to $96 billion more to set up chip factories in the US
+- **題材**: `半導體先進製程` | **重要性**: `65`
+- **來源**: SamMobile (2026-12-17T09:40:09Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung has announced that it will drastically expand its US semiconductor manufacturing capacity by building three additional chip fabrication plants in Texas. The company is raising its investment in the state from an earlier pledge of $37 billion to up to …
+- [原文連結](https://www.sammobile.com/news/samsung-invest-usd-96-billion-more-set-up-chip-factories-usa/)
+
+---
+
+### 🚀 Asian stock markets climb amid renewed faith in AI boom
+- **題材**: `HBM記憶體` | **重要性**: `65`
+- **來源**: Al Jazeera English (2026-12-17T06:40:48Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Taiwan leads rally as Asian markets follow gains on Wall Street.
+- [原文連結](https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom)
 
 ---
 
@@ -109,12 +109,12 @@
 
 ---
 
-### ⚖️ Hotter-than-expected inflation keeps January rate hike in play
-- **題材**: `總體風險` | **重要性**: `65`
-- **來源**: Yahoo Entertainment (2026-12-15T15:29:42Z)
-- **AI 判讀**: 屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: US wholesale prices cooled in November as a drop in fuel prices gave businesses a break. But absent energy, wholesale prices rose more than expected across manufacturing and supply chains, suggesting that inflation is persisting and keeping the Federal Reserv…
-- [原文連結](https://finance.yahoo.com/economy/policy/article/ppi-hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-152942880.html)
+### ⚖️ Ma-tek expands silicon photonics testing with Keysight's 200Gbps platform
+- **題材**: `光通訊與矽光子` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-15T07:30:00Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Ma-tek is expanding its cooperation with Keysight Technologies to build a turnkey optical transmitter and receiver testing system for silicon photonics and co-packaged optics (CPO). The platform uses Keysight's XP1-class N4372E optical component analyzer and …
+- [原文連結](https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html)
 
 ---
 
@@ -133,6 +133,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (HBM) until HBM5, prolonging the use of conventional chip-stacking technologies at Samsung Electronics and SK Hynix.
 - [原文連結](https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html)
+
+---
+
+### ⚖️ Samsung reportedly fast-tracks 48GB HBM4E to March 2027
+- **題材**: `AI伺服器` | **重要性**: `62`
+- **來源**: Tom's Hardware UK (2026-12-15T11:35:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.
+- [原文連結](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts)
 
 ---
 
@@ -175,19 +184,6 @@ Micron will begin manufacturing LPDDR5X memory for Apple at its plant in Manassa
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.
 - [原文連結](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
-
----
-
-### ⚖️ Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing
-- **題材**: `HBM記憶體` | **重要性**: `60`
-- **來源**: 9to5Mac (2026-12-16T14:24:59Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Apple and Micron have announced plans to develop US-made memory for Apple’s own 5G modems. The deal includes roughly $8.5 billion in financial commitments covering purchases of memory from Micron’s plant in Manassas, Virginia.
-
-
-
- more…
-- [原文連結](https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/)
 
 ---
 
