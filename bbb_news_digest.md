@@ -1,5 +1,14 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-17T22:36:14.179612+00:00
+> 更新時間：2026-12-18T01:57:38.098235+00:00
+
+### 🚀 AI server tracker: Taiwan AI server build suppliers extend revenue growth in November 2026
+- **題材**: `AI伺服器` | **重要性**: `83`
+- **來源**: Digitimes (2026-12-16T16:36:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Demand for AI servers kept revenue rising across Taiwan's server supply chain in November 2026, with five segments posting combined year-over-year gains ranging from 47% to 95%.
+- [原文連結](https://www.digitimes.com/news/a20261215VL223/revenue-taiwan-2026-growth-digitimes.html)
+
+---
 
 ### ⚖️ MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case
 - **題材**: `半導體先進製程` | **重要性**: `83`
@@ -10,8 +19,17 @@
 
 ---
 
+### ⚖️ TSMC raises 2nm SRAM cell current by 7% as A14 advances
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-16T17:05:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: TSMC has increased the cell current of static random-access memory (SRAM) on its production 2nm (N2) platform by 7% without a reported yield penalty, while developing smaller SRAM cells for its next-generation A14 process.
+- [原文連結](https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html)
+
+---
+
 ### ⚖️ TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle
-- **題材**: `半導體先進製程` | **重要性**: `78`
+- **題材**: `半導體先進製程` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-14T22:45:14Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: As the US tightens AI chip export controls, Chinese companies are finding it harder to continue outsourcing wafer production to TSMC, while also facing restrictions on HBM and advanced packaging resources outside China. Supply chain sources said China's AI ch…
@@ -19,21 +37,12 @@
 
 ---
 
-### ⚖️ Amigo Technology moves into AI optical transceivers, targets 800G mass production by end-2026
-- **題材**: `光通訊與矽光子` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-11T00:55:18Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Taiwanese networking equipment maker Amigo Technology is branching out from Wi-Fi and mobile communications products into high-speed optical communications for AI data centers, with mass production of 800G optical transceiver modules slated to begin by the en…
-- [原文連結](https://www.digitimes.com/news/a20261211PD202/data-production-communications-genai-taiwan.html)
-
----
-
-### 🚀 Taiwan LED makers Epileds, AOT target optical communications and automotive growth
-- **題材**: `光通訊與矽光子` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-10T23:52:08Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Taiwan LED makers Epileds and AOT are reducing low-margin traditional consumer backlight operations and focusing on automotive lighting and displays, as well as niche sensing applications. The companies are also expanding into high-speed optical communication…
-- [原文連結](https://www.digitimes.com/news/a20261210PD215/epileds-taiwan-aot-communications-automotive.html)
+### ⚖️ Samsung, TSMC, Tesla compete for engineers in Texas
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-12T06:19:29Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The cons…
+- [原文連結](https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html)
 
 ---
 
@@ -64,39 +73,21 @@
 
 ---
 
-### ⚖️ Rapidus unveils chiplet prototype with eight HBM stacks
-- **題材**: `半導體先進製程` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-10T09:11:19Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Japan's Rapidus unveiled a chiplet prototype combining eight high-bandwidth memory (HBM) stacks and two logic chips at SEMICON Japan 2026, as the company develops advanced packaging technology alongside its planned 2nm foundry business.
-- [原文連結](https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html)
-
----
-
-### 🚀 Siward targets 1.6T optical communications with NT$200 million capacity expansion
+### ⚖️ Amigo Technology moves into AI optical transceivers, targets 800G mass production by end-2026
 - **題材**: `光通訊與矽光子` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-10T03:32:34Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Siward Crystal Technology president Jung-meng Tseng said the quartz component maker plans to invest NT$200 million (US$6.1 million) in 2027 to expand optical communications capacity, targeting monthly output of 2 million units. Production of its 312.5MHz osci…
-- [原文連結](https://www.digitimes.com/news/a20261209PD238/communications-siward-2027-quartz-component.html)
+- **來源**: Digitimes (2026-12-11T00:55:18Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Taiwanese networking equipment maker Amigo Technology is branching out from Wi-Fi and mobile communications products into high-speed optical communications for AI data centers, with mass production of 800G optical transceiver modules slated to begin by the en…
+- [原文連結](https://www.digitimes.com/news/a20261211PD202/data-production-communications-genai-taiwan.html)
 
 ---
 
 ### ⚖️ Samsung reportedly fast-tracks 48GB HBM4E to March 2027
-- **題材**: `HBM記憶體` | **重要性**: `67`
+- **題材**: `AI伺服器` | **重要性**: `67`
 - **來源**: Tom's Hardware UK (2026-12-15T11:35:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.
 - [原文連結](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts)
-
----
-
-### 🚀 Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume
-- **題材**: `半導體先進製程` | **重要性**: `67`
-- **來源**: Tom's Hardware UK (2026-12-10T11:00:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: The foundry wants to use a digital twin in an effort to cut the time needed to bring chips to market.
-- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume)
 
 ---
 
@@ -127,39 +118,21 @@
 
 ---
 
+### ⚖️ Samsung narrows SK Hynix's HBM lead to 9 points
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-14T08:07:26Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market to nine percentage points in the third quarter of 2026, down from 33 points a year earlier, while expanding sales of its HBM4 memory chips.
+- [原文連結](https://www.digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html)
+
+---
+
 ### ⚖️ Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips
 - **題材**: `AI伺服器` | **重要性**: `63`
 - **來源**: Digitimes (2026-12-14T07:50:13Z)
 - **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Tencent's Hy4-flash and Alibaba's Qwen4-35B-A3B carry the numerical fingerprint of Nvidia's export-controlled Blackwell GPUs, according to former OpenAI researcher Will DePue. That makes six Chinese AI labs whose latest open-weight models appear to have been …
 - [原文連結](https://www.digitimes.com/news/a20261214VL204/tencent-alibaba-nvidia-blackwell-chips.html)
-
----
-
-### ⚖️ Samsung, SK Hynix, Micron to showcase AI memory at CES 2027
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-10T10:19:05Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics, SK Hynix, and Micron Technology are expected to showcase next-generation memory products at CES 2027 in Las Vegas, as competition for AI server memory expands beyond high-bandwidth memory (HBM) to low-power modules and higher-capacity DRA…
-- [原文連結](https://www.digitimes.com/news/a20261209VL242/samsung-sk-hynix-micron-ces-2027.html)
-
----
-
-### 🚀 Ligitek bets on silicon photonics, AI imaging, energy engineering to drive 2027 growth
-- **題材**: `光通訊與矽光子` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-10T01:02:07Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: LED packaging supplier Ligitek Electronics has completed a phase of its organizational and production line transformation and will focus on three major growth engines from 2027: silicon photonics-based optical communications, intelligent image recognition, an…
-- [原文連結](https://www.digitimes.com/news/a20261209PD219/ligitek-led-packaging-silicon-2027-growth.html)
-
----
-
-### ⚖️ Micron seeks HBM designers in Seoul
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-10T00:40:50Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Micron Technology has advertised three high-bandwidth memory (HBM) engineering positions in Seoul, including a senior architecture role that would allow an experienced engineer to design DRAM circuits for the US chipmaker without leaving South Korea. The recr…
-- [原文連結](https://www.digitimes.com/news/a20261209VL240/micron-hbm-design-dram-sk-hynix.html)
 
 ---
 
@@ -184,6 +157,37 @@
 
 Micron will begin manufacturing LPDDR5X memory for Apple at its plant in Manassas, Virginia, in 2…
 - [原文連結](https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/)
+
+---
+
+### 🚀 Samsung could partner with Google to develop its next-gen chips, and the deal could bring serious benefits to both tech giants
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: Android Central (2026-12-16T14:42:20Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung is tipped to join Google as the designer and manufacturer of its next-gen chipsets.
+- [原文連結](https://www.androidcentral.com/apps-software/samsung-could-partner-with-google-to-develop-its-next-gen-chips-and-the-deal-could-bring-serious-benefits-to-both-tech-giants)
+
+---
+
+### 🚀 Micron and Apple expand partnership with American-made memory
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: Apple Newsroom (2026-12-16T14:29:14Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.
+- [原文連結](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
+
+---
+
+### ⚖️ Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing
+- **題材**: `HBM記憶體` | **重要性**: `60`
+- **來源**: 9to5Mac (2026-12-16T14:24:59Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Apple and Micron have announced plans to develop US-made memory for Apple’s own 5G modems. The deal includes roughly $8.5 billion in financial commitments covering purchases of memory from Micron’s plant in Manassas, Virginia.
+
+
+
+ more…
+- [原文連結](https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/)
 
 ---
 
