@@ -1,48 +1,10 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-18T15:37:07.764947+00:00",
+  "generated_at": "2026-12-18T17:55:19.212156+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
-  "total_count": 70,
+  "total_count": 67,
   "items": [
-    {
-      "id": "ade74ea2a74f20e1",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "AI server tracker: Taiwan AI server build suppliers extend revenue growth in November 2026",
-      "summary": "Demand for AI servers kept revenue rising across Taiwan's server supply chain in November 2026, with five segments posting combined year-over-year gains ranging from 47% to 95%.",
-      "original_title": "AI server tracker: Taiwan AI server build suppliers extend revenue growth in November 2026",
-      "url": "https://www.digitimes.com/news/a20261215VL223/revenue-taiwan-2026-growth-digitimes.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-16T16:36:00Z",
-      "importance": 83,
-      "impact": "positive",
-      "timeframe": "short_to_mid_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
     {
       "id": "8a571395c06f77ed",
       "dataset": "market_news",
@@ -191,6 +153,44 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "738349d4716e7b43",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "The Dow is on track to erase its 2026 losses as chip stocks surge",
+      "summary": "US stocks soared in Thursday trading as tech stocks roared back following Commerce Secretary Howard Lutnick’s Senate hearing, while investors awaited Micron's (MU) earnings.The Dow Jones Industrial Average (^DJI) gained 2%, or over 950 points, while the S&P 5…",
+      "original_title": "The Dow is on track to erase its 2026 losses as chip stocks surge",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-17T17:49:08Z",
+      "importance": 70,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "7bc1d42be8928b60",
@@ -345,44 +345,6 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "6201f12f071865e6",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Samsung will invest up to $96 billion more to set up chip factories in the US",
-      "summary": "Samsung has announced that it will drastically expand its US semiconductor manufacturing capacity by building three additional chip fabrication plants in Texas. The company is raising its investment in the state from an earlier pledge of $37 billion to up to …",
-      "original_title": "Samsung will invest up to $96 billion more to set up chip factories in the US",
-      "url": "https://www.sammobile.com/news/samsung-invest-usd-96-billion-more-set-up-chip-factories-usa/",
-      "source": "SamMobile",
-      "domain": "sammobile.com",
-      "published_at": "2026-12-17T09:40:09Z",
-      "importance": 65,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "60368b5b124a5f7d",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -416,44 +378,6 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "e4f940c922efc125",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March",
-      "summary": "Apple’s first order of business for 2027 is to fill out the iPhone 18 generation with the vanilla and affordable “e” models, plus launching the new Air. The three new models are expected to launch in the spring. Chinese publication Economic Daily News reports…",
-      "original_title": "Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March",
-      "url": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php",
-      "source": "GSMArena.com",
-      "domain": "gsmarena.com",
-      "published_at": "2026-12-15T15:47:02Z",
-      "importance": 65,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "1b0e950ada80ec89",
@@ -579,6 +503,44 @@
       "domain": "tomshardware.com",
       "published_at": "2026-12-15T11:35:00Z",
       "importance": 62,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "6a42a500ac8b722b",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Save $700 on Nvidia's mighty RTX Pro 6000 Blackwell Max-Q Edition GPU",
+      "summary": "This is what serious AI processing power looks like — Nvidia's monstrously powerful Nvidia RTX Pro 6000 Blackwell Max-Q Edition gets a $700 price cut.",
+      "original_title": "Save $700 on Nvidia's mighty RTX Pro 6000 Blackwell Max-Q Edition GPU",
+      "url": "https://www.techradar.com/pro/one-of-the-most-powerful-workstation-gpus-in-the-universe-just-got-cheaper-save-usd700-on-nvidias-rtx-pro-6000-blackwell-max-q-edition",
+      "source": "TechRadar",
+      "domain": "techradar.com",
+      "published_at": "2026-12-17T16:19:14Z",
+      "importance": 60,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -903,6 +865,44 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "e4f940c922efc125",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March",
+      "summary": "Apple’s first order of business for 2027 is to fill out the iPhone 18 generation with the vanilla and affordable “e” models, plus launching the new Air. The three new models are expected to launch in the spring. Chinese publication Economic Daily News reports…",
+      "original_title": "Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March",
+      "url": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php",
+      "source": "GSMArena.com",
+      "domain": "gsmarena.com",
+      "published_at": "2026-12-15T15:47:02Z",
+      "importance": 60,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "c25a62767a3b7629",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1088,6 +1088,44 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "d2475630afcfc8ae",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "cornerstone-forge 0.4.0",
+      "summary": "PhotonForge implementation of Cornerstone's silicon photonics PDKs",
+      "original_title": "cornerstone-forge 0.4.0",
+      "url": "https://pypi.org/project/cornerstone-forge/",
+      "source": "Pypi.org",
+      "domain": "pypi.org",
+      "published_at": "2026-12-17T16:29:00Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "6706167295f5a71f",
@@ -1277,41 +1315,6 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "34259ab8e4b115ef",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Firmware-Bug: Leistung einiger Micron-SSDs bricht nach 65.535 Betriebsstunden ein",
-      "summary": "Ein saturierter 16-Bit-Zähler bei einigen SSDs verursacht drastische Leistungseinbrüche. Micron selbst hilft teils nur über Umwege. (Solid State Drive, Speichermedien)",
-      "original_title": "Firmware-Bug: Leistung einiger Micron-SSDs bricht nach 65.535 Betriebsstunden ein",
-      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Ffirmware-bug-leistung-einiger-micron-ssds-bricht-nach-65-535-betriebsstunden-ein-2612-216447.html&referer=https%3A%2F%2Ft.co%2F845c28e2fe",
-      "source": "Golem.de",
-      "domain": "golem.de",
-      "published_at": "2026-12-16T10:31:01Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "25405a812e3a9fda",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1388,44 +1391,6 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "9a291d1d9b093716",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "OPEC秘书长：石油投资缺口巨大，未来25年需累计投资17.7万亿美元",
-      "summary": "在近期举行的一场OPEC能源对话会议上，OPEC秘书长海瑟姆·盖斯表示，为满足未来的石油需求，2026年至2050年间将需要累计投资17.7万亿美元。国际能源署（IEA）预计到2050年，全球能源需求将增长23%，其中石油和天然气在能源结构中的合计占比预计将保持在55%左右。同时，石油预计仍将在能源结构中保持最大份额，到2050年全球需求将达到约1.24亿桶/日。（财联社）",
-      "original_title": "OPEC秘书长：石油投资缺口巨大，未来25年需累计投资17.7万亿美元",
-      "url": "https://36kr.com/newsflashes/4114495257347845?f=rss",
-      "source": "36kr.com",
-      "domain": "36kr.com",
-      "published_at": "2026-12-16T06:01:00Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "cc7d5c8d36a379a1",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1497,79 +1462,6 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "b8c97797a2cf0d96",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "summary": "an ultra low-latency, Fibonacci Forest memory allocator  - rfgplk/fibmalloc",
-      "original_title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "url": "https://github.com/rfgplk/fibmalloc",
-      "source": "Github.com",
-      "domain": "github.com",
-      "published_at": "2026-12-15T17:26:23Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "2db7cdf41a2fb236",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "4 Big Changes Coming To The Mac In 2027",
-      "summary": "2026 was a year of big changes for Apple products, and 2027 looks to be no different, with these four substantial changes coming to the Mac line.",
-      "original_title": "4 Big Changes Coming To The Mac In 2027",
-      "url": "https://www.bgr.com/2346435/big-changes-coming-mac-2027/",
-      "source": "BGR",
-      "domain": "bgr.com",
-      "published_at": "2026-12-15T16:17:00Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "f4ea66730bea0fe1",
@@ -2066,6 +1958,79 @@
       "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "b8c97797a2cf0d96",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "summary": "an ultra low-latency, Fibonacci Forest memory allocator  - rfgplk/fibmalloc",
+      "original_title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "source": "Github.com",
+      "domain": "github.com",
+      "published_at": "2026-12-15T17:26:23Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "2db7cdf41a2fb236",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "4 Big Changes Coming To The Mac In 2027",
+      "summary": "2026 was a year of big changes for Apple products, and 2027 looks to be no different, with these four substantial changes coming to the Mac line.",
+      "original_title": "4 Big Changes Coming To The Mac In 2027",
+      "url": "https://www.bgr.com/2346435/big-changes-coming-mac-2027/",
+      "source": "BGR",
+      "domain": "bgr.com",
+      "published_at": "2026-12-15T16:17:00Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "ead009580d03a766",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2140,82 +2105,6 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "9f7de962ae6e03cf",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Now’s the Time to Apply to Speak at SaaStr AI 2027 (AgentFest): Who Last Took the Stage, and Who We Want Next",
-      "summary": "SaaStr AI Annual 2027 (“Agentfest”) is May 11-12, 2027 at the San Mateo County Event Center in the SF Bay Area. Applications to speak or lead a roundtable are open now. Every year the same thing happens. The best operators wait until March to apply, and by th…",
-      "original_title": "Now’s the Time to Apply to Speak at SaaStr AI 2027 (AgentFest): Who Last Took the Stage, and Who We Want Next",
-      "url": "https://www.saastr.com/nows-the-time-to-apply-to-speak-at-saastr-ai-2027-agentfest-who-last-took-the-stage-and-who-we-want-next/",
-      "source": "Saastr.com",
-      "domain": "saastr.com",
-      "published_at": "2026-12-15T13:00:05Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "dd0c902e22628da5",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "NVIDIA TensorRT-LLM & NeMo RL Become the Engines That Accelerate Vera Rubin in RL Training Workflows as MLPerf v6.1 Benchmarks Show Complete Domination in Qwen 3.5 397B GRPO",
-      "summary": "NVIDIA's Vera Rubin servers continue to offer the fastest performance in MLPerf benchmarks, this time in RL Training with TensorRT-LLM as the rollout engine. MLPerf v6.1's Latest RL Training Benchmarks Are Out With Qwen 3.5 397B GRPO Being The Centerpiece Tha…",
-      "original_title": "NVIDIA TensorRT-LLM & NeMo RL Become the Engines That Accelerate Vera Rubin in RL Training Workflows as MLPerf v6.1 Benchmarks Show Complete Domination in Qwen 3.5 397B GRPO",
-      "url": "https://wccftech.com/nvidia-tensorrt-llm-nemo-rl-become-engines-that-accelerate-vera-rubin-in-rl-training/",
-      "source": "Wccftech",
-      "domain": "wccftech.com",
-      "published_at": "2026-12-14T20:45:33Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "f248eaaff82c23bd",

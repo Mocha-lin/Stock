@@ -1,14 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-18T15:37:07.764947+00:00
-
-### 🚀 AI server tracker: Taiwan AI server build suppliers extend revenue growth in November 2026
-- **題材**: `AI伺服器` | **重要性**: `83`
-- **來源**: Digitimes (2026-12-16T16:36:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Demand for AI servers kept revenue rising across Taiwan's server supply chain in November 2026, with five segments posting combined year-over-year gains ranging from 47% to 95%.
-- [原文連結](https://www.digitimes.com/news/a20261215VL223/revenue-taiwan-2026-growth-digitimes.html)
-
----
+> 更新時間：2026-12-18T17:55:19.212156+00:00
 
 ### ⚠️ Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage
 - **題材**: `光通訊與矽光子` | **重要性**: `78`
@@ -43,6 +34,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: As the US tightens AI chip export controls, Chinese companies are finding it harder to continue outsourcing wafer production to TSMC, while also facing restrictions on HBM and advanced packaging resources outside China. Supply chain sources said China's AI ch…
 - [原文連結](https://www.digitimes.com/news/a20261214PD229/ai-chip-capacity-tsmc-smic-huawei.html)
+
+---
+
+### 🚀 The Dow is on track to erase its 2026 losses as chip stocks surge
+- **題材**: `半導體先進製程` | **重要性**: `70`
+- **來源**: Yahoo Entertainment (2026-12-17T17:49:08Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: US stocks soared in Thursday trading as tech stocks roared back following Commerce Secretary Howard Lutnick’s Senate hearing, while investors awaited Micron's (MU) earnings.The Dow Jones Industrial Average (^DJI) gained 2%, or over 950 points, while the S&P 5…
+- [原文連結](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html)
 
 ---
 
@@ -82,30 +82,12 @@
 
 ---
 
-### ⚖️ Samsung will invest up to $96 billion more to set up chip factories in the US
-- **題材**: `半導體先進製程` | **重要性**: `65`
-- **來源**: SamMobile (2026-12-17T09:40:09Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung has announced that it will drastically expand its US semiconductor manufacturing capacity by building three additional chip fabrication plants in Texas. The company is raising its investment in the state from an earlier pledge of $37 billion to up to …
-- [原文連結](https://www.sammobile.com/news/samsung-invest-usd-96-billion-more-set-up-chip-factories-usa/)
-
----
-
 ### 🚀 Asian stock markets climb amid renewed faith in AI boom
 - **題材**: `HBM記憶體` | **重要性**: `65`
 - **來源**: Al Jazeera English (2026-12-17T06:40:48Z)
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Taiwan leads rally as Asian markets follow gains on Wall Street.
 - [原文連結](https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom)
-
----
-
-### ⚖️ Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March
-- **題材**: `半導體先進製程` | **重要性**: `65`
-- **來源**: GSMArena.com (2026-12-15T15:47:02Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Apple’s first order of business for 2027 is to fill out the iPhone 18 generation with the vanilla and affordable “e” models, plus launching the new Air. The three new models are expected to launch in the spring. Chinese publication Economic Daily News reports…
-- [原文連結](https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php)
 
 ---
 
@@ -142,6 +124,15 @@
 - **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.
 - [原文連結](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts)
+
+---
+
+### ⚖️ Save $700 on Nvidia's mighty RTX Pro 6000 Blackwell Max-Q Edition GPU
+- **題材**: `AI伺服器` | **重要性**: `60`
+- **來源**: TechRadar (2026-12-17T16:19:14Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: This is what serious AI processing power looks like — Nvidia's monstrously powerful Nvidia RTX Pro 6000 Blackwell Max-Q Edition gets a $700 price cut.
+- [原文連結](https://www.techradar.com/pro/one-of-the-most-powerful-workstation-gpus-in-the-universe-just-got-cheaper-save-usd700-on-nvidias-rtx-pro-6000-blackwell-max-q-edition)
 
 ---
 
@@ -184,6 +175,19 @@ Micron will begin manufacturing LPDDR5X memory for Apple at its plant in Manassa
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.
 - [原文連結](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
+
+---
+
+### ⚖️ Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing
+- **題材**: `HBM記憶體` | **重要性**: `60`
+- **來源**: 9to5Mac (2026-12-16T14:24:59Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Apple and Micron have announced plans to develop US-made memory for Apple’s own 5G modems. The deal includes roughly $8.5 billion in financial commitments covering purchases of memory from Micron’s plant in Manassas, Virginia.
+
+
+
+ more…
+- [原文連結](https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/)
 
 ---
 
