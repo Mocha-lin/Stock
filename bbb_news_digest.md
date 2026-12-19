@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-18T22:30:46.229835+00:00
+> 更新時間：2026-12-19T01:55:01.234814+00:00
 
 ### ⚠️ Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage
 - **題材**: `光通訊與矽光子` | **重要性**: `78`
@@ -19,21 +19,21 @@
 
 ---
 
+### 🚀 Micron forecasts second-quarter revenue above estimates on steady memory chip demand
+- **題材**: `HBM記憶體` | **重要性**: `75`
+- **來源**: CNA (2026-12-17T21:03:26Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Dec 17 : Micron Technology forecast second-quarter revenue above Wall Street expectations on Thursday, indicating strong demand for memory chips used in AI data centers.The largest US memory chipmaker forecast second-quarter revenue of $68 billion, plus or mi…
+- [原文連結](https://www.channelnewsasia.com/business/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-demand-6724116)
+
+---
+
 ### 🚀 SK Hynix boosts HBM output despite DRAM price surge
 - **題材**: `HBM記憶體` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-17T04:16:21Z)
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: SK Hynix is expanding high-bandwidth memory (HBM) production despite a surge in conventional DRAM prices, as the South Korean chipmaker seeks to defend its market leadership and meet long-term demand from major customers.
 - [原文連結](https://www.digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-production.html)
-
----
-
-### ⚖️ TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-14T22:45:14Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: As the US tightens AI chip export controls, Chinese companies are finding it harder to continue outsourcing wafer production to TSMC, while also facing restrictions on HBM and advanced packaging resources outside China. Supply chain sources said China's AI ch…
-- [原文連結](https://www.digitimes.com/news/a20261214PD229/ai-chip-capacity-tsmc-smic-huawei.html)
 
 ---
 
@@ -52,15 +52,6 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Berthold Schmidt, chief technology officer (CTO) of German laser and high-tech equipment giant Trumpf, outlined the company's global semiconductor strategy on December 10, highlighting its latest laser applications in co-packaged optics (CPO) and synthetic di…
 - [原文連結](https://www.digitimes.com/news/a20261211PD224/laser-cpo-packaging-technology-cooling.html)
-
----
-
-### ⚖️ Amigo Technology moves into AI optical transceivers, targets 800G mass production by end-2026
-- **題材**: `光通訊與矽光子` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-11T00:55:18Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Taiwanese networking equipment maker Amigo Technology is branching out from Wi-Fi and mobile communications products into high-speed optical communications for AI data centers, with mass production of 800G optical transceiver modules slated to begin by the en…
-- [原文連結](https://www.digitimes.com/news/a20261211PD202/data-production-communications-genai-taiwan.html)
 
 ---
 
@@ -109,21 +100,30 @@
 
 ---
 
-### ⚠️ HBM hybrid bonding could slip to HBM5
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-11T02:05:43Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (HBM) until HBM5, prolonging the use of conventional chip-stacking technologies at Samsung Electronics and SK Hynix.
-- [原文連結](https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html)
-
----
-
 ### ⚖️ Samsung reportedly fast-tracks 48GB HBM4E to March 2027
 - **題材**: `AI伺服器` | **重要性**: `62`
 - **來源**: Tom's Hardware UK (2026-12-15T11:35:00Z)
 - **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.
 - [原文連結](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts)
+
+---
+
+### ⚖️ Nvidia will halt GPU sales to some 'regional cloud providers' as Jensen Huang says chipmaker will instead provide "integrated computer systems"
+- **題材**: `AI伺服器` | **重要性**: `60`
+- **來源**: TechRadar (2026-12-18T01:05:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Nvidia won't sell Vera Rubin outright to regional clouds anymore: it will own the racks, inspect them and track every GPU.
+- [原文連結](https://www.techradar.com/pro/nvidia-will-halt-gpu-sales-to-some-regional-cloud-providers-as-jensen-huang-says-chipmaker-will-instead-provide-integrated-computer-systems)
+
+---
+
+### ⚖️ From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production
+- **題材**: `AI伺服器` | **重要性**: `60`
+- **來源**: Theregister.com (2026-12-18T01:00:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SPONSORED FEATURE: Organizations shouldn't have to treat complex whole-rack AI as a series of components, says ASUS. That's what its factory validation and testing is for.
+- [原文連結](https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457)
 
 ---
 

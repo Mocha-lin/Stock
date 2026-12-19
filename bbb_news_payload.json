@@ -1,9 +1,9 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-18T22:30:46.229835+00:00",
+  "generated_at": "2026-12-19T01:55:01.234814+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
-  "total_count": 67,
+  "total_count": 68,
   "items": [
     {
       "id": "8a571395c06f77ed",
@@ -82,6 +82,41 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
+      "id": "a176f79f8970892e",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
+      "summary": "Dec 17 : Micron Technology forecast second-quarter revenue above Wall Street expectations on Thursday, indicating strong demand for memory chips used in AI data centers.The largest US memory chipmaker forecast second-quarter revenue of $68 billion, plus or mi…",
+      "original_title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
+      "url": "https://www.channelnewsasia.com/business/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-demand-6724116",
+      "source": "CNA",
+      "domain": "channelnewsasia.com",
+      "published_at": "2026-12-17T21:03:26Z",
+      "importance": 75,
+      "impact": "positive",
+      "timeframe": "short_to_mid_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
       "id": "a8bf20ad19fd29c5",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -115,44 +150,6 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "423db91fa0274b59",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle",
-      "summary": "As the US tightens AI chip export controls, Chinese companies are finding it harder to continue outsourcing wafer production to TSMC, while also facing restrictions on HBM and advanced packaging resources outside China. Supply chain sources said China's AI ch…",
-      "original_title": "TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle",
-      "url": "https://www.digitimes.com/news/a20261214PD229/ai-chip-capacity-tsmc-smic-huawei.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-14T22:45:14Z",
-      "importance": 73,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "738349d4716e7b43",
@@ -204,44 +201,6 @@
       "source": "Digitimes",
       "domain": "digitimes.com",
       "published_at": "2026-12-14T01:49:51Z",
-      "importance": 68,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "47bcc47634c9135d",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Amigo Technology moves into AI optical transceivers, targets 800G mass production by end-2026",
-      "summary": "Taiwanese networking equipment maker Amigo Technology is branching out from Wi-Fi and mobile communications products into high-speed optical communications for AI data centers, with mass production of 800G optical transceiver modules slated to begin by the en…",
-      "original_title": "Amigo Technology moves into AI optical transceivers, targets 800G mass production by end-2026",
-      "url": "https://www.digitimes.com/news/a20261211PD202/data-production-communications-genai-taiwan.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-11T00:55:18Z",
       "importance": 68,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -456,41 +415,6 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "8f7253a3edc40a64",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "HBM hybrid bonding could slip to HBM5",
-      "summary": "Particle contamination during wafer dicing could delay widespread adoption of hybrid bonding in high-bandwidth memory (HBM) until HBM5, prolonging the use of conventional chip-stacking technologies at Samsung Electronics and SK Hynix.",
-      "original_title": "HBM hybrid bonding could slip to HBM5",
-      "url": "https://www.digitimes.com/news/a20261210VL233/hbm-wafer-adoption-equipment-production.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-11T02:05:43Z",
-      "importance": 63,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "81a3d9a4d9ebfb12",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -503,6 +427,82 @@
       "domain": "tomshardware.com",
       "published_at": "2026-12-15T11:35:00Z",
       "importance": 62,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "d3415e563bbe6f3c",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Nvidia will halt GPU sales to some 'regional cloud providers' as Jensen Huang says chipmaker will instead provide \"integrated computer systems\"",
+      "summary": "Nvidia won't sell Vera Rubin outright to regional clouds anymore: it will own the racks, inspect them and track every GPU.",
+      "original_title": "Nvidia will halt GPU sales to some 'regional cloud providers' as Jensen Huang says chipmaker will instead provide \"integrated computer systems\"",
+      "url": "https://www.techradar.com/pro/nvidia-will-halt-gpu-sales-to-some-regional-cloud-providers-as-jensen-huang-says-chipmaker-will-instead-provide-integrated-computer-systems",
+      "source": "TechRadar",
+      "domain": "techradar.com",
+      "published_at": "2026-12-18T01:05:00Z",
+      "importance": 60,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "79ba04210d765796",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
+      "summary": "SPONSORED FEATURE: Organizations shouldn't have to treat complex whole-rack AI as a series of components, says ASUS. That's what its factory validation and testing is for.",
+      "original_title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
+      "source": "Theregister.com",
+      "domain": "theregister.com",
+      "published_at": "2026-12-18T01:00:00Z",
+      "importance": 60,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -827,44 +827,6 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "f32120704d7eb73a",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors",
-      "summary": "A foundry-compatible germanium-on-silicon photodetector achieves data rates up to 520 Gbps, combining exceptional bandwidth, quantum efficiency and optical-power tolerance for next-generation high-speed optical communications.",
-      "original_title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors",
-      "url": "https://www.nature.com/articles/s41586-026-11314-9",
-      "source": "Nature.com",
-      "domain": "nature.com",
-      "published_at": "2026-12-16T00:00:00Z",
-      "importance": 60,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "e4f940c922efc125",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1090,6 +1052,44 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "67a51ce735e6f702",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Alleged iPhone 18 Dummy Ditches the Camera Bump",
+      "summary": "Apple's upcoming iPhone 18 could feature a redesigned rear camera without a pill-shaped bump, based on images of an alleged ‌iPhone 18‌ dummy model shared by Max Tech's Vadim Yuryev.\n\n\n\n\n\nThe dummy model has the same two vertical camera lenses as the iPhone 1…",
+      "original_title": "Alleged iPhone 18 Dummy Ditches the Camera Bump",
+      "url": "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/",
+      "source": "MacRumors",
+      "domain": "macrumors.com",
+      "published_at": "2026-12-18T00:09:50Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "848f9ec9e8157612",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1277,6 +1277,44 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "9a7a2f80886d7845",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Announcing YC Top Companies 2026",
+      "summary": "Today we're excited to share the 2026 YC Top Companies list. The list includes the 100 most valuable private YC companies as of November 1, 2026.",
+      "original_title": "Announcing YC Top Companies 2026",
+      "url": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies",
+      "source": "Hacker News",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-16T17:29:00Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "215f3e8420f8b63c",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1391,6 +1429,41 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "34259ab8e4b115ef",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Firmware-Bug: Leistung einiger Micron-SSDs bricht nach 65.535 Betriebsstunden ein",
+      "summary": "Ein saturierter 16-Bit-Zähler bei einigen SSDs verursacht drastische Leistungseinbrüche. Micron selbst hilft teils nur über Umwege. (Solid State Drive, Speichermedien)",
+      "original_title": "Firmware-Bug: Leistung einiger Micron-SSDs bricht nach 65.535 Betriebsstunden ein",
+      "url": "https://www.golem.de/sonstiges/zustimmung/auswahl.html?from=https%3A%2F%2Fwww.golem.de%2Fnews%2Ffirmware-bug-leistung-einiger-micron-ssds-bricht-nach-65-535-betriebsstunden-ein-2612-216447.html&referer=https%3A%2F%2Ft.co%2F845c28e2fe",
+      "source": "Golem.de",
+      "domain": "golem.de",
+      "published_at": "2026-12-16T10:31:01Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "25405a812e3a9fda",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1440,6 +1513,82 @@
       "source": "Free Malaysia Today",
       "domain": "freemalaysiatoday.com",
       "published_at": "2026-12-16T06:09:29Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "9a291d1d9b093716",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "OPEC秘书长：石油投资缺口巨大，未来25年需累计投资17.7万亿美元",
+      "summary": "在近期举行的一场OPEC能源对话会议上，OPEC秘书长海瑟姆·盖斯表示，为满足未来的石油需求，2026年至2050年间将需要累计投资17.7万亿美元。国际能源署（IEA）预计到2050年，全球能源需求将增长23%，其中石油和天然气在能源结构中的合计占比预计将保持在55%左右。同时，石油预计仍将在能源结构中保持最大份额，到2050年全球需求将达到约1.24亿桶/日。（财联社）",
+      "original_title": "OPEC秘书长：石油投资缺口巨大，未来25年需累计投资17.7万亿美元",
+      "url": "https://36kr.com/newsflashes/4114495257347845?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-16T06:01:00Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "f32120704d7eb73a",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors",
+      "summary": "A foundry-compatible germanium-on-silicon photodetector achieves data rates up to 520 Gbps, combining exceptional bandwidth, quantum efficiency and optical-power tolerance for next-generation high-speed optical communications.",
+      "original_title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors",
+      "url": "https://www.nature.com/articles/s41586-026-11314-9",
+      "source": "Nature.com",
+      "domain": "nature.com",
+      "published_at": "2026-12-16T00:00:00Z",
       "importance": 55,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -1885,44 +2034,6 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "3cf14b6a2f77d2f7",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Rivian’s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering",
-      "summary": "Rivian is going full-throttle on AI next year, prepping new hardware, revamping its in-car software and integrating new AI models and services into Rivian Assistant.",
-      "original_title": "Rivian’s 2027 AI Update Will Bring GPT-Live Voice, Claude, Starbucks Ordering",
-      "url": "https://www.cnet.com/home/electric-vehicles/rivian-ai-assistant-openai-gpt-live-claude-starbucks/",
-      "source": "CNET",
-      "domain": "cnet.com",
-      "published_at": "2026-12-11T01:14:12Z",
-      "importance": 55,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "cc7d5c8d36a379a1",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2105,6 +2216,82 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "af5740f1c6a34046",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "OPEC says it is working to guarantee stability for oil producers and buyers",
+      "summary": "The head of the oil production collective says it can help stabilise markets after a volatile year.",
+      "original_title": "OPEC says it is working to guarantee stability for oil producers and buyers",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers",
+      "source": "Al Jazeera English",
+      "domain": "aljazeera.com",
+      "published_at": "2026-12-15T13:35:13Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "9f7de962ae6e03cf",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Now’s the Time to Apply to Speak at SaaStr AI 2027 (AgentFest): Who Last Took the Stage, and Who We Want Next",
+      "summary": "SaaStr AI Annual 2027 (“Agentfest”) is May 11-12, 2027 at the San Mateo County Event Center in the SF Bay Area. Applications to speak or lead a roundtable are open now. Every year the same thing happens. The best operators wait until March to apply, and by th…",
+      "original_title": "Now’s the Time to Apply to Speak at SaaStr AI 2027 (AgentFest): Who Last Took the Stage, and Who We Want Next",
+      "url": "https://www.saastr.com/nows-the-time-to-apply-to-speak-at-saastr-ai-2027-agentfest-who-last-took-the-stage-and-who-we-want-next/",
+      "source": "Saastr.com",
+      "domain": "saastr.com",
+      "published_at": "2026-12-15T13:00:05Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "f248eaaff82c23bd",
@@ -2371,158 +2558,6 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "a63da801f1a76158",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "I tested RTX Spark and Snapdragon X2 Elite Extreme, and each chip wins a different fight",
-      "summary": "Nvidia's AI-focused laptop chips are here.",
-      "original_title": "I tested RTX Spark and Snapdragon X2 Elite Extreme, and each chip wins a different fight",
-      "url": "https://www.makeuseof.com/i-benchmarked-rtx-spark-snapdragon-x2-elite-extreme/",
-      "source": "MakeUseOf",
-      "domain": "makeuseof.com",
-      "published_at": "2026-12-11T20:30:16Z",
-      "importance": 50,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "dcba11f365ea4090",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Americans Are More Worried About Heating Bills Than Christmas Gifts",
-      "summary": "Heating and electricity costs have become top holiday budget stressors in the supposedly energy independent US.",
-      "original_title": "Americans Are More Worried About Heating Bills Than Christmas Gifts",
-      "url": "https://www.nakedcapitalism.com/2026/12/americans-are-more-worried-about-heating-bills-than-christmas-gifts.html",
-      "source": "Nakedcapitalism.com",
-      "domain": "nakedcapitalism.com",
-      "published_at": "2026-12-11T10:22:29Z",
-      "importance": 50,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "813145de8375c260",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-      "original_title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-      "source": "BBC News",
-      "domain": "bbc.co.uk",
-      "published_at": "2026-12-11T13:18:58Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "43b7518397803b57",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Reprogramming Kernels for Rubin",
-      "summary": "Rubin is here. Read what we learned optimizing LLM inference on it.",
-      "original_title": "Reprogramming Kernels for Rubin",
-      "url": "https://modal.com/blog/reprogramming-rubin",
-      "source": "Modal.com",
-      "domain": "modal.com",
-      "published_at": "2026-12-11T08:17:16Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     }
   ]
 }
