@@ -1,5 +1,14 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-19T01:55:01.234814+00:00
+> 更新時間：2026-12-19T05:50:42.963677+00:00
+
+### 🚀 Micron plans US$25B New York HBM packaging site
+- **題材**: `HBM記憶體` | **重要性**: `83`
+- **來源**: Digitimes (2026-12-18T04:15:14Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Micron plans to invest US$25 billion to build its first US advanced packaging site for future high-bandwidth memory (HBM) products, expanding its US manufacturing as memory chip demand surges and Washington pushes to reshore semiconductor production. The faci…
+- [原文連結](https://www.digitimes.com/news/a20261218VL208/micron-hbm-packaging-cleanroom-production.html)
+
+---
 
 ### ⚠️ Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage
 - **題材**: `光通訊與矽光子` | **重要性**: `78`
@@ -34,6 +43,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: SK Hynix is expanding high-bandwidth memory (HBM) production despite a surge in conventional DRAM prices, as the South Korean chipmaker seeks to defend its market leadership and meet long-term demand from major customers.
 - [原文連結](https://www.digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-production.html)
+
+---
+
+### 🚀 E2E Networks gains 4% as co adds over 1,000 NVIDIA GPUs to expand its AI computing capacity
+- **題材**: `AI伺服器` | **重要性**: `70`
+- **來源**: Economictimes.com (2026-12-18T04:16:37Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: E2E Networks commissioned its second NVIDIA B200 GPU cluster, adding over 1,000 Blackwell GPUs to its AI cloud infrastructure amid recent stock weakness.
+- [原文連結](https://m.economictimes.com/markets/stocks/news/e2e-networks-shares-in-focus-as-co-adds-over-1000-nvidia-gpus-to-expand-its-ai-computing-capacity/articleshow/136839179.cms)
 
 ---
 
@@ -101,11 +119,20 @@
 ---
 
 ### ⚖️ Samsung reportedly fast-tracks 48GB HBM4E to March 2027
-- **題材**: `AI伺服器` | **重要性**: `62`
+- **題材**: `HBM記憶體` | **重要性**: `62`
 - **來源**: Tom's Hardware UK (2026-12-15T11:35:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.
 - [原文連結](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts)
+
+---
+
+### 🚀 Spacex Wins by Nearly Monopolizing Latest and Greatest Chips – China Loses
+- **題材**: `AI伺服器` | **重要性**: `60`
+- **來源**: Next Big Future (2026-12-18T05:43:21Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: A popular video argues that AI has become a commodity, that Chinese labs have driven token prices below what US hyperscalers need, and that AI inference is now an energy arbitrage play won by whoever has the cheapest electricity. Half of that is right. The bo…
+- [原文連結](https://www.nextbigfuture.com/2026/12/spacex-wins-by-nearly-monopolizing-latest-and-greatest-chips-china-loses.html)
 
 ---
 
@@ -157,37 +184,6 @@
 
 Micron will begin manufacturing LPDDR5X memory for Apple at its plant in Manassas, Virginia, in 2…
 - [原文連結](https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/)
-
----
-
-### 🚀 Samsung could partner with Google to develop its next-gen chips, and the deal could bring serious benefits to both tech giants
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: Android Central (2026-12-16T14:42:20Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung is tipped to join Google as the designer and manufacturer of its next-gen chipsets.
-- [原文連結](https://www.androidcentral.com/apps-software/samsung-could-partner-with-google-to-develop-its-next-gen-chips-and-the-deal-could-bring-serious-benefits-to-both-tech-giants)
-
----
-
-### 🚀 Micron and Apple expand partnership with American-made memory
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: Apple Newsroom (2026-12-16T14:29:14Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.
-- [原文連結](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/)
-
----
-
-### ⚖️ Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing
-- **題材**: `HBM記憶體` | **重要性**: `60`
-- **來源**: 9to5Mac (2026-12-16T14:24:59Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Apple and Micron have announced plans to develop US-made memory for Apple’s own 5G modems. The deal includes roughly $8.5 billion in financial commitments covering purchases of memory from Micron’s plant in Manassas, Virginia.
-
-
-
- more…
-- [原文連結](https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/)
 
 ---
 
