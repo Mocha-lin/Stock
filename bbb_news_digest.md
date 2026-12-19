@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-19T05:50:42.963677+00:00
+> 更新時間：2026-12-19T14:52:43.345509+00:00
 
 ### 🚀 Micron plans US$25B New York HBM packaging site
 - **題材**: `HBM記憶體` | **重要性**: `83`
@@ -43,6 +43,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: SK Hynix is expanding high-bandwidth memory (HBM) production despite a surge in conventional DRAM prices, as the South Korean chipmaker seeks to defend its market leadership and meet long-term demand from major customers.
 - [原文連結](https://www.digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-production.html)
+
+---
+
+### 🚀 (PR) Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26
+- **題材**: `光通訊與矽光子` | **重要性**: `70`
+- **來源**: Techpowerup.com (2026-12-18T11:05:51Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: TrendForce's latest IC design industry research indicates that growing AI demand drove NVIDIA and Broadcom to achieve triple-digit YoY revenue growth in the third quarter of 2026, while suppliers specializing in interconnect and networking chips also benefite…
+- [原文連結](https://www.techpowerup.com/355924/global-top-ten-ic-design-houses-post-81-yoy-revenue-growth-in-3q26)
 
 ---
 
@@ -169,21 +178,6 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: 
 - [原文連結](https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx)
-
----
-
-### ⚖️ Apple Strikes $8.5 Billion US-Made Memory Deal for Future Modems
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: MacRumors (2026-12-16T14:43:44Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Apple's future 5G modems will feature memory manufactured in the United States under a new $8.5 billion deal with Micron, the two companies today announced.
-
-
-
-
-
-Micron will begin manufacturing LPDDR5X memory for Apple at its plant in Manassas, Virginia, in 2…
-- [原文連結](https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/)
 
 ---
 
