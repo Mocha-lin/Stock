@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-20T01:42:02.927565+00:00",
+  "generated_at": "2026-12-20T05:47:54.505189+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 70,
@@ -39,44 +39,6 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "8a571395c06f77ed",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage",
-      "summary": "Glass-fiber fabric maker Glotech said it successfully developed LowDK2 low-dielectric glass in 2026 and plans to submit samples for customer certification in 2027. The company aims to expand shipments of LowDK2 glass-fiber fabric and Q-glass in the second hal…",
-      "original_title": "Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage",
-      "url": "https://www.digitimes.com/news/a20261217PD221/glotech-shipments-2027-2026-price.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-17T04:15:41Z",
-      "importance": 78,
-      "impact": "negative",
-      "timeframe": "short_to_mid_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "e8bc20dd365ce1b6",
@@ -152,29 +114,32 @@
       "reason": "屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
-      "id": "a8bf20ad19fd29c5",
+      "id": "8a571395c06f77ed",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "SK Hynix boosts HBM output despite DRAM price surge",
-      "summary": "SK Hynix is expanding high-bandwidth memory (HBM) production despite a surge in conventional DRAM prices, as the South Korean chipmaker seeks to defend its market leadership and meet long-term demand from major customers.",
-      "original_title": "SK Hynix boosts HBM output despite DRAM price surge",
-      "url": "https://www.digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-production.html",
+      "theme": "光通訊與矽光子",
+      "title": "Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage",
+      "summary": "Glass-fiber fabric maker Glotech said it successfully developed LowDK2 low-dielectric glass in 2026 and plans to submit samples for customer certification in 2027. The company aims to expand shipments of LowDK2 glass-fiber fabric and Q-glass in the second hal…",
+      "original_title": "Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage",
+      "url": "https://www.digitimes.com/news/a20261217PD221/glotech-shipments-2027-2026-price.html",
       "source": "Digitimes",
       "domain": "digitimes.com",
-      "published_at": "2026-12-17T04:16:21Z",
+      "published_at": "2026-12-17T04:15:41Z",
       "importance": 73,
-      "impact": "positive",
+      "impact": "negative",
       "timeframe": "short_term",
       "tags": [
-        "HBM",
-        "記憶體"
+        "光通訊",
+        "CPO",
+        "矽光子"
       ],
       "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
       ],
       "related_models": [
         "003",
@@ -184,7 +149,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+      "reason": "屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "423db91fa0274b59",
@@ -337,6 +302,41 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "a8bf20ad19fd29c5",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "SK Hynix boosts HBM output despite DRAM price surge",
+      "summary": "SK Hynix is expanding high-bandwidth memory (HBM) production despite a surge in conventional DRAM prices, as the South Korean chipmaker seeks to defend its market leadership and meet long-term demand from major customers.",
+      "original_title": "SK Hynix boosts HBM output despite DRAM price surge",
+      "url": "https://www.digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-production.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-17T04:16:21Z",
+      "importance": 68,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "7bc1d42be8928b60",
@@ -2603,7 +2603,7 @@
       "source": "Pypi.org",
       "domain": "pypi.org",
       "published_at": "2026-12-13T04:40:23Z",
-      "importance": 50,
+      "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -2627,7 +2627,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     }
   ]
 }

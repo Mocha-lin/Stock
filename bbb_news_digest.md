@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-20T01:42:02.927565+00:00
+> 更新時間：2026-12-20T05:47:54.505189+00:00
 
 ### 🚀 Micron plans US$25B New York HBM packaging site
 - **題材**: `HBM記憶體` | **重要性**: `83`
@@ -7,15 +7,6 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Micron plans to invest US$25 billion to build its first US advanced packaging site for future high-bandwidth memory (HBM) products, expanding its US manufacturing as memory chip demand surges and Washington pushes to reshore semiconductor production. The faci…
 - [原文連結](https://www.digitimes.com/news/a20261218VL208/micron-hbm-packaging-cleanroom-production.html)
-
----
-
-### ⚠️ Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage
-- **題材**: `光通訊與矽光子` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-17T04:15:41Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Glass-fiber fabric maker Glotech said it successfully developed LowDK2 low-dielectric glass in 2026 and plans to submit samples for customer certification in 2027. The company aims to expand shipments of LowDK2 glass-fiber fabric and Q-glass in the second hal…
-- [原文連結](https://www.digitimes.com/news/a20261217PD221/glotech-shipments-2027-2026-price.html)
 
 ---
 
@@ -37,12 +28,12 @@
 
 ---
 
-### 🚀 SK Hynix boosts HBM output despite DRAM price surge
-- **題材**: `HBM記憶體` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-17T04:16:21Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: SK Hynix is expanding high-bandwidth memory (HBM) production despite a surge in conventional DRAM prices, as the South Korean chipmaker seeks to defend its market leadership and meet long-term demand from major customers.
-- [原文連結](https://www.digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-production.html)
+### ⚠️ Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-17T04:15:41Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Glass-fiber fabric maker Glotech said it successfully developed LowDK2 low-dielectric glass in 2026 and plans to submit samples for customer certification in 2027. The company aims to expand shipments of LowDK2 glass-fiber fabric and Q-glass in the second hal…
+- [原文連結](https://www.digitimes.com/news/a20261217PD221/glotech-shipments-2027-2026-price.html)
 
 ---
 
@@ -79,6 +70,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: US stocks soared in Thursday trading as tech stocks roared back following Commerce Secretary Howard Lutnick’s Senate hearing, while investors awaited Micron's (MU) earnings.The Dow Jones Industrial Average (^DJI) gained 2%, or over 950 points, while the S&P 5…
 - [原文連結](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html)
+
+---
+
+### 🚀 SK Hynix boosts HBM output despite DRAM price surge
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-17T04:16:21Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SK Hynix is expanding high-bandwidth memory (HBM) production despite a surge in conventional DRAM prices, as the South Korean chipmaker seeks to defend its market leadership and meet long-term demand from major customers.
+- [原文連結](https://www.digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-production.html)
 
 ---
 
