@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-20T05:47:54.505189+00:00
+> 更新時間：2026-12-20T15:03:51.308934+00:00
 
 ### 🚀 Micron plans US$25B New York HBM packaging site
 - **題材**: `HBM記憶體` | **重要性**: `83`
@@ -91,48 +91,12 @@
 
 ---
 
-### ⚖️ Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan
-- **題材**: `半導體先進製程` | **重要性**: `67`
-- **來源**: Tom's Hardware UK (2026-12-17T13:05:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung plans three more fabs in Taylor, Texas, raising its investment in the state to as much as $133 billion.
-- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support)
-
----
-
-### ⚖️ TSMC announces a $22.6 billion 2nm-capable fab in Texas
-- **題材**: `半導體先進製程` | **重要性**: `67`
-- **來源**: Tom's Hardware UK (2026-12-17T11:25:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: TSMC announces plans to build a $22.6-billion 2nm-capable fab in Brazos County, Texas.
-- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab)
-
----
-
 ### ⚠️ US government to extend Trump tariff refunds to small importers
 - **題材**: `總體風險` | **重要性**: `65`
 - **來源**: Al Jazeera English (2026-12-18T22:14:40Z)
 - **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Small importers previously excluded from the government's electronic tariff refund system will now be given access.
 - [原文連結](https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers)
-
----
-
-### ⚖️ Samsung will invest up to $96 billion more to set up chip factories in the US
-- **題材**: `半導體先進製程` | **重要性**: `65`
-- **來源**: SamMobile (2026-12-17T09:40:09Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung has announced that it will drastically expand its US semiconductor manufacturing capacity by building three additional chip fabrication plants in Texas. The company is raising its investment in the state from an earlier pledge of $37 billion to up to …
-- [原文連結](https://www.sammobile.com/news/samsung-invest-usd-96-billion-more-set-up-chip-factories-usa/)
-
----
-
-### 🚀 Asian stock markets climb amid renewed faith in AI boom
-- **題材**: `HBM記憶體` | **重要性**: `65`
-- **來源**: Al Jazeera English (2026-12-17T06:40:48Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Taiwan leads rally as Asian markets follow gains on Wall Street.
-- [原文連結](https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom)
 
 ---
 
@@ -154,6 +118,24 @@
 
 ---
 
+### ⚖️ Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan
+- **題材**: `半導體先進製程` | **重要性**: `62`
+- **來源**: Tom's Hardware UK (2026-12-17T13:05:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung plans three more fabs in Taylor, Texas, raising its investment in the state to as much as $133 billion.
+- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support)
+
+---
+
+### ⚖️ TSMC announces a $22.6 billion 2nm-capable fab in Texas
+- **題材**: `半導體先進製程` | **重要性**: `62`
+- **來源**: Tom's Hardware UK (2026-12-17T11:25:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: TSMC announces plans to build a $22.6-billion 2nm-capable fab in Brazos County, Texas.
+- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab)
+
+---
+
 ### ⚖️ Samsung reportedly fast-tracks 48GB HBM4E to March 2027
 - **題材**: `HBM記憶體` | **重要性**: `62`
 - **來源**: Tom's Hardware UK (2026-12-15T11:35:00Z)
@@ -163,21 +145,39 @@
 
 ---
 
-### 🚀 Spacex Wins by Nearly Monopolizing Latest and Greatest Chips – China Loses
-- **題材**: `AI伺服器` | **重要性**: `60`
-- **來源**: Next Big Future (2026-12-18T05:43:21Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: A popular video argues that AI has become a commodity, that Chinese labs have driven token prices below what US hyperscalers need, and that AI inference is now an energy arbitrage play won by whoever has the cheapest electricity. Half of that is right. The bo…
-- [原文連結](https://www.nextbigfuture.com/2026/12/spacex-wins-by-nearly-monopolizing-latest-and-greatest-chips-china-loses.html)
-
----
-
 ### ⚖️ Nvidia will halt GPU sales to some 'regional cloud providers' as Jensen Huang says chipmaker will instead provide "integrated computer systems"
 - **題材**: `AI伺服器` | **重要性**: `60`
 - **來源**: TechRadar (2026-12-18T01:05:00Z)
 - **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Nvidia won't sell Vera Rubin outright to regional clouds anymore: it will own the racks, inspect them and track every GPU.
 - [原文連結](https://www.techradar.com/pro/nvidia-will-halt-gpu-sales-to-some-regional-cloud-providers-as-jensen-huang-says-chipmaker-will-instead-provide-integrated-computer-systems)
+
+---
+
+### ⚖️ From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production
+- **題材**: `AI伺服器` | **重要性**: `60`
+- **來源**: Theregister.com (2026-12-18T01:00:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SPONSORED FEATURE: Organizations shouldn't have to treat complex whole-rack AI as a series of components, says ASUS. That's what its factory validation and testing is for.
+- [原文連結](https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457)
+
+---
+
+### ⚖️ Save $700 on Nvidia's mighty RTX Pro 6000 Blackwell Max-Q Edition GPU
+- **題材**: `AI伺服器` | **重要性**: `60`
+- **來源**: TechRadar (2026-12-17T16:19:14Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: This is what serious AI processing power looks like — Nvidia's monstrously powerful Nvidia RTX Pro 6000 Blackwell Max-Q Edition gets a $700 price cut.
+- [原文連結](https://www.techradar.com/pro/one-of-the-most-powerful-workstation-gpus-in-the-universe-just-got-cheaper-save-usd700-on-nvidias-rtx-pro-6000-blackwell-max-q-edition)
+
+---
+
+### ⚖️ Samsung will invest up to $96 billion more to set up chip factories in the US
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: SamMobile (2026-12-17T09:40:09Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung has announced that it will drastically expand its US semiconductor manufacturing capacity by building three additional chip fabrication plants in Texas. The company is raising its investment in the state from an earlier pledge of $37 billion to up to …
+- [原文連結](https://www.sammobile.com/news/samsung-invest-usd-96-billion-more-set-up-chip-factories-usa/)
 
 ---
 
