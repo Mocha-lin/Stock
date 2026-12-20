@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-20T15:03:51.308934+00:00
+> 更新時間：2026-12-20T17:32:02.492619+00:00
 
 ### 🚀 Micron plans US$25B New York HBM packaging site
 - **題材**: `HBM記憶體` | **重要性**: `83`
@@ -163,21 +163,21 @@
 
 ---
 
-### ⚖️ Save $700 on Nvidia's mighty RTX Pro 6000 Blackwell Max-Q Edition GPU
-- **題材**: `AI伺服器` | **重要性**: `60`
-- **來源**: TechRadar (2026-12-17T16:19:14Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: This is what serious AI processing power looks like — Nvidia's monstrously powerful Nvidia RTX Pro 6000 Blackwell Max-Q Edition gets a $700 price cut.
-- [原文連結](https://www.techradar.com/pro/one-of-the-most-powerful-workstation-gpus-in-the-universe-just-got-cheaper-save-usd700-on-nvidias-rtx-pro-6000-blackwell-max-q-edition)
-
----
-
 ### ⚖️ Samsung will invest up to $96 billion more to set up chip factories in the US
 - **題材**: `半導體先進製程` | **重要性**: `60`
 - **來源**: SamMobile (2026-12-17T09:40:09Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung has announced that it will drastically expand its US semiconductor manufacturing capacity by building three additional chip fabrication plants in Texas. The company is raising its investment in the state from an earlier pledge of $37 billion to up to …
 - [原文連結](https://www.sammobile.com/news/samsung-invest-usd-96-billion-more-set-up-chip-factories-usa/)
+
+---
+
+### 🚀 Asian stock markets climb amid renewed faith in AI boom
+- **題材**: `HBM記憶體` | **重要性**: `60`
+- **來源**: Al Jazeera English (2026-12-17T06:40:48Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Taiwan leads rally as Asian markets follow gains on Wall Street.
+- [原文連結](https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom)
 
 ---
 
