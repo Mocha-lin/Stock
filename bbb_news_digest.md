@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-19T21:46:32.834869+00:00
+> 更新時間：2026-12-20T01:42:02.927565+00:00
 
 ### 🚀 Micron plans US$25B New York HBM packaging site
 - **題材**: `HBM記憶體` | **重要性**: `83`
@@ -43,6 +43,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: SK Hynix is expanding high-bandwidth memory (HBM) production despite a surge in conventional DRAM prices, as the South Korean chipmaker seeks to defend its market leadership and meet long-term demand from major customers.
 - [原文連結](https://www.digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-production.html)
+
+---
+
+### ⚖️ TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-14T22:45:14Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: As the US tightens AI chip export controls, Chinese companies are finding it harder to continue outsourcing wafer production to TSMC, while also facing restrictions on HBM and advanced packaging resources outside China. Supply chain sources said China's AI ch…
+- [原文連結](https://www.digitimes.com/news/a20261214PD229/ai-chip-capacity-tsmc-smic-huawei.html)
 
 ---
 
@@ -100,6 +109,24 @@
 
 ---
 
+### ⚠️ US government to extend Trump tariff refunds to small importers
+- **題材**: `總體風險` | **重要性**: `65`
+- **來源**: Al Jazeera English (2026-12-18T22:14:40Z)
+- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Small importers previously excluded from the government's electronic tariff refund system will now be given access.
+- [原文連結](https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers)
+
+---
+
+### ⚖️ Samsung will invest up to $96 billion more to set up chip factories in the US
+- **題材**: `半導體先進製程` | **重要性**: `65`
+- **來源**: SamMobile (2026-12-17T09:40:09Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung has announced that it will drastically expand its US semiconductor manufacturing capacity by building three additional chip fabrication plants in Texas. The company is raising its investment in the state from an earlier pledge of $37 billion to up to …
+- [原文連結](https://www.sammobile.com/news/samsung-invest-usd-96-billion-more-set-up-chip-factories-usa/)
+
+---
+
 ### 🚀 Asian stock markets climb amid renewed faith in AI boom
 - **題材**: `HBM記憶體` | **重要性**: `65`
 - **來源**: Al Jazeera English (2026-12-17T06:40:48Z)
@@ -151,33 +178,6 @@
 - **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Nvidia won't sell Vera Rubin outright to regional clouds anymore: it will own the racks, inspect them and track every GPU.
 - [原文連結](https://www.techradar.com/pro/nvidia-will-halt-gpu-sales-to-some-regional-cloud-providers-as-jensen-huang-says-chipmaker-will-instead-provide-integrated-computer-systems)
-
----
-
-### ⚖️ From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production
-- **題材**: `AI伺服器` | **重要性**: `60`
-- **來源**: Theregister.com (2026-12-18T01:00:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: SPONSORED FEATURE: Organizations shouldn't have to treat complex whole-rack AI as a series of components, says ASUS. That's what its factory validation and testing is for.
-- [原文連結](https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457)
-
----
-
-### ⚖️ Save $700 on Nvidia's mighty RTX Pro 6000 Blackwell Max-Q Edition GPU
-- **題材**: `AI伺服器` | **重要性**: `60`
-- **來源**: TechRadar (2026-12-17T16:19:14Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: This is what serious AI processing power looks like — Nvidia's monstrously powerful Nvidia RTX Pro 6000 Blackwell Max-Q Edition gets a $700 price cut.
-- [原文連結](https://www.techradar.com/pro/one-of-the-most-powerful-workstation-gpus-in-the-universe-just-got-cheaper-save-usd700-on-nvidias-rtx-pro-6000-blackwell-max-q-edition)
-
----
-
-### ⚖️ Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: GSMArena.com (2026-12-15T15:47:02Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Apple’s first order of business for 2027 is to fill out the iPhone 18 generation with the vanilla and affordable “e” models, plus launching the new Air. The three new models are expected to launch in the spring. Chinese publication Economic Daily News reports…
-- [原文連結](https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php)
 
 ---
 
