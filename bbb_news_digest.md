@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-21T06:39:36.243019+00:00
+> 更新時間：2026-12-21T18:39:22.922481+00:00
 
 ### 🚀 Micron plans US$25B New York HBM packaging site
 - **題材**: `HBM記憶體` | **重要性**: `78`
@@ -37,15 +37,6 @@
 
 ---
 
-### 🚀 (PR) Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26
-- **題材**: `光通訊與矽光子` | **重要性**: `70`
-- **來源**: Techpowerup.com (2026-12-18T11:05:51Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: TrendForce's latest IC design industry research indicates that growing AI demand drove NVIDIA and Broadcom to achieve triple-digit YoY revenue growth in the third quarter of 2026, while suppliers specializing in interconnect and networking chips also benefite…
-- [原文連結](https://www.techpowerup.com/355924/global-top-ten-ic-design-houses-post-81-yoy-revenue-growth-in-3q26)
-
----
-
 ### 🚀 Micron forecasts second-quarter revenue above estimates on steady memory chip demand
 - **題材**: `HBM記憶體` | **重要性**: `70`
 - **來源**: CNA (2026-12-17T21:03:26Z)
@@ -73,6 +64,15 @@
 
 ---
 
+### 🚀 (PR) Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26
+- **題材**: `光通訊與矽光子` | **重要性**: `65`
+- **來源**: Techpowerup.com (2026-12-18T11:05:51Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: TrendForce's latest IC design industry research indicates that growing AI demand drove NVIDIA and Broadcom to achieve triple-digit YoY revenue growth in the third quarter of 2026, while suppliers specializing in interconnect and networking chips also benefite…
+- [原文連結](https://www.techpowerup.com/355924/global-top-ten-ic-design-houses-post-81-yoy-revenue-growth-in-3q26)
+
+---
+
 ### 🚀 E2E Networks gains 4% as co adds over 1,000 NVIDIA GPUs to expand its AI computing capacity
 - **題材**: `AI伺服器` | **重要性**: `65`
 - **來源**: Economictimes.com (2026-12-18T04:16:37Z)
@@ -97,15 +97,6 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Ma-tek is expanding its cooperation with Keysight Technologies to build a turnkey optical transmitter and receiver testing system for silicon photonics and co-packaged optics (CPO). The platform uses Keysight's XP1-class N4372E optical component analyzer and …
 - [原文連結](https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html)
-
----
-
-### ⚖️ Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips
-- **題材**: `AI伺服器` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-14T07:50:13Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Tencent's Hy4-flash and Alibaba's Qwen4-35B-A3B carry the numerical fingerprint of Nvidia's export-controlled Blackwell GPUs, according to former OpenAI researcher Will DePue. That makes six Chinese AI labs whose latest open-weight models appear to have been …
-- [原文連結](https://www.digitimes.com/news/a20261214VL204/tencent-alibaba-nvidia-blackwell-chips.html)
 
 ---
 
@@ -178,6 +169,15 @@
 - **AI 判讀**: 屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: US wholesale prices cooled in November as a drop in fuel prices gave businesses a break. But absent energy, wholesale prices rose more than expected across manufacturing and supply chains, suggesting that inflation is persisting and keeping the Federal Reserv…
 - [原文連結](https://finance.yahoo.com/economy/policy/article/ppi-hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-152942880.html)
+
+---
+
+### ⚖️ Samsung could design and make Google’s next-generation 2nm server processor
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: SamMobile (2026-12-15T05:46:16Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Foundry, Samsung Electronics’ chip manufacturing division, could design and manufacture Google’s next-generation Axion series Arm-based server processor. If this happens, it would accelerate Samsung Foundry’s path to profitability. Google’s Axion 3-LP…
+- [原文連結](https://www.sammobile.com/news/samsung-foundry-design-make-google-axion-3-lpu-2nm-server-processor/)
 
 ---
 
