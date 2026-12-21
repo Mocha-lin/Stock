@@ -1,11 +1,11 @@
 {
   "id": "6207",
   "name": "雷科",
-  "lastUpdated": "2026-12-20 20:59:08",
+  "lastUpdated": "2026-12-22 00:29:34",
   "basicInfo": {
-    "price": "74.30",
-    "change": "-1.50",
-    "changePercent": "-1.98%"
+    "price": "76.10",
+    "change": "1.80",
+    "changePercent": "2.42%"
   },
   "status": "🟡 FLU",
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-21",
+        "foreign_lots": 64.312,
+        "it_lots": 0.0,
+        "dealer_lots": -0.9970000000000001,
+        "sum_lots": 63.315,
+        "pct_float": 0.006763469254335928
+      },
+      {
         "date": "2026-12-18",
         "foreign_lots": 125.162,
         "it_lots": 0.0,
@@ -389,14 +397,6 @@
         "dealer_lots": 53.707,
         "sum_lots": 272.569,
         "pct_float": 0.029116513483141267
-      },
-      {
-        "date": "2026-11-30",
-        "foreign_lots": 533.87,
-        "it_lots": 0.0,
-        "dealer_lots": 74.597,
-        "sum_lots": 608.467,
-        "pct_float": 0.06499799173620814
       }
     ],
     "returns_table": [
@@ -417,12 +417,12 @@
       },
       {
         "year": 2023,
-        "return_pct": 34.82833941114987,
+        "return_pct": 34.828328210705514,
         "period": "01/03~12/29"
       },
       {
         "year": 2022,
-        "return_pct": -33.56643532777572,
+        "return_pct": -33.566440803252426,
         "period": "01/03~12/30"
       }
     ],
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "6207",
       "ticker": "6207.TWO",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "c_score": 2.703041507408554,
       "benchmark_pe": 74.53087780307743,
       "source": [
@@ -707,14 +707,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 39.76608149210612,
+          "avg_price": 40.18421030044556,
           "eps": 0.83,
           "revenue_q": null,
-          "pe_ratio": 47.91094155675436,
+          "pe_ratio": 48.41471120535609,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.6428334533150513,
+          "deviation": 0.6495926605517186,
           "theo_price": 61.86062857655426
         }
       ],
@@ -728,27 +728,6 @@
       "stock_name": "雷科"
     },
     "kline_data": [
-      {
-        "date": "2026-06-29",
-        "symbol": "6207.TWO",
-        "open": 142.5,
-        "high": 142.5,
-        "low": 132.5,
-        "close": 133.5,
-        "volume": 10171715.0,
-        "adjclose": 132.92727661132812,
-        "dividends": 0.0,
-        "MA5": 149.6,
-        "MA20": 142.575,
-        "MA60": 93.48250001271566,
-        "bb_mid": 142.575,
-        "bb_up": 171.97104565243563,
-        "bb_dn": 113.17895434756434,
-        "DIF": 13.838923008410347,
-        "DEA": 16.7605627236821,
-        "HIST": -5.843279430543504,
-        "volume_lot": 10171.715
-      },
       {
         "date": "2026-06-30",
         "symbol": "6207.TWO",
@@ -3247,6 +3226,27 @@
         "DEA": -8.043239967518193,
         "HIST": 1.2480215271183468,
         "volume_lot": 1781.202
+      },
+      {
+        "date": "2026-12-21",
+        "symbol": "6207.TWO",
+        "open": 76.0,
+        "high": 77.5,
+        "low": 75.0999984741211,
+        "close": null,
+        "volume": 871418.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -7.41922920395902,
+        "DEA": -7.918437814806359,
+        "HIST": 0.9984172216946784,
+        "volume_lot": 871.418
       }
     ]
   }

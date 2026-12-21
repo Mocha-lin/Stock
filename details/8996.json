@@ -1,11 +1,11 @@
 {
   "id": "8996",
   "name": "高力",
-  "lastUpdated": "2026-12-20 20:59:08",
+  "lastUpdated": "2026-12-22 00:29:34",
   "basicInfo": {
-    "price": "1360.00",
-    "change": "115.00",
-    "changePercent": "9.24%"
+    "price": "1395.00",
+    "change": "35.00",
+    "changePercent": "2.57%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-21",
+        "foreign_lots": -174.968,
+        "it_lots": 171.0,
+        "dealer_lots": -5.915,
+        "sum_lots": -9.882999999999988,
+        "pct_float": -0.0010555681943193907
+      },
+      {
         "date": "2026-12-18",
         "foreign_lots": -164.229,
         "it_lots": 169.819,
@@ -389,14 +397,6 @@
         "dealer_lots": -3.504,
         "sum_lots": -328.99,
         "pct_float": -0.035138255615616384
-      },
-      {
-        "date": "2026-11-30",
-        "foreign_lots": -441.187,
-        "it_lots": 34.942,
-        "dealer_lots": -9.0,
-        "sum_lots": -415.245,
-        "pct_float": -0.04435084638775229
       }
     ],
     "returns_table": [
@@ -422,7 +422,7 @@
       },
       {
         "year": 2022,
-        "return_pct": 204.10817007673137,
+        "return_pct": 204.10819573230995,
         "period": "01/03~12/30"
       }
     ],
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "8996",
       "ticker": "8996.TW",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "c_score": 1.7085891135540279,
       "benchmark_pe": 134.19363310768574,
       "source": [
@@ -707,14 +707,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 61.66666709052192,
+          "avg_price": 61.450000286102295,
           "eps": 0.34,
           "revenue_q": null,
-          "pe_ratio": 181.37255026624092,
+          "pe_ratio": 180.7352949591244,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 1.3515734395587586,
+          "deviation": 1.346824665027815,
           "theo_price": 45.62583525661316
         }
       ],
@@ -728,27 +728,6 @@
       "stock_name": "高力"
     },
     "kline_data": [
-      {
-        "date": "2026-06-29",
-        "symbol": "8996.TW",
-        "open": 1370.0,
-        "high": 1475.0,
-        "low": 1370.0,
-        "close": 1475.0,
-        "volume": 637362.0,
-        "adjclose": 1475.0,
-        "dividends": 0.0,
-        "MA5": 1441.0,
-        "MA20": 1299.0,
-        "MA60": 1164.6333333333334,
-        "bb_mid": 1299.0,
-        "bb_up": 1647.5627633583426,
-        "bb_dn": 950.4372366416574,
-        "DIF": 94.48915917528824,
-        "DEA": 85.68183733093585,
-        "HIST": 17.614643688704803,
-        "volume_lot": 637.362
-      },
       {
         "date": "2026-06-30",
         "symbol": "8996.TW",
@@ -3247,6 +3226,27 @@
         "DEA": -27.20432516773129,
         "HIST": 50.848396356060384,
         "volume_lot": 5865.144
+      },
+      {
+        "date": "2026-12-21",
+        "symbol": "8996.TW",
+        "open": 1330.0,
+        "high": 1410.0,
+        "low": 1325.0,
+        "close": null,
+        "volume": 3999437.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -1.7801269897011025,
+        "DEA": -22.11948553212526,
+        "HIST": 40.67871708484832,
+        "volume_lot": 3999.437
       }
     ]
   }

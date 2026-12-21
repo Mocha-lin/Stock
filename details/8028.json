@@ -1,11 +1,11 @@
 {
   "id": "8028",
   "name": "昇陽半導體",
-  "lastUpdated": "2026-12-20 20:59:08",
+  "lastUpdated": "2026-12-22 00:29:34",
   "basicInfo": {
-    "price": "140.50",
-    "change": "-2.50",
-    "changePercent": "-1.75%"
+    "price": "143.00",
+    "change": "2.50",
+    "changePercent": "1.78%"
   },
   "status": null,
   "themes": [],
@@ -268,6 +268,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-21",
+        "foreign_lots": 53.453,
+        "it_lots": 0.0,
+        "dealer_lots": 4.214,
+        "sum_lots": 57.667,
+        "pct_float": 0.003119814803093035
+      },
+      {
         "date": "2026-12-18",
         "foreign_lots": -240.895,
         "it_lots": 0.296,
@@ -378,14 +386,6 @@
         "dealer_lots": 22.906,
         "sum_lots": -578.0730000000001,
         "pct_float": -0.031274051063318715
-      },
-      {
-        "date": "2026-11-30",
-        "foreign_lots": 46.166,
-        "it_lots": 0.0,
-        "dealer_lots": 31.454,
-        "sum_lots": 77.62,
-        "pct_float": 0.004199282518877025
       }
     ],
     "returns_table": [
@@ -401,7 +401,7 @@
       },
       {
         "year": 2024,
-        "return_pct": 178.14733344930178,
+        "return_pct": 178.14735511722287,
         "period": "01/02~12/31"
       },
       {
@@ -411,7 +411,7 @@
       },
       {
         "year": 2022,
-        "return_pct": 5.287442680086052,
+        "return_pct": 5.287458806801437,
         "period": "01/03~12/30"
       }
     ],
@@ -420,7 +420,7 @@
       "dataset": "structure_c_score",
       "stock_id": "8028",
       "ticker": "8028.TW",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "c_score": 1.1503047539477216,
       "benchmark_pe": 113.73930245287913,
       "source": [
@@ -696,14 +696,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 47.95622889200846,
+          "avg_price": 48.34238958358765,
           "eps": 0.83,
           "revenue_q": null,
-          "pe_ratio": 57.77858902651622,
+          "pe_ratio": 58.243842871792346,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.5079914135261487,
+          "deviation": 0.5120819419120501,
           "theo_price": 94.40362103588967
         }
       ],
@@ -717,27 +717,6 @@
       "stock_name": "昇陽半導體"
     },
     "kline_data": [
-      {
-        "date": "2026-06-29",
-        "symbol": "8028.TW",
-        "open": 287.5,
-        "high": 300.5,
-        "low": 284.5,
-        "close": 288.5,
-        "volume": 4278679.0,
-        "adjclose": 288.5,
-        "dividends": 0.0,
-        "MA5": 299.1,
-        "MA20": 316.75,
-        "MA60": 264.03333333333336,
-        "bb_mid": 316.75,
-        "bb_up": 352.1964384670717,
-        "bb_dn": 281.3035615329283,
-        "DIF": 3.480171127722997,
-        "DEA": 10.032293311931609,
-        "HIST": -13.10424436841722,
-        "volume_lot": 4278.679
-      },
       {
         "date": "2026-06-30",
         "symbol": "8028.TW",
@@ -3236,6 +3215,27 @@
         "DEA": -15.428530534164164,
         "HIST": 1.3400792737716571,
         "volume_lot": 2143.301
+      },
+      {
+        "date": "2026-12-21",
+        "symbol": "8028.TW",
+        "open": 143.0,
+        "high": 143.5,
+        "low": 139.5,
+        "close": null,
+        "volume": 1109849.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -14.758490897278335,
+        "DEA": -15.294522606786998,
+        "HIST": 1.0720634190173255,
+        "volume_lot": 1109.849
       }
     ]
   }

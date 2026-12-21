@@ -1,13 +1,13 @@
 {
   "id": "4755",
   "name": "三福化",
-  "lastUpdated": "2026-12-20 20:59:08",
+  "lastUpdated": "2026-12-22 00:29:34",
   "reportDate": "2026-08-26 02:41:08",
   "ai_model": "Fact-Update",
   "basicInfo": {
-    "price": "104.50",
-    "change": "0.00",
-    "changePercent": "0.00%"
+    "price": "107.50",
+    "change": "3.00",
+    "changePercent": "2.87%"
   },
   "financials": {
     "revenue_trend": [
@@ -262,6 +262,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-21",
+        "foreign_lots": -8.789,
+        "it_lots": 0.0,
+        "dealer_lots": 3.0,
+        "sum_lots": -5.789,
+        "pct_float": -0.0005748416181756797
+      },
+      {
         "date": "2026-12-18",
         "foreign_lots": 64.347,
         "it_lots": 0.0,
@@ -372,14 +380,6 @@
         "dealer_lots": -11.465,
         "sum_lots": 55.943,
         "pct_float": 0.005555081127241674
-      },
-      {
-        "date": "2026-11-30",
-        "foreign_lots": -26.598,
-        "it_lots": 0.0,
-        "dealer_lots": 0.7300000000000004,
-        "sum_lots": -25.868,
-        "pct_float": -0.002568665223521935
       }
     ],
     "c_score_data": {
@@ -387,7 +387,7 @@
       "dataset": "structure_c_score",
       "stock_id": "4755",
       "ticker": "4755.TW",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "c_score": 1.0691810986467798,
       "benchmark_pe": 125.09740259740259,
       "source": [
@@ -663,14 +663,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 144.44444444444446,
+          "avg_price": 147.125,
           "eps": 3.0,
           "revenue_q": null,
-          "pe_ratio": 48.14814814814815,
+          "pe_ratio": 49.041666666666664,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.38488527458161514,
+          "deviation": 0.3920278570810624,
           "theo_price": 375.29220779220776
         }
       ],
@@ -696,7 +696,7 @@
       },
       {
         "year": 2024,
-        "return_pct": 6.880458619419039,
+        "return_pct": 6.880465748857656,
         "period": "01/02~12/31"
       },
       {
@@ -706,7 +706,7 @@
       },
       {
         "year": 2022,
-        "return_pct": -29.755987673251493,
+        "return_pct": -29.75598241116707,
         "period": "01/03~12/30"
       }
     ],
@@ -1611,27 +1611,6 @@
     ],
     "facilities_data": [],
     "kline_data": [
-      {
-        "date": "2026-06-29",
-        "symbol": "4755.TW",
-        "open": 135.5,
-        "high": 136.5,
-        "low": 133.0,
-        "close": 135.0,
-        "volume": 117014.0,
-        "adjclose": 131.4193572998047,
-        "dividends": 0.0,
-        "MA5": 138.4,
-        "MA20": 142.4,
-        "MA60": 145.60833333333332,
-        "bb_mid": 142.4,
-        "bb_up": 153.64988888834068,
-        "bb_dn": 131.15011111165933,
-        "DIF": -2.1079336194850384,
-        "DEA": -1.2820608393484152,
-        "HIST": -1.6517455602732465,
-        "volume_lot": 117.014
-      },
       {
         "date": "2026-06-30",
         "symbol": "4755.TW",
@@ -4130,6 +4109,27 @@
         "DEA": -3.403661489419131,
         "HIST": -1.760325294859892,
         "volume_lot": 229.1
+      },
+      {
+        "date": "2026-12-21",
+        "symbol": "4755.TW",
+        "open": 106.0,
+        "high": 109.0,
+        "low": 105.0,
+        "close": null,
+        "volume": 116152.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -4.283824136849077,
+        "DEA": -3.5796940189051205,
+        "HIST": -1.408260235887913,
+        "volume_lot": 116.152
       }
     ],
     "valuation": {

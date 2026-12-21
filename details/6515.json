@@ -1,11 +1,11 @@
 {
   "id": "6515",
   "name": "穎崴",
-  "lastUpdated": "2026-12-20 20:59:08",
+  "lastUpdated": "2026-12-22 00:29:34",
   "basicInfo": {
-    "price": "3105.00",
-    "change": "-235.00",
-    "changePercent": "-7.04%"
+    "price": "3065.00",
+    "change": "-40.00",
+    "changePercent": "-1.29%"
   },
   "status": "🟡 FLU",
   "themes": [
@@ -404,6 +404,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-21",
+        "foreign_lots": 45.566,
+        "it_lots": 0.913,
+        "dealer_lots": 1.3550000000000002,
+        "sum_lots": 47.833999999999996,
+        "pct_float": 0.013112857640211958
+      },
+      {
         "date": "2026-12-18",
         "foreign_lots": -45.752,
         "it_lots": 11.022,
@@ -514,14 +522,6 @@
         "dealer_lots": 1.848,
         "sum_lots": -45.355000000000004,
         "pct_float": -0.012433282984316877
-      },
-      {
-        "date": "2026-11-30",
-        "foreign_lots": -3.393,
-        "it_lots": 42.0,
-        "dealer_lots": 12.443,
-        "sum_lots": 51.05,
-        "pct_float": 0.013994468004616392
       }
     ],
     "c_score_data": {
@@ -529,7 +529,7 @@
       "dataset": "structure_c_score",
       "stock_id": "6515",
       "ticker": "6515.TW",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "c_score": 1.4722423835348508,
       "benchmark_pe": 125.37140332855262,
       "source": [
@@ -805,14 +805,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 402.55555555555554,
+          "avg_price": 406.4375,
           "eps": 7.0,
           "revenue_q": null,
-          "pe_ratio": 57.507936507936506,
+          "pe_ratio": 58.0625,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.4587005886599931,
+          "deviation": 0.4631239537762803,
           "theo_price": 877.5998232998684
         }
       ],
@@ -833,7 +833,7 @@
       },
       {
         "year": 2025,
-        "return_pct": 165.6392531115082,
+        "return_pct": 165.63928366605958,
         "period": "01/02~12/31"
       },
       {
@@ -848,7 +848,7 @@
       },
       {
         "year": 2022,
-        "return_pct": 0.5920542438309084,
+        "return_pct": 0.5920620771013185,
         "period": "01/03~12/30"
       }
     ],
@@ -1749,27 +1749,6 @@
     ],
     "facilities_data": [],
     "kline_data": [
-      {
-        "date": "2026-06-29",
-        "symbol": "6515.TW",
-        "open": 8190.0,
-        "high": 8190.0,
-        "low": 7505.0,
-        "close": 8015.0,
-        "volume": 375090.0,
-        "adjclose": 7956.1669921875,
-        "dividends": 0.0,
-        "MA5": 8851.0,
-        "MA20": 8899.5,
-        "MA60": 9253.666666666666,
-        "bb_mid": 8899.5,
-        "bb_up": 10162.484164587964,
-        "bb_dn": 7636.515835412036,
-        "DIF": -101.40414280774348,
-        "DEA": -6.210148462493773,
-        "HIST": -190.3879886904994,
-        "volume_lot": 375.09
-      },
       {
         "date": "2026-06-30",
         "symbol": "6515.TW",
@@ -4268,6 +4247,27 @@
         "DEA": -241.66730734017895,
         "HIST": 17.631265936931527,
         "volume_lot": 690.074
+      },
+      {
+        "date": "2026-12-21",
+        "symbol": "6515.TW",
+        "open": 3280.0,
+        "high": 3280.0,
+        "low": 3020.0,
+        "close": null,
+        "volume": 582032.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -232.8516743717132,
+        "DEA": -239.90418074648585,
+        "HIST": 14.105012749545269,
+        "volume_lot": 582.032
       }
     ],
     "valuation": {

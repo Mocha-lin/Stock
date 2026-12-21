@@ -1,11 +1,11 @@
 {
   "id": "3131",
   "name": "弘塑",
-  "lastUpdated": "2026-12-20 20:59:08",
+  "lastUpdated": "2026-12-22 00:29:34",
   "basicInfo": {
-    "price": "1155.00",
-    "change": "-65.00",
-    "changePercent": "-5.33%"
+    "price": "1250.00",
+    "change": "95.00",
+    "changePercent": "8.23%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-21",
+        "foreign_lots": 52.989,
+        "it_lots": -20.0,
+        "dealer_lots": 2.182,
+        "sum_lots": 35.171,
+        "pct_float": 0.011564234421443038
+      },
+      {
         "date": "2026-12-18",
         "foreign_lots": -39.033,
         "it_lots": -90.0,
@@ -389,14 +397,6 @@
         "dealer_lots": 1.1949999999999998,
         "sum_lots": -107.691,
         "pct_float": -0.035408830260146774
-      },
-      {
-        "date": "2026-11-30",
-        "foreign_lots": -17.942,
-        "it_lots": -13.0,
-        "dealer_lots": 6.19,
-        "sum_lots": -24.752,
-        "pct_float": -0.008138464371202357
       }
     ],
     "returns_table": [
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "3131",
       "ticker": "3131.TWO",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "c_score": 1.623542645678475,
       "benchmark_pe": 88.61310271853011,
       "source": [
@@ -707,14 +707,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 358.8333333333333,
+          "avg_price": 359.8125,
           "eps": 8.45,
           "revenue_q": null,
-          "pe_ratio": 42.46548323471401,
+          "pe_ratio": 42.58136094674557,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.479223522616074,
+          "deviation": 0.48053120408164274,
           "theo_price": 748.7807179715794
         }
       ],
@@ -728,27 +728,6 @@
       "stock_name": "弘塑"
     },
     "kline_data": [
-      {
-        "date": "2026-06-29",
-        "symbol": "3131.TWO",
-        "open": 3315.0,
-        "high": 3640.0,
-        "low": 3310.0,
-        "close": 3560.0,
-        "volume": 483255.0,
-        "adjclose": 3495.662353515625,
-        "dividends": 0.0,
-        "MA5": 3506.0,
-        "MA20": 3305.25,
-        "MA60": 3159.75,
-        "bb_mid": 3305.25,
-        "bb_up": 3666.172083004085,
-        "bb_dn": 2944.327916995915,
-        "DIF": 119.81377257368696,
-        "DEA": 104.0744796655217,
-        "HIST": 31.478585816330508,
-        "volume_lot": 483.255
-      },
       {
         "date": "2026-06-30",
         "symbol": "3131.TWO",
@@ -3247,6 +3226,27 @@
         "DEA": -120.21168226706168,
         "HIST": -39.98023650333414,
         "volume_lot": 964.295
+      },
+      {
+        "date": "2026-12-21",
+        "symbol": "3131.TWO",
+        "open": 1185.0,
+        "high": 1250.0,
+        "low": 1145.0,
+        "close": null,
+        "volume": 391476.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -140.20180051872876,
+        "DEA": -124.20970591739513,
+        "HIST": -31.98418920266729,
+        "volume_lot": 391.476
       }
     ]
   }

@@ -1,11 +1,11 @@
 {
   "id": "6187",
   "name": "萬潤",
-  "lastUpdated": "2026-12-20 20:59:08",
+  "lastUpdated": "2026-12-22 00:29:34",
   "basicInfo": {
-    "price": "708.00",
-    "change": "-23.00",
-    "changePercent": "-3.15%"
+    "price": "705.00",
+    "change": "-3.00",
+    "changePercent": "-0.42%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-21",
+        "foreign_lots": -12.219,
+        "it_lots": -148.0,
+        "dealer_lots": -17.837,
+        "sum_lots": -178.05599999999998,
+        "pct_float": -0.018120387369380882
+      },
+      {
         "date": "2026-12-18",
         "foreign_lots": 115.869,
         "it_lots": -118.0,
@@ -389,14 +397,6 @@
         "dealer_lots": 18.323,
         "sum_lots": 566.4219999999999,
         "pct_float": 0.05764358434728095
-      },
-      {
-        "date": "2026-11-30",
-        "foreign_lots": 160.993,
-        "it_lots": 86.781,
-        "dealer_lots": 56.480000000000004,
-        "sum_lots": 304.254,
-        "pct_float": 0.030963294349438446
       }
     ],
     "returns_table": [
@@ -417,7 +417,7 @@
       },
       {
         "year": 2023,
-        "return_pct": 129.50946933444135,
+        "return_pct": 129.5094842164024,
         "period": "01/03~12/29"
       },
       {
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "6187",
       "ticker": "6187.TWO",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "c_score": 0.9929443453777861,
       "benchmark_pe": 103.60835243188184,
       "source": [
@@ -707,14 +707,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 116.88888888888889,
+          "avg_price": 117.625,
           "eps": 0.8,
           "revenue_q": null,
-          "pe_ratio": 146.1111111111111,
+          "pe_ratio": 147.03125,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 1.4102252152612218,
+          "deviation": 1.4191061487698775,
           "theo_price": 82.88668194550547
         }
       ],
@@ -728,27 +728,6 @@
       "stock_name": "萬潤"
     },
     "kline_data": [
-      {
-        "date": "2026-06-29",
-        "symbol": "6187.TWO",
-        "open": 1065.0,
-        "high": 1100.0,
-        "low": 970.0,
-        "close": 980.0,
-        "volume": 1762714.0,
-        "adjclose": 967.6992797851562,
-        "dividends": 0.0,
-        "MA5": 1078.0,
-        "MA20": 1104.0,
-        "MA60": 1122.6833333333334,
-        "bb_mid": 1104.0,
-        "bb_up": 1237.4765897077054,
-        "bb_dn": 970.5234102922944,
-        "DIF": -9.532994379119144,
-        "DEA": 3.449395643673445,
-        "HIST": -25.96478004558518,
-        "volume_lot": 1762.714
-      },
       {
         "date": "2026-06-30",
         "symbol": "6187.TWO",
@@ -3247,6 +3226,27 @@
         "DEA": -77.11484274460035,
         "HIST": 22.45617286298588,
         "volume_lot": 2537.133
+      },
+      {
+        "date": "2026-12-21",
+        "symbol": "6187.TWO",
+        "open": 720.0,
+        "high": 725.0,
+        "low": 693.0,
+        "close": null,
+        "volume": 1746190.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -65.88675631310741,
+        "DEA": -74.86922545830177,
+        "HIST": 17.964938290388716,
+        "volume_lot": 1746.19
       }
     ]
   }

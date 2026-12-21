@@ -1,11 +1,11 @@
 {
   "id": "6023",
   "name": "元大期",
-  "lastUpdated": "2026-12-20 20:59:08",
+  "lastUpdated": "2026-12-22 00:29:34",
   "basicInfo": {
-    "price": "84.20",
-    "change": "0.30",
-    "changePercent": "0.36%"
+    "price": "84.60",
+    "change": "0.40",
+    "changePercent": "0.48%"
   },
   "status": "⚡ BUY",
   "themes": [],
@@ -448,6 +448,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-21",
+        "foreign_lots": 33.503,
+        "it_lots": 0.0,
+        "dealer_lots": 0.0,
+        "sum_lots": 33.503,
+        "pct_float": 0.0007478803953901655
+      },
+      {
         "date": "2026-12-18",
         "foreign_lots": 62.799,
         "it_lots": 0.0,
@@ -558,14 +566,6 @@
         "dealer_lots": 0.0,
         "sum_lots": -73.309,
         "pct_float": -0.0016364613290050934
-      },
-      {
-        "date": "2026-11-30",
-        "foreign_lots": 221.64,
-        "it_lots": 0.0,
-        "dealer_lots": 0.0,
-        "sum_lots": 221.64,
-        "pct_float": 0.00494762292434338
       }
     ],
     "c_score_data": {
@@ -573,7 +573,7 @@
       "dataset": "structure_c_score",
       "stock_id": "6023",
       "ticker": "6023.TWO",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "c_score": 0.9747484814300201,
       "benchmark_pe": 35.034241526295375,
       "source": [
@@ -849,14 +849,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 42.60714255438911,
+          "avg_price": 42.62382698059082,
           "eps": 0.44,
           "revenue_q": null,
-          "pe_ratio": 96.83441489633888,
+          "pe_ratio": 96.87233404679732,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 2.7639934726047555,
+          "deviation": 2.7650758180133175,
           "theo_price": 15.415066271569964
         }
       ],
@@ -882,12 +882,12 @@
       },
       {
         "year": 2024,
-        "return_pct": 48.343136568243715,
+        "return_pct": 48.343149056016244,
         "period": "01/02~12/31"
       },
       {
         "year": 2023,
-        "return_pct": 30.011544473769035,
+        "return_pct": 30.01151892670393,
         "period": "01/03~12/29"
       },
       {
@@ -1299,28 +1299,6 @@
     ],
     "facilities_data": [],
     "kline_data": [
-      {
-        "date": "2026-06-29",
-        "symbol": "6023.TWO",
-        "open": 86.86956787109375,
-        "high": 86.9565200805664,
-        "low": 86.60869598388672,
-        "close": 86.86956787109375,
-        "volume": 312961.0,
-        "adjclose": 83.1864242553711,
-        "dividends": 0.0,
-        "splits": 0.0,
-        "MA5": 86.76521606445313,
-        "MA20": 86.85217247009277,
-        "MA60": 86.34057846069337,
-        "bb_mid": 86.85217247009277,
-        "bb_up": 88.19884884233484,
-        "bb_dn": 85.5054960978507,
-        "DIF": 0.1627000867423902,
-        "DEA": 0.1962335849553844,
-        "HIST": -0.0670669964259885,
-        "volume_lot": 312.961
-      },
       {
         "date": "2026-06-30",
         "symbol": "6023.TWO",
@@ -3938,6 +3916,28 @@
         "DEA": 0.5339754623325128,
         "HIST": 0.4123887189008584,
         "volume_lot": 408.755
+      },
+      {
+        "date": "2026-12-21",
+        "symbol": "6023.TWO",
+        "open": 84.80000305175781,
+        "high": 85.0,
+        "low": 84.30000305175781,
+        "close": null,
+        "volume": 288957.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "splits": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": 0.740169821782942,
+        "DEA": 0.5752143342225987,
+        "HIST": 0.3299109751206865,
+        "volume_lot": 288.957
       }
     ],
     "valuation": {

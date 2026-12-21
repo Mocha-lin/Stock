@@ -1,11 +1,11 @@
 {
   "id": "6683",
   "name": "雍智科技",
-  "lastUpdated": "2026-12-20 20:59:08",
+  "lastUpdated": "2026-12-22 00:29:34",
   "basicInfo": {
-    "price": "720.00",
-    "change": "-43.00",
-    "changePercent": "-5.64%"
+    "price": "739.00",
+    "change": "19.00",
+    "changePercent": "2.64%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-21",
+        "foreign_lots": 23.39,
+        "it_lots": 1.0,
+        "dealer_lots": 4.596,
+        "sum_lots": 28.986,
+        "pct_float": 0.010520203101692393
+      },
+      {
         "date": "2026-12-18",
         "foreign_lots": -43.414,
         "it_lots": 0.0,
@@ -389,14 +397,6 @@
         "dealer_lots": 8.213,
         "sum_lots": 16.008,
         "pct_float": 0.005809956918922646
-      },
-      {
-        "date": "2026-11-30",
-        "foreign_lots": 184.551,
-        "it_lots": -52.0,
-        "dealer_lots": -1.066,
-        "sum_lots": 131.48499999999999,
-        "pct_float": 0.0477212759548066
       }
     ],
     "returns_table": [
@@ -412,17 +412,17 @@
       },
       {
         "year": 2024,
-        "return_pct": 41.01858551568394,
+        "return_pct": 41.018595941755784,
         "period": "01/02~12/31"
       },
       {
         "year": 2023,
-        "return_pct": 78.21592994114377,
+        "return_pct": 78.21593193903729,
         "period": "01/03~12/29"
       },
       {
         "year": 2022,
-        "return_pct": -41.084616519948156,
+        "return_pct": -41.08462199853985,
         "period": "01/03~12/30"
       }
     ],
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "6683",
       "ticker": "6683.TWO",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "c_score": 1.575712386085852,
       "benchmark_pe": 74.86393101761252,
       "source": [
@@ -707,14 +707,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 315.22222222222223,
+          "avg_price": 315.8125,
           "eps": 3.81,
           "revenue_q": null,
-          "pe_ratio": 82.73549139690871,
+          "pe_ratio": 82.89041994750656,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 1.105144897847327,
+          "deviation": 1.1072143663950231,
           "theo_price": 285.2315771771037
         }
       ],
@@ -728,27 +728,6 @@
       "stock_name": "雍智科技"
     },
     "kline_data": [
-      {
-        "date": "2026-06-29",
-        "symbol": "6683.TWO",
-        "open": 1700.0,
-        "high": 1700.0,
-        "low": 1565.0,
-        "close": 1670.0,
-        "volume": 468264.0,
-        "adjclose": 1661.5548095703125,
-        "dividends": 0.0,
-        "MA5": 1792.0,
-        "MA20": 1644.0,
-        "MA60": 1798.9166666666667,
-        "bb_mid": 1644.0,
-        "bb_up": 1925.968083300232,
-        "bb_dn": 1362.031916699768,
-        "DIF": -0.0790535023998018,
-        "DEA": -26.5892214528036,
-        "HIST": 53.0203359008076,
-        "volume_lot": 468.264
-      },
       {
         "date": "2026-06-30",
         "symbol": "6683.TWO",
@@ -3247,6 +3226,27 @@
         "DEA": -67.87418912323412,
         "HIST": 21.363755484313916,
         "volume_lot": 561.221
+      },
+      {
+        "date": "2026-12-21",
+        "symbol": "6683.TWO",
+        "open": 746.0,
+        "high": 748.0,
+        "low": 720.0,
+        "close": null,
+        "volume": 256698.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -57.19231138107716,
+        "DEA": -65.73781357480273,
+        "HIST": 17.091004387451136,
+        "volume_lot": 256.698
       }
     ]
   }

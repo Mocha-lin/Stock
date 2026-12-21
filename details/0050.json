@@ -1,11 +1,11 @@
 {
   "id": "0050",
   "name": "元大台灣50",
-  "lastUpdated": "2026-12-20 20:59:08",
+  "lastUpdated": "2026-12-22 00:29:34",
   "basicInfo": {
-    "price": "90.00",
-    "change": "0.05",
-    "changePercent": "0.06%"
+    "price": "93.15",
+    "change": "3.15",
+    "changePercent": "3.50%"
   },
   "status": null,
   "themes": [],
@@ -25,6 +25,14 @@
     "pe_table": [],
     "capital_table": [],
     "chips_table": [
+      {
+        "date": "2026-12-21",
+        "foreign_lots": 3937.244,
+        "it_lots": 2200.0,
+        "dealer_lots": 47879.818,
+        "sum_lots": 54017.062,
+        "pct_float": 5.4017062e-06
+      },
       {
         "date": "2026-12-18",
         "foreign_lots": 10233.925,
@@ -136,14 +144,6 @@
         "dealer_lots": 3120.757,
         "sum_lots": 32472.41,
         "pct_float": 3.247241e-06
-      },
-      {
-        "date": "2026-11-30",
-        "foreign_lots": 42643.203,
-        "it_lots": 5617.0,
-        "dealer_lots": 12274.354,
-        "sum_lots": 60534.557,
-        "pct_float": 6.0534557e-06
       }
     ],
     "returns_table": [
@@ -159,17 +159,17 @@
       },
       {
         "year": 2024,
-        "return_pct": 49.250039401766955,
+        "return_pct": 49.250030357991626,
         "period": "01/02~12/31"
       },
       {
         "year": 2023,
-        "return_pct": 26.881926432558025,
+        "return_pct": 26.881934089723458,
         "period": "01/03~12/29"
       },
       {
         "year": 2022,
-        "return_pct": -21.704952381801633,
+        "return_pct": -21.704955791412882,
         "period": "01/03~12/30"
       }
     ],
@@ -178,7 +178,7 @@
       "dataset": "structure_c_score",
       "stock_id": "0050",
       "ticker": "0050.TW",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "c_score": 1.0,
       "benchmark_pe": 15.0,
       "source": [
@@ -234,28 +234,6 @@
       "stock_name": "元大台灣50"
     },
     "kline_data": [
-      {
-        "date": "2026-06-29",
-        "symbol": "0050.TW",
-        "open": 103.3499984741211,
-        "high": 105.3499984741211,
-        "low": 103.3000030517578,
-        "close": 104.4499969482422,
-        "volume": 101519378,
-        "adjclose": 103.81824493408205,
-        "dividends": 0.0,
-        "splits": 0.0,
-        "MA5": 106.39999847412108,
-        "MA20": 105.15749931335448,
-        "MA60": 95.44583307902018,
-        "bb_mid": 105.15749931335448,
-        "bb_up": 110.99438962407898,
-        "bb_dn": 99.32060900263,
-        "DIF": 2.2878709597201805,
-        "DEA": 2.864243490633105,
-        "HIST": -1.1527450618258488,
-        "volume_lot": 101519.378
-      },
       {
         "date": "2026-06-30",
         "symbol": "0050.TW",
@@ -2873,6 +2851,28 @@
         "DEA": -2.8714195370783697,
         "HIST": 0.0658237115212951,
         "volume_lot": 148765.571
+      },
+      {
+        "date": "2026-12-21",
+        "symbol": "0050.TW",
+        "open": 91.5,
+        "high": 93.25,
+        "low": 91.1500015258789,
+        "close": null,
+        "volume": 137186947,
+        "adjclose": null,
+        "dividends": 0.0,
+        "splits": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -2.838507681317722,
+        "DEA": -2.8648371659262404,
+        "HIST": 0.0526589692170365,
+        "volume_lot": 137186.947
       }
     ]
   }

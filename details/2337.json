@@ -1,11 +1,11 @@
 {
   "id": "2337",
   "name": "旺宏",
-  "lastUpdated": "2026-12-20 20:59:08",
+  "lastUpdated": "2026-12-22 00:29:34",
   "basicInfo": {
     "price": "62.40",
-    "change": "-1.10",
-    "changePercent": "-1.73%"
+    "change": "0.00",
+    "changePercent": "0.00%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-21",
+        "foreign_lots": 2162.006,
+        "it_lots": 109.0,
+        "dealer_lots": -459.348,
+        "sum_lots": 1811.658,
+        "pct_float": 0.009120946800090563
+      },
+      {
         "date": "2026-12-18",
         "foreign_lots": -4170.192,
         "it_lots": 641.163,
@@ -389,14 +397,6 @@
         "dealer_lots": -399.932,
         "sum_lots": 2194.2389999999996,
         "pct_float": 0.011047083492405251
-      },
-      {
-        "date": "2026-11-30",
-        "foreign_lots": 1910.753,
-        "it_lots": 2.0,
-        "dealer_lots": 415.953,
-        "sum_lots": 2328.706,
-        "pct_float": 0.011724069078739859
       }
     ],
     "returns_table": [
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "2337",
       "ticker": "2337.TW",
-      "asof": "2026-12-18",
+      "asof": "2026-12-21",
       "c_score": 2.4155954145214973,
       "benchmark_pe": 25.354965937392205,
       "source": [
@@ -707,14 +707,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 41.39444435967339,
+          "avg_price": 41.53125,
           "eps": 2.0,
           "revenue_q": null,
-          "pe_ratio": 20.697222179836697,
+          "pe_ratio": 20.765625,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.8162985598538507,
+          "deviation": 0.818996367468036,
           "theo_price": 50.70993187478441
         }
       ],
@@ -728,27 +728,6 @@
       "stock_name": "旺宏"
     },
     "kline_data": [
-      {
-        "date": "2026-06-29",
-        "symbol": "2337.TW",
-        "open": 166.0,
-        "high": 167.5,
-        "low": 158.0,
-        "close": 158.5,
-        "volume": 82784915.0,
-        "adjclose": 158.5,
-        "dividends": 0.0,
-        "MA5": 165.3,
-        "MA20": 159.5,
-        "MA60": 152.55833333333334,
-        "bb_mid": 159.5,
-        "bb_up": 184.6912683285305,
-        "bb_dn": 134.3087316714695,
-        "DIF": 3.40766885737321,
-        "DEA": 3.362580957337752,
-        "HIST": 0.0901758000709165,
-        "volume_lot": 82784.915
-      },
       {
         "date": "2026-06-30",
         "symbol": "2337.TW",
@@ -3247,6 +3226,27 @@
         "DEA": -5.9678643692738325,
         "HIST": 1.1950649080070388,
         "volume_lot": 40282.654
+      },
+      {
+        "date": "2026-12-21",
+        "symbol": "2337.TW",
+        "open": 61.09999847412109,
+        "high": 62.400001525878906,
+        "low": 59.70000076293945,
+        "close": null,
+        "volume": 28520246.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -5.370331915270313,
+        "DEA": -5.848357878473129,
+        "HIST": 0.9560519264056316,
+        "volume_lot": 28520.246
       }
     ]
   }
