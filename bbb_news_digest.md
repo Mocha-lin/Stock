@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-20T21:58:41.566066+00:00
+> 更新時間：2026-12-21T01:50:55.522197+00:00
 
 ### 🚀 Micron plans US$25B New York HBM packaging site
 - **題材**: `HBM記憶體` | **重要性**: `83`
@@ -73,15 +73,6 @@
 
 ---
 
-### ⚖️ Trumpf targets CPO, diamond cooling with laser tech for advanced packaging
-- **題材**: `光通訊與矽光子` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-14T01:49:51Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Berthold Schmidt, chief technology officer (CTO) of German laser and high-tech equipment giant Trumpf, outlined the company's global semiconductor strategy on December 10, highlighting its latest laser applications in co-packaged optics (CPO) and synthetic di…
-- [原文連結](https://www.digitimes.com/news/a20261211PD224/laser-cpo-packaging-technology-cooling.html)
-
----
-
 ### ⚠️ US government to extend Trump tariff refunds to small importers
 - **題材**: `總體風險` | **重要性**: `65`
 - **來源**: Al Jazeera English (2026-12-18T22:14:40Z)
@@ -118,6 +109,15 @@
 
 ---
 
+### ⚖️ Trumpf targets CPO, diamond cooling with laser tech for advanced packaging
+- **題材**: `光通訊與矽光子` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-14T01:49:51Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Berthold Schmidt, chief technology officer (CTO) of German laser and high-tech equipment giant Trumpf, outlined the company's global semiconductor strategy on December 10, highlighting its latest laser applications in co-packaged optics (CPO) and synthetic di…
+- [原文連結](https://www.digitimes.com/news/a20261211PD224/laser-cpo-packaging-technology-cooling.html)
+
+---
+
 ### ⚖️ Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan
 - **題材**: `半導體先進製程` | **重要性**: `62`
 - **來源**: Tom's Hardware UK (2026-12-17T13:05:00Z)
@@ -145,24 +145,6 @@
 
 ---
 
-### ⚖️ Nvidia will halt GPU sales to some 'regional cloud providers' as Jensen Huang says chipmaker will instead provide "integrated computer systems"
-- **題材**: `AI伺服器` | **重要性**: `60`
-- **來源**: TechRadar (2026-12-18T01:05:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Nvidia won't sell Vera Rubin outright to regional clouds anymore: it will own the racks, inspect them and track every GPU.
-- [原文連結](https://www.techradar.com/pro/nvidia-will-halt-gpu-sales-to-some-regional-cloud-providers-as-jensen-huang-says-chipmaker-will-instead-provide-integrated-computer-systems)
-
----
-
-### ⚖️ From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production
-- **題材**: `AI伺服器` | **重要性**: `60`
-- **來源**: Theregister.com (2026-12-18T01:00:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: SPONSORED FEATURE: Organizations shouldn't have to treat complex whole-rack AI as a series of components, says ASUS. That's what its factory validation and testing is for.
-- [原文連結](https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457)
-
----
-
 ### ⚖️ Samsung will invest up to $96 billion more to set up chip factories in the US
 - **題材**: `半導體先進製程` | **重要性**: `60`
 - **來源**: SamMobile (2026-12-17T09:40:09Z)
@@ -178,6 +160,24 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Taiwan leads rally as Asian markets follow gains on Wall Street.
 - [原文連結](https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom)
+
+---
+
+### ⚖️ Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: GSMArena.com (2026-12-15T15:47:02Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Apple’s first order of business for 2027 is to fill out the iPhone 18 generation with the vanilla and affordable “e” models, plus launching the new Air. The three new models are expected to launch in the spring. Chinese publication Economic Daily News reports…
+- [原文連結](https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php)
+
+---
+
+### ⚖️ Hotter-than-expected inflation keeps January rate hike in play
+- **題材**: `總體風險` | **重要性**: `60`
+- **來源**: Yahoo Entertainment (2026-12-15T15:29:42Z)
+- **AI 判讀**: 屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: US wholesale prices cooled in November as a drop in fuel prices gave businesses a break. But absent energy, wholesale prices rose more than expected across manufacturing and supply chains, suggesting that inflation is persisting and keeping the Federal Reserv…
+- [原文連結](https://finance.yahoo.com/economy/policy/article/ppi-hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-152942880.html)
 
 ---
 
