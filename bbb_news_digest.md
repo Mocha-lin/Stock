@@ -1,8 +1,8 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-21T01:50:55.522197+00:00
+> 更新時間：2026-12-21T06:39:36.243019+00:00
 
 ### 🚀 Micron plans US$25B New York HBM packaging site
-- **題材**: `HBM記憶體` | **重要性**: `83`
+- **題材**: `HBM記憶體` | **重要性**: `78`
 - **來源**: Digitimes (2026-12-18T04:15:14Z)
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Micron plans to invest US$25 billion to build its first US advanced packaging site for future high-bandwidth memory (HBM) products, expanding its US manufacturing as memory chip demand surges and Washington pushes to reshore semiconductor production. The faci…
@@ -46,15 +46,6 @@
 
 ---
 
-### 🚀 E2E Networks gains 4% as co adds over 1,000 NVIDIA GPUs to expand its AI computing capacity
-- **題材**: `AI伺服器` | **重要性**: `70`
-- **來源**: Economictimes.com (2026-12-18T04:16:37Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: E2E Networks commissioned its second NVIDIA B200 GPU cluster, adding over 1,000 Blackwell GPUs to its AI cloud infrastructure amid recent stock weakness.
-- [原文連結](https://m.economictimes.com/markets/stocks/news/e2e-networks-shares-in-focus-as-co-adds-over-1000-nvidia-gpus-to-expand-its-ai-computing-capacity/articleshow/136839179.cms)
-
----
-
 ### 🚀 Micron forecasts second-quarter revenue above estimates on steady memory chip demand
 - **題材**: `HBM記憶體` | **重要性**: `70`
 - **來源**: CNA (2026-12-17T21:03:26Z)
@@ -79,6 +70,15 @@
 - **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Small importers previously excluded from the government's electronic tariff refund system will now be given access.
 - [原文連結](https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers)
+
+---
+
+### 🚀 E2E Networks gains 4% as co adds over 1,000 NVIDIA GPUs to expand its AI computing capacity
+- **題材**: `AI伺服器` | **重要性**: `65`
+- **來源**: Economictimes.com (2026-12-18T04:16:37Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: E2E Networks commissioned its second NVIDIA B200 GPU cluster, adding over 1,000 Blackwell GPUs to its AI cloud infrastructure amid recent stock weakness.
+- [原文連結](https://m.economictimes.com/markets/stocks/news/e2e-networks-shares-in-focus-as-co-adds-over-1000-nvidia-gpus-to-expand-its-ai-computing-capacity/articleshow/136839179.cms)
 
 ---
 
