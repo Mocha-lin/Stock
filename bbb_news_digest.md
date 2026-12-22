@@ -1,5 +1,14 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-22T07:11:35.916123+00:00
+> 更新時間：2026-12-22T16:29:56.863378+00:00
+
+### 🚀 AOET targets one million V-grooves monthly by end-2027, optical communications demand outpaces core business
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-21T08:20:00Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Optical lens manufacturer Ability Opto-Electronics Technology (AOET) held an investor conference on December 18, where chairman Vactor Kao identified V-groove components for the co-packaged optics (CPO) supply chain as the company's largest growth driver in 2…
+- [原文連結](https://www.digitimes.com/news/a20261221PD223/ability-opto-electronics-technology-demand-communications-business-cpo.html)
+
+---
 
 ### 🚀 Interview: AUO's Darwin Precisions eyes CPO and advanced packaging, expects first products in 2027
 - **題材**: `光通訊與矽光子` | **重要性**: `78`
@@ -28,21 +37,21 @@
 
 ---
 
-### ⚖️ MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-15T07:20:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: According to recent semiconductor supply chain information and MediaTek's discussions with institutional investors around its latest earnings call, Google's tensor processing unit (TPU) v9 appears on track to enter mass production in the first quarter of 2028.
-- [原文連結](https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html)
-
----
-
 ### ⚠️ Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage
 - **題材**: `光通訊與矽光子` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-17T04:15:41Z)
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Glass-fiber fabric maker Glotech said it successfully developed LowDK2 low-dielectric glass in 2026 and plans to submit samples for customer certification in 2027. The company aims to expand shipments of LowDK2 glass-fiber fabric and Q-glass in the second hal…
 - [原文連結](https://www.digitimes.com/news/a20261217PD221/glotech-shipments-2027-2026-price.html)
+
+---
+
+### ⚖️ MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-15T07:20:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: According to recent semiconductor supply chain information and MediaTek's discussions with institutional investors around its latest earnings call, Google's tensor processing unit (TPU) v9 appears on track to enter mass production in the first quarter of 2028.
+- [原文連結](https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html)
 
 ---
 
@@ -100,15 +109,6 @@
 
 ---
 
-### ⚖️ Ma-tek expands silicon photonics testing with Keysight's 200Gbps platform
-- **題材**: `光通訊與矽光子` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-15T07:30:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Ma-tek is expanding its cooperation with Keysight Technologies to build a turnkey optical transmitter and receiver testing system for silicon photonics and co-packaged optics (CPO). The platform uses Keysight's XP1-class N4372E optical component analyzer and …
-- [原文連結](https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html)
-
----
-
 ### ⚖️ Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan
 - **題材**: `半導體先進製程` | **重要性**: `62`
 - **來源**: Tom's Hardware UK (2026-12-17T13:05:00Z)
@@ -127,21 +127,12 @@
 
 ---
 
-### ⚖️ Samsung reportedly fast-tracks 48GB HBM4E to March 2027
-- **題材**: `AI伺服器` | **重要性**: `62`
-- **來源**: Tom's Hardware UK (2026-12-15T11:35:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.
-- [原文連結](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts)
-
----
-
-### 🚀 FastEV Imperial Hotel Bintulu EV charging station is now live with two 40kW charging bays
-- **題材**: `光通訊與矽光子` | **重要性**: `60`
-- **來源**: SoyaCincau.com (2026-12-19T09:24:19Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: With less than two weeks before the year wraps up, FastEV has added another EV charging station to its rapidly growing network. This time around, Sarawak’s homegrown Charge Point Operator (CPO) has expanded its footprint into Bintulu. Located at Imperial Hote…
-- [原文連結](https://soyacincau.com/2026/12/19/fastev-imperial-hotel-bintulu-ev-chargers-live/)
+### ⚠️ The criminal 'fixer' helping the DOJ with its Nvidia chip-smuggling investigation
+- **題材**: `AI伺服器` | **重要性**: `60`
+- **來源**: Business Insider (2026-12-21T11:00:01Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Ting-Wei Sun staged a warehouse full of fake servers with Nvidia chips to fool the Commerce Department. Now he's helping the feds.
+- [原文連結](https://www.businessinsider.com/chip-smuggler-helps-doj-commerce-megaspeed-nvidia-china-investigations-2026-12)
 
 ---
 
@@ -169,15 +160,6 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Taiwan leads rally as Asian markets follow gains on Wall Street.
 - [原文連結](https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom)
-
----
-
-### ⚖️ Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: GSMArena.com (2026-12-15T15:47:02Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Apple’s first order of business for 2027 is to fill out the iPhone 18 generation with the vanilla and affordable “e” models, plus launching the new Air. The three new models are expected to launch in the spring. Chinese publication Economic Daily News reports…
-- [原文連結](https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php)
 
 ---
 
