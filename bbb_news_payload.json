@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-22T03:42:10.255003+00:00",
+  "generated_at": "2026-12-22T07:11:35.916123+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 69,
@@ -789,32 +789,32 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "bc1a0912c89494ed",
+      "id": "94014e37d893567c",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Samsung could design and make Google’s next-generation 2nm server processor",
-      "summary": "Samsung Foundry, Samsung Electronics’ chip manufacturing division, could design and manufacture Google’s next-generation Axion series Arm-based server processor. If this happens, it would accelerate Samsung Foundry’s path to profitability. Google’s Axion 3-LP…",
-      "original_title": "Samsung could design and make Google’s next-generation 2nm server processor",
-      "url": "https://www.sammobile.com/news/samsung-foundry-design-make-google-axion-3-lpu-2nm-server-processor/",
-      "source": "SamMobile",
-      "domain": "sammobile.com",
-      "published_at": "2026-12-15T05:46:16Z",
-      "importance": 60,
+      "theme": "總體風險",
+      "title": "Oil prices were at a 4-month low. Now Middle East attacks are driving them up.",
+      "summary": "By Helen Clark and Jeslyn Lerh SINGAPORE, Dec 21 (Reuters) - Oil prices rose on Monday as focus returned to attacks on Saudi oil and gas facilities by Yemen's Iran-aligned ‌Houthis and a recent uptick in tanker attacks in the Middle East, raising concern abou…",
+      "original_title": "Oil prices were at a 4-month low. Now Middle East attacks are driving them up.",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-rise-supply-worries-012520817.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-21T04:48:29Z",
+      "importance": 55,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
       ],
       "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
       ],
       "related_models": [
         "003",
@@ -824,7 +824,45 @@
         "009",
         "010"
       ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "f08bf3ce96a77b59",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
+      "summary": "Rubin Colwill is different to most footballers - from his throwback playing style to his \"old people\" interests off the field.",
+      "original_title": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "published_at": "2026-12-21T04:24:23Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "23bc6d637e9fde6f",
@@ -1505,32 +1543,32 @@
       "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "31d6ef48b23e87f9",
+      "id": "bc1a0912c89494ed",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-      "summary": "Mistral 5 Nano (95B) at 107.9 tok/s on one RTX 3090 (24 GB): CUDA MoE hot-expert cache, async PCIe prefetch, compact GDP3, and MTP-2 rollback for llama.cpp - V3sr/chonk.cpp",
-      "original_title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "source": "Github.com",
-      "domain": "github.com",
-      "published_at": "2026-12-18T19:57:18Z",
-      "importance": 50,
+      "theme": "半導體先進製程",
+      "title": "Samsung could design and make Google’s next-generation 2nm server processor",
+      "summary": "Samsung Foundry, Samsung Electronics’ chip manufacturing division, could design and manufacture Google’s next-generation Axion series Arm-based server processor. If this happens, it would accelerate Samsung Foundry’s path to profitability. Google’s Axion 3-LP…",
+      "original_title": "Samsung could design and make Google’s next-generation 2nm server processor",
+      "url": "https://www.sammobile.com/news/samsung-foundry-design-make-google-axion-3-lpu-2nm-server-processor/",
+      "source": "SamMobile",
+      "domain": "sammobile.com",
+      "published_at": "2026-12-15T05:46:16Z",
+      "importance": 55,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
+        "半導體",
+        "CoWoS",
+        "先進製程"
       ],
       "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
       ],
       "related_models": [
         "003",
@@ -1540,7 +1578,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "6e897fa433632879",
@@ -2270,44 +2308,6 @@
       "source": "Nature.com",
       "domain": "nature.com",
       "published_at": "2026-12-16T00:00:00Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "a3219cb9bfb67aee",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Who’s in control of the Strait of Hormuz?",
-      "summary": "Both Iran and the US say they are in charge of the strategic waterway.",
-      "original_title": "Who’s in control of the Strait of Hormuz?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz",
-      "source": "Al Jazeera English",
-      "domain": "aljazeera.com",
-      "published_at": "2026-12-15T21:36:53Z",
       "importance": 50,
       "impact": "neutral",
       "timeframe": "short_term",

@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-22T03:42:10.255003+00:00
+> 更新時間：2026-12-22T07:11:35.916123+00:00
 
 ### 🚀 Interview: AUO's Darwin Precisions eyes CPO and advanced packaging, expects first products in 2027
 - **題材**: `光通訊與矽光子` | **重要性**: `78`
