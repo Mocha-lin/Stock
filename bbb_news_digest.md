@@ -1,5 +1,23 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-21T21:20:12.396494+00:00
+> 更新時間：2026-12-22T03:42:10.255003+00:00
+
+### 🚀 Interview: AUO's Darwin Precisions eyes CPO and advanced packaging, expects first products in 2027
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-21T00:46:47Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Darwin Precisions, a display component maker in the AUO Group, sees its ultra-precision processing technology as a way into the semiconductor market. The company is targeting advanced packaging and co-packaged optics (CPO) and expects to launch products in 20…
+- [原文連結](https://www.digitimes.com/news/a20261221PD210/darwin-precisions-auo-component-cpo-packaging.html)
+
+---
+
+### ⚖️ Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges
+- **題材**: `半導體先進製程` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-21T00:04:47Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: This week’s coverage focused on intensifying competition and constraints across the AI semiconductor supply chain. Intel is expanding design services, reallocating Intel 3 capacity and developing packaging and custom-silicon businesses, while China’s AI chip …
+- [原文連結](https://www.digitimes.com/news/a20261221VL200/2026-intel-competition-design-packaging.html)
+
+---
 
 ### 🚀 Micron plans US$25B New York HBM packaging site
 - **題材**: `HBM記憶體` | **重要性**: `78`
@@ -28,15 +46,6 @@
 
 ---
 
-### ⚖️ TSMC restrictions and SMIC capacity crunch accelerate China chip reshuffle
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-14T22:45:14Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: As the US tightens AI chip export controls, Chinese companies are finding it harder to continue outsourcing wafer production to TSMC, while also facing restrictions on HBM and advanced packaging resources outside China. Supply chain sources said China's AI ch…
-- [原文連結](https://www.digitimes.com/news/a20261214PD229/ai-chip-capacity-tsmc-smic-huawei.html)
-
----
-
 ### 🚀 Micron forecasts second-quarter revenue above estimates on steady memory chip demand
 - **題材**: `HBM記憶體` | **重要性**: `70`
 - **來源**: CNA (2026-12-17T21:03:26Z)
@@ -55,12 +64,12 @@
 
 ---
 
-### ⚠️ US government to extend Trump tariff refunds to small importers
-- **題材**: `總體風險` | **重要性**: `65`
-- **來源**: Al Jazeera English (2026-12-18T22:14:40Z)
-- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Small importers previously excluded from the government's electronic tariff refund system will now be given access.
-- [原文連結](https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers)
+### ⚖️ China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments
+- **題材**: `HBM記憶體` | **重要性**: `67`
+- **來源**: Tom's Hardware UK (2026-12-18T13:20:37Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: The Chinese tech giant is asking some of its customers to bring their own HBM chips for the Huawei AI chips they're buying, but domestic supply remains constrained.
+- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000)
 
 ---
 
@@ -100,15 +109,6 @@
 
 ---
 
-### ⚖️ Trumpf targets CPO, diamond cooling with laser tech for advanced packaging
-- **題材**: `光通訊與矽光子` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-14T01:49:51Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Berthold Schmidt, chief technology officer (CTO) of German laser and high-tech equipment giant Trumpf, outlined the company's global semiconductor strategy on December 10, highlighting its latest laser applications in co-packaged optics (CPO) and synthetic di…
-- [原文連結](https://www.digitimes.com/news/a20261211PD224/laser-cpo-packaging-technology-cooling.html)
-
----
-
 ### ⚖️ Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan
 - **題材**: `半導體先進製程` | **重要性**: `62`
 - **來源**: Tom's Hardware UK (2026-12-17T13:05:00Z)
@@ -128,11 +128,29 @@
 ---
 
 ### ⚖️ Samsung reportedly fast-tracks 48GB HBM4E to March 2027
-- **題材**: `HBM記憶體` | **重要性**: `62`
+- **題材**: `AI伺服器` | **重要性**: `62`
 - **來源**: Tom's Hardware UK (2026-12-15T11:35:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.
 - [原文連結](https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts)
+
+---
+
+### 🚀 FastEV Imperial Hotel Bintulu EV charging station is now live with two 40kW charging bays
+- **題材**: `光通訊與矽光子` | **重要性**: `60`
+- **來源**: SoyaCincau.com (2026-12-19T09:24:19Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: With less than two weeks before the year wraps up, FastEV has added another EV charging station to its rapidly growing network. This time around, Sarawak’s homegrown Charge Point Operator (CPO) has expanded its footprint into Bintulu. Located at Imperial Hote…
+- [原文連結](https://soyacincau.com/2026/12/19/fastev-imperial-hotel-bintulu-ev-chargers-live/)
+
+---
+
+### ⚠️ US government to extend Trump tariff refunds to small importers
+- **題材**: `總體風險` | **重要性**: `60`
+- **來源**: Al Jazeera English (2026-12-18T22:14:40Z)
+- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Small importers previously excluded from the government's electronic tariff refund system will now be given access.
+- [原文連結](https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers)
 
 ---
 
@@ -160,24 +178,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Apple’s first order of business for 2027 is to fill out the iPhone 18 generation with the vanilla and affordable “e” models, plus launching the new Air. The three new models are expected to launch in the spring. Chinese publication Economic Daily News reports…
 - [原文連結](https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php)
-
----
-
-### ⚖️ Hotter-than-expected inflation keeps January rate hike in play
-- **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Yahoo Entertainment (2026-12-15T15:29:42Z)
-- **AI 判讀**: 屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: US wholesale prices cooled in November as a drop in fuel prices gave businesses a break. But absent energy, wholesale prices rose more than expected across manufacturing and supply chains, suggesting that inflation is persisting and keeping the Federal Reserv…
-- [原文連結](https://finance.yahoo.com/economy/policy/article/ppi-hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-152942880.html)
-
----
-
-### ⚖️ Samsung could design and make Google’s next-generation 2nm server processor
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: SamMobile (2026-12-15T05:46:16Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Foundry, Samsung Electronics’ chip manufacturing division, could design and manufacture Google’s next-generation Axion series Arm-based server processor. If this happens, it would accelerate Samsung Foundry’s path to profitability. Google’s Axion 3-LP…
-- [原文連結](https://www.sammobile.com/news/samsung-foundry-design-make-google-axion-3-lpu-2nm-server-processor/)
 
 ---
 
