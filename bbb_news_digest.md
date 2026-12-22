@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-22T16:29:56.863378+00:00
+> 更新時間：2026-12-22T19:42:19.635177+00:00
 
 ### 🚀 AOET targets one million V-grooves monthly by end-2027, optical communications demand outpaces core business
 - **題材**: `光通訊與矽光子` | **重要性**: `78`
