@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-23T06:46:25.189110+00:00
+> 更新時間：2026-12-23T16:19:23.341048+00:00
 
 ### ⚖️ Semifive takes cues from Alchip in Samsung-led ASIC push
 - **題材**: `光通訊與矽光子` | **重要性**: `78`
@@ -55,15 +55,6 @@
 
 ---
 
-### ⚖️ Amkor opens Songdo test facility to pair with Gwangju advanced packaging for AI chips
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-21T07:55:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Amkor Technology has opened a new semiconductor test facility at its K5 campus in Songdo, Incheon, in a step toward linking testing in Songdo with advanced packaging in Gwangju to form an end-to-end back-end production chain for AI chips in South Korea.
-- [原文連結](https://www.digitimes.com/news/a20261221VL212/amkor-packaging-chips-testing-production.html)
-
----
-
 ### ⚠️ Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage
 - **題材**: `光通訊與矽光子` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-17T04:15:41Z)
@@ -109,21 +100,21 @@
 
 ---
 
-### ⚖️ Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing
-- **題材**: `半導體先進製程` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-16T23:04:41Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Taiwan Semiconductor Manufacturing Co. (TSMC) on Wednesday confirmed plans to build and operate a $22.6 billion fab in Brazos County, Texas, using its 2-nanometer technology. Four of its biggest US customers endorsed the project in the company's announcement:…
-- [原文連結](https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html)
-
----
-
 ### ⚖️ TSMC raises 2nm SRAM cell current by 7% as A14 advances
 - **題材**: `半導體先進製程` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-16T17:05:00Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: TSMC has increased the cell current of static random-access memory (SRAM) on its production 2nm (N2) platform by 7% without a reported yield penalty, while developing smaller SRAM cells for its next-generation A14 process.
 - [原文連結](https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html)
+
+---
+
+### ⚖️ Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants
+- **題材**: `半導體先進製程` | **重要性**: `67`
+- **來源**: Tom's Hardware UK (2026-12-22T14:42:21Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export controls and import restrictions could complicate Intel's plans.
+- [原文連結](https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators)
 
 ---
 
@@ -145,15 +136,6 @@
 
 ---
 
-### 🚀 (PR) Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26
-- **題材**: `光通訊與矽光子` | **重要性**: `65`
-- **來源**: Techpowerup.com (2026-12-18T11:05:51Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: TrendForce's latest IC design industry research indicates that growing AI demand drove NVIDIA and Broadcom to achieve triple-digit YoY revenue growth in the third quarter of 2026, while suppliers specializing in interconnect and networking chips also benefite…
-- [原文連結](https://www.techpowerup.com/355924/global-top-ten-ic-design-houses-post-81-yoy-revenue-growth-in-3q26)
-
----
-
 ### 🚀 E2E Networks gains 4% as co adds over 1,000 NVIDIA GPUs to expand its AI computing capacity
 - **題材**: `AI伺服器` | **重要性**: `65`
 - **來源**: Economictimes.com (2026-12-18T04:16:37Z)
@@ -163,21 +145,39 @@
 
 ---
 
-### 🚀 Oil Price Today (December 18): Brent crude reclaims $90 as fresh strikes reignite supply worries. What are experts saying?
-- **題材**: `總體風險` | **重要性**: `65`
-- **來源**: Economictimes.com (2026-12-18T02:21:45Z)
-- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Crude oil price : Oil prices slipped on Thursday as tanker attacks near Iraq’s Basra port intensified concerns over crude supplies from West Asia. Brent traded near $90, while WTI hovered around $81 after gains in the prior two sessions. December exports rema…
-- [原文連結](https://m.economictimes.com/markets/commodities/news/oil-price-today-december-18-brent-crude-reclaims-90-as-fresh-strikes-reignite-supply-worries-what-are-experts-saying/articleshow/136837572.cms)
-
----
-
 ### 🚀 The Dow is on track to erase its 2026 losses as chip stocks surge
 - **題材**: `半導體先進製程` | **重要性**: `65`
 - **來源**: Yahoo Entertainment (2026-12-17T17:49:08Z)
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: US stocks soared in Thursday trading as tech stocks roared back following Commerce Secretary Howard Lutnick’s Senate hearing, while investors awaited Micron's (MU) earnings.The Dow Jones Industrial Average (^DJI) gained 2%, or over 950 points, while the S&P 5…
 - [原文連結](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html)
+
+---
+
+### ⚖️ Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan
+- **題材**: `半導體先進製程` | **重要性**: `62`
+- **來源**: Tom's Hardware UK (2026-12-17T13:05:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung plans three more fabs in Taylor, Texas, raising its investment in the state to as much as $133 billion.
+- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support)
+
+---
+
+### ⚖️ TSMC announces a $22.6 billion 2nm-capable fab in Texas
+- **題材**: `半導體先進製程` | **重要性**: `62`
+- **來源**: Tom's Hardware UK (2026-12-17T11:25:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: TSMC announces plans to build a $22.6-billion 2nm-capable fab in Brazos County, Texas.
+- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab)
+
+---
+
+### 🚀 Samsung's Exynos 2700 is official, and it's promising big upgrades for the Galaxy S27
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: Android Central (2026-12-22T14:27:54Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung is getting serious about fixing Exynos thermal performance.
+- [原文連結](https://www.androidcentral.com/phones/samsung-galaxy/samsung-exynos-2700-is-official)
 
 ---
 
