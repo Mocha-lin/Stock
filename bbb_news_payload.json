@@ -1,10 +1,48 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-22T19:42:19.635177+00:00",
+  "generated_at": "2026-12-23T03:07:24.546152+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 68,
   "items": [
+    {
+      "id": "034b44736a796cdf",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Semifive takes cues from Alchip in Samsung-led ASIC push",
+      "summary": "South Korean application-specific integrated circuit (ASIC) design services provider Semifive is seeking to replicate Alchip Technologies' success in integrating Taiwan's semiconductor supply chain, combining Samsung Electronics' foundry services with its own…",
+      "original_title": "Semifive takes cues from Alchip in Samsung-led ASIC push",
+      "url": "https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-21T23:24:17Z",
+      "importance": 78,
+      "impact": "neutral",
+      "timeframe": "short_to_mid_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
     {
       "id": "4ad330f0a85fda78",
       "dataset": "market_news",
@@ -155,6 +193,79 @@
       "reason": "屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
+      "id": "332914914c9f2b8c",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Samsung eyes US$15 billion HBM4E expansion",
+      "summary": "Samsung Electronics is reportedly preparing to invest more than KRW20 trillion (approx. US$15 billion) in DRAM production lines for HBM4E, its next-generation high-bandwidth memory (HBM), seeking to lower manufacturing costs and strengthen its price competiti…",
+      "original_title": "Samsung eyes US$15 billion HBM4E expansion",
+      "url": "https://www.digitimes.com/news/a20261222VL212/samsung-dram-expansion-production-capacity.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-22T03:05:00Z",
+      "importance": 73,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "a8e404891d528b0e",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Amkor opens Songdo test facility to pair with Gwangju advanced packaging for AI chips",
+      "summary": "Amkor Technology has opened a new semiconductor test facility at its K5 campus in Songdo, Incheon, in a step toward linking testing in Songdo with advanced packaging in Gwangju to form an end-to-end back-end production chain for AI chips in South Korea.",
+      "original_title": "Amkor opens Songdo test facility to pair with Gwangju advanced packaging for AI chips",
+      "url": "https://www.digitimes.com/news/a20261221VL212/amkor-packaging-chips-testing-production.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-21T07:55:00Z",
+      "importance": 73,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
       "id": "8a571395c06f77ed",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -193,32 +304,29 @@
       "reason": "屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
-      "id": "e8bc20dd365ce1b6",
+      "id": "7caa7af3235e9272",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case",
-      "summary": "According to recent semiconductor supply chain information and MediaTek's discussions with institutional investors around its latest earnings call, Google's tensor processing unit (TPU) v9 appears on track to enter mass production in the first quarter of 2028.",
-      "original_title": "MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case",
-      "url": "https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-15T07:20:00Z",
-      "importance": 73,
-      "impact": "neutral",
+      "theme": "HBM記憶體",
+      "title": "Samsung plans massive HBM4E memory production expansion for 2027",
+      "summary": "As AI adoption continues to grow, demand for the hardware that powers it, particularly memory chips, has skyrocketed. With demand outpacing supply, memory prices have surged, allowing major manufacturers such as Samsung to enjoy substantial profits. Now, the …",
+      "original_title": "Samsung plans massive HBM4E memory production expansion for 2027",
+      "url": "https://www.sammobile.com/news/samsung-plans-massive-hbm4e-memory-production-expansion-2027/",
+      "source": "SamMobile",
+      "domain": "sammobile.com",
+      "published_at": "2026-12-21T20:06:29Z",
+      "importance": 70,
+      "impact": "positive",
       "timeframe": "short_term",
       "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
+        "HBM",
+        "記憶體"
       ],
       "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
       ],
       "related_models": [
         "003",
@@ -228,7 +336,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
+      "reason": "屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "a176f79f8970892e",
@@ -301,6 +409,82 @@
       "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "fcff36d0cfe075cd",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing",
+      "summary": "Taiwan Semiconductor Manufacturing Co. (TSMC) on Wednesday confirmed plans to build and operate a $22.6 billion fab in Brazos County, Texas, using its 2-nanometer technology. Four of its biggest US customers endorsed the project in the company's announcement:…",
+      "original_title": "Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing",
+      "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-16T23:04:41Z",
+      "importance": 68,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "80e0f6584cf82d51",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "TSMC raises 2nm SRAM cell current by 7% as A14 advances",
+      "summary": "TSMC has increased the cell current of static random-access memory (SRAM) on its production 2nm (N2) platform by 7% without a reported yield penalty, while developing smaller SRAM cells for its next-generation A14 process.",
+      "original_title": "TSMC raises 2nm SRAM cell current by 7% as A14 advances",
+      "url": "https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-16T17:05:00Z",
+      "importance": 68,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "e12f22c08b22400a",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -334,6 +518,44 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "379e5b5d11cfbf6a",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+      "summary": "Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government. Read more",
+      "original_title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+      "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+      "source": "Eurogamer.net",
+      "domain": "eurogamer.net",
+      "published_at": "2026-12-21T09:29:10Z",
+      "importance": 65,
+      "impact": "negative",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "6fcb9471f3138cc2",
@@ -410,6 +632,44 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "14b0fe9f65e32750",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Oil Price Today (December 18): Brent crude reclaims $90 as fresh strikes reignite supply worries. What are experts saying?",
+      "summary": "Crude oil price : Oil prices slipped on Thursday as tanker attacks near Iraq’s Basra port intensified concerns over crude supplies from West Asia. Brent traded near $90, while WTI hovered around $81 after gains in the prior two sessions. December exports rema…",
+      "original_title": "Oil Price Today (December 18): Brent crude reclaims $90 as fresh strikes reignite supply worries. What are experts saying?",
+      "url": "https://m.economictimes.com/markets/commodities/news/oil-price-today-december-18-brent-crude-reclaims-90-as-fresh-strikes-reignite-supply-worries-what-are-experts-saying/articleshow/136837572.cms",
+      "source": "Economictimes.com",
+      "domain": "m.economictimes.com",
+      "published_at": "2026-12-18T02:21:45Z",
+      "importance": 65,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "738349d4716e7b43",
@@ -526,6 +786,44 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "a39f6d51bc25d8d1",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Oppo's new launch plans for the Find N7, the Pocket camera, and the wide candybar leak",
+      "summary": "The Oppo Find N7 has been tipped to arrive in Q1 2027, much like the Find N6, which was announced in March this year. Today, Digital Chat Station is narrowing that window down. According to the tipster, the 7.6-inch wide foldable is tentatively set to arrive …",
+      "original_title": "Oppo's new launch plans for the Find N7, the Pocket camera, and the wide candybar leak",
+      "url": "https://www.gsmarena.com/oppos_new_launch_plans_for_the_find_n7_the_pocket_camera_and_the_wide_candybar_leak-news-76012.php",
+      "source": "GSMArena.com",
+      "domain": "gsmarena.com",
+      "published_at": "2026-12-22T03:02:02Z",
+      "importance": 60,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "7ece2cbec21854bb",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -602,6 +900,44 @@
       "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "3cdc35e1025a0d07",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "(PR) Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
+      "summary": "Micron Technology, Inc. (Nasdaq: MU) today announced plans to invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for future high-bandwidth memory (HBM) products.\n\nThe site will include new cleanroom space for advanced packa…",
+      "original_title": "(PR) Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
+      "url": "https://www.techpowerup.com/355908/micron-to-invest-usd-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory",
+      "source": "Techpowerup.com",
+      "domain": "techpowerup.com",
+      "published_at": "2026-12-17T18:10:54Z",
+      "importance": 60,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "6201f12f071865e6",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -675,56 +1011,18 @@
       "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "1b0e950ada80ec89",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Ma-tek expands silicon photonics testing with Keysight's 200Gbps platform",
-      "summary": "Ma-tek is expanding its cooperation with Keysight Technologies to build a turnkey optical transmitter and receiver testing system for silicon photonics and co-packaged optics (CPO). The platform uses Keysight's XP1-class N4372E optical component analyzer and …",
-      "original_title": "Ma-tek expands silicon photonics testing with Keysight's 200Gbps platform",
-      "url": "https://www.digitimes.com/news/a20261215PD202/silicon-photonics-testing-keysight-cpo.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-15T07:30:00Z",
-      "importance": 58,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "81a3d9a4d9ebfb12",
+      "id": "7d673c6f7b6f7de1",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "HBM記憶體",
-      "title": "Samsung reportedly fast-tracks 48GB HBM4E to March 2027",
-      "summary": "Samsung has reportedly moved HBM4E mass production up to March 2027, about three months earlier than it planned.",
-      "original_title": "Samsung reportedly fast-tracks 48GB HBM4E to March 2027",
-      "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts",
-      "source": "Tom's Hardware UK",
-      "domain": "tomshardware.com",
-      "published_at": "2026-12-15T11:35:00Z",
-      "importance": 57,
+      "title": "Next-gen HBM memory could do its own AI math to take the load off GPUs — cutting power draw and heat ahead of a possible 2030 launch",
+      "summary": "SK Hynix is developing HBM memory with built-in computing capabilities to reduce GPU workloads, electricity consumption, and heat during AI processing.",
+      "original_title": "Next-gen HBM memory could do its own AI math to take the load off GPUs — cutting power draw and heat ahead of a possible 2030 launch",
+      "url": "https://www.techradar.com/pro/next-gen-hbm-memory-could-do-its-own-ai-math-to-take-the-load-off-gpus-cutting-power-draw-and-heat-ahead-of-a-possible-2030-launch",
+      "source": "TechRadar",
+      "domain": "techradar.com",
+      "published_at": "2026-12-22T01:20:00Z",
+      "importance": 55,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -746,6 +1044,82 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "77cf574c1f7115b7",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "original_title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "source": "Wired",
+      "domain": "wired.com",
+      "published_at": "2026-12-21T21:52:38Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "7e9440887df4bad9",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+      "summary": "WASHINGTON (AP) — The House on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administra…",
+      "original_title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+      "url": "https://www.yahoo.com/news/politics/articles/house-passes-bill-tighten-ai-213504001.html",
+      "source": "Yahoo Entertainment",
+      "domain": "yahoo.com",
+      "published_at": "2026-12-21T21:35:04Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "4945f2bb1006e967",
@@ -938,32 +1312,32 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "a56a2ff2675bc041",
+      "id": "2f2d1a0ddfeb7ce5",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "HandBrake update adds 11 new audio filters, Intel VP9 encoder",
-      "summary": "HandBrake 1.12.0 is out, in time for any post-Christmas video transcoding tasks. This update to the open-source media conversion tool, the first since June 2026, adds 11 new audio filters, including a compressor, limiter, dialog enhancer and loudness normalis…",
-      "original_title": "HandBrake update adds 11 new audio filters, Intel VP9 encoder",
-      "url": "https://www.omgubuntu.co.uk/2026/12/handbrake-1-12-update",
-      "source": "Omgubuntu.co.uk",
-      "domain": "omgubuntu.co.uk",
-      "published_at": "2026-12-20T22:38:21Z",
+      "theme": "光通訊與矽光子",
+      "title": "FastEV Imperial Hotel Bintulu EV charging station is now live with two 40kW charging bays",
+      "summary": "With less than two weeks before the year wraps up, FastEV has added another EV charging station to its rapidly growing network. This time around, Sarawak’s homegrown Charge Point Operator (CPO) has expanded its footprint into Bintulu. Located at Imperial Hote…",
+      "original_title": "FastEV Imperial Hotel Bintulu EV charging station is now live with two 40kW charging bays",
+      "url": "https://soyacincau.com/2026/12/19/fastev-imperial-hotel-bintulu-ev-chargers-live/",
+      "source": "SoyaCincau.com",
+      "domain": "soyacincau.com",
+      "published_at": "2026-12-19T09:24:19Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "positive",
       "timeframe": "short_term",
       "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
+        "光通訊",
+        "CPO",
+        "矽光子"
       ],
       "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
       ],
       "related_models": [
         "003",
@@ -973,7 +1347,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "d3415e563bbe6f3c",
@@ -1348,158 +1722,6 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "f32120704d7eb73a",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors",
-      "summary": "A foundry-compatible germanium-on-silicon photodetector achieves data rates up to 520 Gbps, combining exceptional bandwidth, quantum efficiency and optical-power tolerance for next-generation high-speed optical communications.",
-      "original_title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors",
-      "url": "https://www.nature.com/articles/s41586-026-11314-9",
-      "source": "Nature.com",
-      "domain": "nature.com",
-      "published_at": "2026-12-16T00:00:00Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "e4f940c922efc125",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March",
-      "summary": "Apple’s first order of business for 2027 is to fill out the iPhone 18 generation with the vanilla and affordable “e” models, plus launching the new Air. The three new models are expected to launch in the spring. Chinese publication Economic Daily News reports…",
-      "original_title": "Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March",
-      "url": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php",
-      "source": "GSMArena.com",
-      "domain": "gsmarena.com",
-      "published_at": "2026-12-15T15:47:02Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "c25a62767a3b7629",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Hotter-than-expected inflation keeps January rate hike in play",
-      "summary": "US wholesale prices cooled in November as a drop in fuel prices gave businesses a break. But absent energy, wholesale prices rose more than expected across manufacturing and supply chains, suggesting that inflation is persisting and keeping the Federal Reserv…",
-      "original_title": "Hotter-than-expected inflation keeps January rate hike in play",
-      "url": "https://finance.yahoo.com/economy/policy/article/ppi-hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-152942880.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-15T15:29:42Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "bc1a0912c89494ed",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Samsung could design and make Google’s next-generation 2nm server processor",
-      "summary": "Samsung Foundry, Samsung Electronics’ chip manufacturing division, could design and manufacture Google’s next-generation Axion series Arm-based server processor. If this happens, it would accelerate Samsung Foundry’s path to profitability. Google’s Axion 3-LP…",
-      "original_title": "Samsung could design and make Google’s next-generation 2nm server processor",
-      "url": "https://www.sammobile.com/news/samsung-foundry-design-make-google-axion-3-lpu-2nm-server-processor/",
-      "source": "SamMobile",
-      "domain": "sammobile.com",
-      "published_at": "2026-12-15T05:46:16Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "661b1e727b7e3b58",
@@ -1917,6 +2139,82 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "027184bed2545f93",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "The drumbeat of banking cyberattack warnings is getting louder",
+      "summary": "Bankers are increasingly worried that AI-enabled hacks could throw a wrench into the global financial market.",
+      "original_title": "The drumbeat of banking cyberattack warnings is getting louder",
+      "url": "https://www.businessinsider.com/banks-cybersecurity-ai-warnings-2026-12",
+      "source": "Business Insider",
+      "domain": "businessinsider.com",
+      "published_at": "2026-12-16T21:12:31Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "9a7a2f80886d7845",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Announcing YC Top Companies 2026",
+      "summary": "Today we're excited to share the 2026 YC Top Companies list. The list includes the 100 most valuable private YC companies as of November 1, 2026.",
+      "original_title": "Announcing YC Top Companies 2026",
+      "url": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies",
+      "source": "Hacker News",
+      "domain": "ycombinator.com",
+      "published_at": "2026-12-16T17:29:00Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "215f3e8420f8b63c",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2180,167 +2478,18 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "73e4bd648de99887",
+      "id": "f32120704d7eb73a",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "How the oil crisis is reshaping the electric-vehicle transition",
-      "summary": "Technology has made rapid electrification possible, but political and industrial choices being made now will determine the pace, cost and benefits of the transition.",
-      "original_title": "How the oil crisis is reshaping the electric-vehicle transition",
-      "url": "https://www.nature.com/articles/d41586-026-04032-9",
+      "theme": "光通訊與矽光子",
+      "title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors",
+      "summary": "A foundry-compatible germanium-on-silicon photodetector achieves data rates up to 520 Gbps, combining exceptional bandwidth, quantum efficiency and optical-power tolerance for next-generation high-speed optical communications.",
+      "original_title": "Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors",
+      "url": "https://www.nature.com/articles/s41586-026-11314-9",
       "source": "Nature.com",
       "domain": "nature.com",
       "published_at": "2026-12-16T00:00:00Z",
       "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "cc7d5c8d36a379a1",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Long Live Budget Smartphones! Demand for Recycled Memory Is Booming",
-      "summary": "A new forecast says 5% of all smartphones globally will use recycled memory in 2027.",
-      "original_title": "Long Live Budget Smartphones! Demand for Recycled Memory Is Booming",
-      "url": "https://www.cnet.com/tech/mobile/budget-phones-increased-demand-recycled-memory/",
-      "source": "CNET",
-      "domain": "cnet.com",
-      "published_at": "2026-12-15T21:30:10Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "ddcc19934cae4740",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Intel Doesn’t Have to Beat TSMC to Make Its Foundry Business a Success - Yahoo Finance",
-      "summary": "Intel Doesn’t Have to Beat TSMC to Make Its Foundry Business a Success  Yahoo Finance",
-      "original_title": "Intel Doesn’t Have to Beat TSMC to Make Its Foundry Business a Success - Yahoo Finance",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ2gwQVJEd3VST1Y3U21IaEZGZHVKNmx3U3ZpRUxreDRKa0R6dHEtVElmSjNwTU5iUFlXVXZlSXcyU2R4bGN2bjFmSUhjU0hqV3ZTU2RwNHcyYkxjV0ZCc25wUXVIU1VaTVdnaGpaSzlzdHlqOUFmNVdjd0syZ2lRbFU1ZnV4ZklPai12N09pSGh4Zw?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AXlot9wJPvNjr5kCJwce2QezUfNs6vl1r6ZxHGPHdYc13rvBcSYmewMkiMMask6bKIOOdCPYTuNSS6XrTWxUX4-NmdskExdl2QWH",
-      "source": "Google News",
-      "domain": "consent.google.com",
-      "published_at": "2026-12-15T14:47:17Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "f4ea66730bea0fe1",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "The Gray Area Between Business and Power Is Exposing American Industry to Geopolitical Risk - Global Security Review",
-      "summary": "The Gray Area Between Business and Power Is Exposing American Industry to Geopolitical Risk  Global Security Review",
-      "original_title": "The Gray Area Between Business and Power Is Exposing American Industry to Geopolitical Risk - Global Security Review",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSlc1eFA1ZmFrWC1fa2pSZkZ3eEhQUVFhblZ2MEtROGRNWkJrWm9iVHNHUmdrd2RNbmUyVWRFaE51RkYtMm1zR1VlT240RGg1S2steXdfVkQ2RVJhR2FnQmEzRGpHMjNDMjhaaUNQWGJncTRwMThfcHQ3QjVpbnN3QnBqblYtSElQS1ZLREpEVnNiVXI3dmpzdEwtRlZ5b0k5aVdIenJDTjNYSHFzOGlocnhZdzlXaVdmUUlmNi1wUmJDZ1k?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9ySNpBERvEYM-ESAHIQEhhk7jfTFaCvuZ9bo4gWWyodBu_LxNmYRwxGNbYLUebV02l3qQOf6tjL_X6Q3bowhHQjKyR596vc",
-      "source": "Google News",
-      "domain": "consent.google.com",
-      "published_at": "2026-12-15T13:38:19Z",
-      "importance": 50,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "8144c32512468c6f",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Credo Stock Price Prediction: Wall Street Sees More Upside Ahead in 2027",
-      "summary": "Credo Stock Price Prediction: Wall Street Sees More Upside Ahead in 2027\nCredo Technology (NASDAQ:CRDO | CRDO Price Prediction) makes the connections that keep AI clusters running: Active Electrical Cables (AECs), optical DSPs, silicon photonics and ZeroFlap …",
-      "original_title": "Credo Stock Price Prediction: Wall Street Sees More Upside Ahead in 2027",
-      "url": "https://biztoc.com/x/35b08287af87b898",
-      "source": "Biztoc.com",
-      "domain": "biztoc.com",
-      "published_at": "2026-12-15T18:29:07Z",
-      "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -2364,131 +2513,20 @@
         "009",
         "010"
       ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "b8c97797a2cf0d96",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "summary": "an ultra low-latency, Fibonacci Forest memory allocator  - rfgplk/fibmalloc",
-      "original_title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "url": "https://github.com/rfgplk/fibmalloc",
-      "source": "Github.com",
-      "domain": "github.com",
-      "published_at": "2026-12-15T17:26:23Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "2db7cdf41a2fb236",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "4 Big Changes Coming To The Mac In 2027",
-      "summary": "2026 was a year of big changes for Apple products, and 2027 looks to be no different, with these four substantial changes coming to the Mac line.",
-      "original_title": "4 Big Changes Coming To The Mac In 2027",
-      "url": "https://www.bgr.com/2346435/big-changes-coming-mac-2027/",
-      "source": "BGR",
-      "domain": "bgr.com",
-      "published_at": "2026-12-15T16:17:00Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "ead009580d03a766",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Chile’s New Rubin Observatory Replays the Sky—7 Million Alerts a Night - LatinAmerican Post",
-      "summary": "<ol><li>Chile’s New Rubin Observatory Replays the Sky—7 Million Alerts a Night  LatinAmerican Post\r\n</li><li>Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)  Space\r\n</li><li>Vera C. Rubin Observatory annou…",
-      "original_title": "Chile’s New Rubin Observatory Replays the Sky—7 Million Alerts a Night - LatinAmerican Post",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiuwFBVV95cUxObm40MzBFSXRUNHF2bGR5ZG1GZnpzS0pGVVJXN0cxV1hmeXN1cVI4NTF2TXFKeU5oUkl3Q29jSXhJOWphLTNfQVk2N1BGUFRQb2Y5QVBmS0YtZWxZV2RpYWIzdFF6cDB2YlM3MEZDZUJrWHROTUNyclBCOC1TQTVtSGQyZVdoS205OTZKRnNqTTNsOFg1ZEtrYlZyaWxlcGtvUW1XaEdWbHVReXp5TWFvN05lY3djTXFWQ2Nv?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9ynTu6QO1g32NLZZu7Pj1_wqv8T8YT19ZdN-opr9nX7TEMh8nTexMN8a2vRuNqesaKx-eFkHcMq1BYlvw7pQ66TSsnQgRi2",
-      "source": "Google News",
-      "domain": "consent.google.com",
-      "published_at": "2026-12-15T13:44:28Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "af5740f1c6a34046",
+      "id": "73e4bd648de99887",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "總體風險",
-      "title": "OPEC says it is working to guarantee stability for oil producers and buyers",
-      "summary": "The head of the oil production collective says it can help stabilise markets after a volatile year.",
-      "original_title": "OPEC says it is working to guarantee stability for oil producers and buyers",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers",
-      "source": "Al Jazeera English",
-      "domain": "aljazeera.com",
-      "published_at": "2026-12-15T13:35:13Z",
+      "title": "How the oil crisis is reshaping the electric-vehicle transition",
+      "summary": "Technology has made rapid electrification possible, but political and industrial choices being made now will determine the pace, cost and benefits of the transition.",
+      "original_title": "How the oil crisis is reshaping the electric-vehicle transition",
+      "url": "https://www.nature.com/articles/d41586-026-04032-9",
+      "source": "Nature.com",
+      "domain": "nature.com",
+      "published_at": "2026-12-16T00:00:00Z",
       "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -2514,44 +2552,6 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
-      "id": "9f7de962ae6e03cf",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Now’s the Time to Apply to Speak at SaaStr AI 2027 (AgentFest): Who Last Took the Stage, and Who We Want Next",
-      "summary": "SaaStr AI Annual 2027 (“Agentfest”) is May 11-12, 2027 at the San Mateo County Event Center in the SF Bay Area. Applications to speak or lead a roundtable are open now. Every year the same thing happens. The best operators wait until March to apply, and by th…",
-      "original_title": "Now’s the Time to Apply to Speak at SaaStr AI 2027 (AgentFest): Who Last Took the Stage, and Who We Want Next",
-      "url": "https://www.saastr.com/nows-the-time-to-apply-to-speak-at-saastr-ai-2027-agentfest-who-last-took-the-stage-and-who-we-want-next/",
-      "source": "Saastr.com",
-      "domain": "saastr.com",
-      "published_at": "2026-12-15T13:00:05Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     }
   ]
 }

@@ -1,5 +1,14 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-22T19:42:19.635177+00:00
+> 更新時間：2026-12-23T03:07:24.546152+00:00
+
+### ⚖️ Semifive takes cues from Alchip in Samsung-led ASIC push
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-21T23:24:17Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: South Korean application-specific integrated circuit (ASIC) design services provider Semifive is seeking to replicate Alchip Technologies' success in integrating Taiwan's semiconductor supply chain, combining Samsung Electronics' foundry services with its own…
+- [原文連結](https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html)
+
+---
 
 ### 🚀 AOET targets one million V-grooves monthly by end-2027, optical communications demand outpaces core business
 - **題材**: `光通訊與矽光子` | **重要性**: `78`
@@ -37,6 +46,24 @@
 
 ---
 
+### ⚖️ Samsung eyes US$15 billion HBM4E expansion
+- **題材**: `HBM記憶體` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-22T03:05:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Samsung Electronics is reportedly preparing to invest more than KRW20 trillion (approx. US$15 billion) in DRAM production lines for HBM4E, its next-generation high-bandwidth memory (HBM), seeking to lower manufacturing costs and strengthen its price competiti…
+- [原文連結](https://www.digitimes.com/news/a20261222VL212/samsung-dram-expansion-production-capacity.html)
+
+---
+
+### ⚖️ Amkor opens Songdo test facility to pair with Gwangju advanced packaging for AI chips
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-21T07:55:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Amkor Technology has opened a new semiconductor test facility at its K5 campus in Songdo, Incheon, in a step toward linking testing in Songdo with advanced packaging in Gwangju to form an end-to-end back-end production chain for AI chips in South Korea.
+- [原文連結](https://www.digitimes.com/news/a20261221VL212/amkor-packaging-chips-testing-production.html)
+
+---
+
 ### ⚠️ Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage
 - **題材**: `光通訊與矽光子` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-17T04:15:41Z)
@@ -46,12 +73,12 @@
 
 ---
 
-### ⚖️ MediaTek explores hybrid TSMC-Intel advanced packaging, with TPU v10 a potential test case
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-15T07:20:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: According to recent semiconductor supply chain information and MediaTek's discussions with institutional investors around its latest earnings call, Google's tensor processing unit (TPU) v9 appears on track to enter mass production in the first quarter of 2028.
-- [原文連結](https://www.digitimes.com/news/a20261215PD211/tpu-mediatek-packaging-supply-chain-production.html)
+### 🚀 Samsung plans massive HBM4E memory production expansion for 2027
+- **題材**: `HBM記憶體` | **重要性**: `70`
+- **來源**: SamMobile (2026-12-21T20:06:29Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: As AI adoption continues to grow, demand for the hardware that powers it, particularly memory chips, has skyrocketed. With demand outpacing supply, memory prices have surged, allowing major manufacturers such as Samsung to enjoy substantial profits. Now, the …
+- [原文連結](https://www.sammobile.com/news/samsung-plans-massive-hbm4e-memory-production-expansion-2027/)
 
 ---
 
@@ -73,12 +100,39 @@
 
 ---
 
+### ⚖️ Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-16T23:04:41Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Taiwan Semiconductor Manufacturing Co. (TSMC) on Wednesday confirmed plans to build and operate a $22.6 billion fab in Brazos County, Texas, using its 2-nanometer technology. Four of its biggest US customers endorsed the project in the company's announcement:…
+- [原文連結](https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html)
+
+---
+
+### ⚖️ TSMC raises 2nm SRAM cell current by 7% as A14 advances
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-16T17:05:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: TSMC has increased the cell current of static random-access memory (SRAM) on its production 2nm (N2) platform by 7% without a reported yield penalty, while developing smaller SRAM cells for its next-generation A14 process.
+- [原文連結](https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html)
+
+---
+
 ### ⚖️ China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments
 - **題材**: `HBM記憶體` | **重要性**: `67`
 - **來源**: Tom's Hardware UK (2026-12-18T13:20:37Z)
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: The Chinese tech giant is asking some of its customers to bring their own HBM chips for the Huawei AI chips they're buying, but domestic supply remains constrained.
 - [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000)
+
+---
+
+### ⚠️ Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour
+- **題材**: `總體風險` | **重要性**: `65`
+- **來源**: Eurogamer.net (2026-12-21T09:29:10Z)
+- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government. Read more
+- [原文連結](https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling)
 
 ---
 
@@ -100,6 +154,15 @@
 
 ---
 
+### 🚀 Oil Price Today (December 18): Brent crude reclaims $90 as fresh strikes reignite supply worries. What are experts saying?
+- **題材**: `總體風險` | **重要性**: `65`
+- **來源**: Economictimes.com (2026-12-18T02:21:45Z)
+- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Crude oil price : Oil prices slipped on Thursday as tanker attacks near Iraq’s Basra port intensified concerns over crude supplies from West Asia. Brent traded near $90, while WTI hovered around $81 after gains in the prior two sessions. December exports rema…
+- [原文連結](https://m.economictimes.com/markets/commodities/news/oil-price-today-december-18-brent-crude-reclaims-90-as-fresh-strikes-reignite-supply-worries-what-are-experts-saying/articleshow/136837572.cms)
+
+---
+
 ### 🚀 The Dow is on track to erase its 2026 losses as chip stocks surge
 - **題材**: `半導體先進製程` | **重要性**: `65`
 - **來源**: Yahoo Entertainment (2026-12-17T17:49:08Z)
@@ -115,51 +178,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung plans three more fabs in Taylor, Texas, raising its investment in the state to as much as $133 billion.
 - [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support)
-
----
-
-### ⚖️ TSMC announces a $22.6 billion 2nm-capable fab in Texas
-- **題材**: `半導體先進製程` | **重要性**: `62`
-- **來源**: Tom's Hardware UK (2026-12-17T11:25:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: TSMC announces plans to build a $22.6-billion 2nm-capable fab in Brazos County, Texas.
-- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab)
-
----
-
-### ⚠️ The criminal 'fixer' helping the DOJ with its Nvidia chip-smuggling investigation
-- **題材**: `AI伺服器` | **重要性**: `60`
-- **來源**: Business Insider (2026-12-21T11:00:01Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Ting-Wei Sun staged a warehouse full of fake servers with Nvidia chips to fool the Commerce Department. Now he's helping the feds.
-- [原文連結](https://www.businessinsider.com/chip-smuggler-helps-doj-commerce-megaspeed-nvidia-china-investigations-2026-12)
-
----
-
-### ⚠️ US government to extend Trump tariff refunds to small importers
-- **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Al Jazeera English (2026-12-18T22:14:40Z)
-- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Small importers previously excluded from the government's electronic tariff refund system will now be given access.
-- [原文連結](https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers)
-
----
-
-### ⚖️ Samsung will invest up to $96 billion more to set up chip factories in the US
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: SamMobile (2026-12-17T09:40:09Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung has announced that it will drastically expand its US semiconductor manufacturing capacity by building three additional chip fabrication plants in Texas. The company is raising its investment in the state from an earlier pledge of $37 billion to up to …
-- [原文連結](https://www.sammobile.com/news/samsung-invest-usd-96-billion-more-set-up-chip-factories-usa/)
-
----
-
-### 🚀 Asian stock markets climb amid renewed faith in AI boom
-- **題材**: `HBM記憶體` | **重要性**: `60`
-- **來源**: Al Jazeera English (2026-12-17T06:40:48Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Taiwan leads rally as Asian markets follow gains on Wall Street.
-- [原文連結](https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom)
 
 ---
 
