@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-23T16:19:23.341048+00:00
+> 更新時間：2026-12-23T19:22:35.450876+00:00
 
 ### ⚖️ Semifive takes cues from Alchip in Samsung-led ASIC push
 - **題材**: `光通訊與矽光子` | **重要性**: `78`
@@ -100,15 +100,6 @@
 
 ---
 
-### ⚖️ TSMC raises 2nm SRAM cell current by 7% as A14 advances
-- **題材**: `半導體先進製程` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-16T17:05:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: TSMC has increased the cell current of static random-access memory (SRAM) on its production 2nm (N2) platform by 7% without a reported yield penalty, while developing smaller SRAM cells for its next-generation A14 process.
-- [原文連結](https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html)
-
----
-
 ### ⚖️ Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants
 - **題材**: `半導體先進製程` | **重要性**: `67`
 - **來源**: Tom's Hardware UK (2026-12-22T14:42:21Z)
@@ -151,6 +142,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: US stocks soared in Thursday trading as tech stocks roared back following Commerce Secretary Howard Lutnick’s Senate hearing, while investors awaited Micron's (MU) earnings.The Dow Jones Industrial Average (^DJI) gained 2%, or over 950 points, while the S&P 5…
 - [原文連結](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html)
+
+---
+
+### ⚖️ TSMC raises 2nm SRAM cell current by 7% as A14 advances
+- **題材**: `半導體先進製程` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-16T17:05:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: TSMC has increased the cell current of static random-access memory (SRAM) on its production 2nm (N2) platform by 7% without a reported yield penalty, while developing smaller SRAM cells for its next-generation A14 process.
+- [原文連結](https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html)
 
 ---
 
