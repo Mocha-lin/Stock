@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-23T03:07:24.546152+00:00
+> 更新時間：2026-12-23T06:46:25.189110+00:00
 
 ### ⚖️ Semifive takes cues from Alchip in Samsung-led ASIC push
 - **題材**: `光通訊與矽光子` | **重要性**: `78`
@@ -91,6 +91,15 @@
 
 ---
 
+### ⚖️ Samsung unveils optical engine to challenge TSMC
+- **題材**: `光通訊與矽光子` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-22T04:06:24Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics has unveiled an internally developed optical engine for co-packaged optics (CPO), advancing its efforts to compete with Taiwan Semiconductor Manufacturing Company (TSMC) in silicon photonics as demand for faster, more energy-efficient data…
+- [原文連結](https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html)
+
+---
+
 ### 🚀 SK Hynix boosts HBM output despite DRAM price surge
 - **題材**: `HBM記憶體` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-17T04:16:21Z)
@@ -169,15 +178,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: US stocks soared in Thursday trading as tech stocks roared back following Commerce Secretary Howard Lutnick’s Senate hearing, while investors awaited Micron's (MU) earnings.The Dow Jones Industrial Average (^DJI) gained 2%, or over 950 points, while the S&P 5…
 - [原文連結](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html)
-
----
-
-### ⚖️ Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan
-- **題材**: `半導體先進製程` | **重要性**: `62`
-- **來源**: Tom's Hardware UK (2026-12-17T13:05:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung plans three more fabs in Taylor, Texas, raising its investment in the state to as much as $133 billion.
-- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support)
 
 ---
 

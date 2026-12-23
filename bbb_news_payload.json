@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-23T03:07:24.546152+00:00",
+  "generated_at": "2026-12-23T06:46:25.189110+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 68,
@@ -372,6 +372,44 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "3ab8ee906d0ec939",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Samsung unveils optical engine to challenge TSMC",
+      "summary": "Samsung Electronics has unveiled an internally developed optical engine for co-packaged optics (CPO), advancing its efforts to compete with Taiwan Semiconductor Manufacturing Company (TSMC) in silicon photonics as demand for faster, more energy-efficient data…",
+      "original_title": "Samsung unveils optical engine to challenge TSMC",
+      "url": "https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-22T04:06:24Z",
+      "importance": 68,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "a8bf20ad19fd29c5",
@@ -824,44 +862,6 @@
       "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "7ece2cbec21854bb",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "The criminal 'fixer' helping the DOJ with its Nvidia chip-smuggling investigation",
-      "summary": "Ting-Wei Sun staged a warehouse full of fake servers with Nvidia chips to fool the Commerce Department. Now he's helping the feds.",
-      "original_title": "The criminal 'fixer' helping the DOJ with its Nvidia chip-smuggling investigation",
-      "url": "https://www.businessinsider.com/chip-smuggler-helps-doj-commerce-megaspeed-nvidia-china-investigations-2026-12",
-      "source": "Business Insider",
-      "domain": "businessinsider.com",
-      "published_at": "2026-12-21T11:00:01Z",
-      "importance": 60,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "468edc10bc65fab7",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1009,6 +1009,44 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "f4d18729f2c8917a",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "机构：OpenAI凭GPT-Ada绕过英伟达软件壁垒，GB300性能超越Rubin方案",
+      "summary": "半导体分析机构SemiAnalysis发文称，OpenAI推出的GPT-Ada可通过AI智能体自主编写和优化软件栈，大幅提升GPU推理效率。其测试显示，优化后的AMD MI355X每美元生成Token数最高达到公开最佳英伟达GB300 NVL72方案的2.09倍；在每用户每秒生成500个Token的条件下，优化后的GB300方案性价比达到英伟达Vera Rubin NVL72方案的2.14倍。（界面）",
+      "original_title": "机构：OpenAI凭GPT-Ada绕过英伟达软件壁垒，GB300性能超越Rubin方案",
+      "url": "https://36kr.com/newsflashes/4122889403158531?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-22T04:29:53Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "7d673c6f7b6f7de1",
@@ -1686,44 +1724,6 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "10ea43cb68f877b1",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
-      "summary": "Dec 16 : European chipmaker STMicroelectronics said on Wednesday it had struck a multibillion-dollar deal to supply specialised laser chips to Amazon's cloud computing business, entering a part of the AI data centre market where manufacturers are struggling t…",
-      "original_title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
-      "url": "https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766",
-      "source": "CNA",
-      "domain": "channelnewsasia.com",
-      "published_at": "2026-12-16T06:08:59Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "661b1e727b7e3b58",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2177,44 +2177,6 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "9a7a2f80886d7845",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Announcing YC Top Companies 2026",
-      "summary": "Today we're excited to share the 2026 YC Top Companies list. The list includes the 100 most valuable private YC companies as of November 1, 2026.",
-      "original_title": "Announcing YC Top Companies 2026",
-      "url": "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies",
-      "source": "Hacker News",
-      "domain": "ycombinator.com",
-      "published_at": "2026-12-16T17:29:00Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "215f3e8420f8b63c",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2402,17 +2364,17 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "f1b8bc381e73d245",
+      "id": "10ea43cb68f877b1",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "光通訊與矽光子",
-      "title": "China stocks edge up, Hong Kong shares dip as investors focus on US-China talks",
-      "summary": "Investors remained cautious amid tighter US restrictions on advanced chip exports to China and awaited details of Beijing's promised fiscal and monetary support to boost domestic demand.",
-      "original_title": "China stocks edge up, Hong Kong shares dip as investors focus on US-China talks",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/china-stocks-edge-up-hong-kong-shares-dip-as-investors-focus-on-us-china-talks",
-      "source": "Free Malaysia Today",
-      "domain": "freemalaysiatoday.com",
-      "published_at": "2026-12-16T06:09:29Z",
+      "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+      "summary": "Dec 16 : European chipmaker STMicroelectronics said on Wednesday it had struck a multibillion-dollar deal to supply specialised laser chips to Amazon's cloud computing business, entering a part of the AI data centre market where manufacturers are struggling t…",
+      "original_title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
+      "url": "https://www.channelnewsasia.com/business/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-chips-6719766",
+      "source": "CNA",
+      "domain": "channelnewsasia.com",
+      "published_at": "2026-12-16T06:08:59Z",
       "importance": 50,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -2438,44 +2400,6 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "9a291d1d9b093716",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "OPEC秘书长：石油投资缺口巨大，未来25年需累计投资17.7万亿美元",
-      "summary": "在近期举行的一场OPEC能源对话会议上，OPEC秘书长海瑟姆·盖斯表示，为满足未来的石油需求，2026年至2050年间将需要累计投资17.7万亿美元。国际能源署（IEA）预计到2050年，全球能源需求将增长23%，其中石油和天然气在能源结构中的合计占比预计将保持在55%左右。同时，石油预计仍将在能源结构中保持最大份额，到2050年全球需求将达到约1.24亿桶/日。（财联社）",
-      "original_title": "OPEC秘书长：石油投资缺口巨大，未来25年需累计投资17.7万亿美元",
-      "url": "https://36kr.com/newsflashes/4114495257347845?f=rss",
-      "source": "36kr.com",
-      "domain": "36kr.com",
-      "published_at": "2026-12-16T06:01:00Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "f32120704d7eb73a",
@@ -2514,6 +2438,82 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "f1b8bc381e73d245",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "China stocks edge up, Hong Kong shares dip as investors focus on US-China talks",
+      "summary": "Investors remained cautious amid tighter US restrictions on advanced chip exports to China and awaited details of Beijing's promised fiscal and monetary support to boost domestic demand.",
+      "original_title": "China stocks edge up, Hong Kong shares dip as investors focus on US-China talks",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/china-stocks-edge-up-hong-kong-shares-dip-as-investors-focus-on-us-china-talks",
+      "source": "Free Malaysia Today",
+      "domain": "freemalaysiatoday.com",
+      "published_at": "2026-12-16T06:09:29Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+    },
+    {
+      "id": "9a291d1d9b093716",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "OPEC秘书长：石油投资缺口巨大，未来25年需累计投资17.7万亿美元",
+      "summary": "在近期举行的一场OPEC能源对话会议上，OPEC秘书长海瑟姆·盖斯表示，为满足未来的石油需求，2026年至2050年间将需要累计投资17.7万亿美元。国际能源署（IEA）预计到2050年，全球能源需求将增长23%，其中石油和天然气在能源结构中的合计占比预计将保持在55%左右。同时，石油预计仍将在能源结构中保持最大份额，到2050年全球需求将达到约1.24亿桶/日。（财联社）",
+      "original_title": "OPEC秘书长：石油投资缺口巨大，未来25年需累计投资17.7万亿美元",
+      "url": "https://36kr.com/newsflashes/4114495257347845?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-16T06:01:00Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "73e4bd648de99887",
