@@ -1,5 +1,14 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-24T03:01:37.249042+00:00
+> 更新時間：2026-12-24T06:55:03.981135+00:00
+
+### ⚖️ Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging
+- **題材**: `半導體先進製程` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-23T04:55:22Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Samsung Electronics is reportedly working with Broadcom to develop panel-level packaging (PLP) for next-generation artificial intelligence (AI) chips. The collaboration could give the US chip designer another source of advanced packaging capacity as Taiwan Se…
+- [原文連結](https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html)
+
+---
 
 ### ⚖️ Intel reportedly taps TSMC for more Nova Lake chips
 - **題材**: `半導體先進製程` | **重要性**: `78`
@@ -56,9 +65,9 @@
 ---
 
 ### 🚀 Interview: AUO's Darwin Precisions eyes CPO and advanced packaging, expects first products in 2027
-- **題材**: `半導體先進製程` | **重要性**: `73`
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-21T00:46:47Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Darwin Precisions, a display component maker in the AUO Group, sees its ultra-precision processing technology as a way into the semiconductor market. The company is targeting advanced packaging and co-packaged optics (CPO) and expects to launch products in 20…
 - [原文連結](https://www.digitimes.com/news/a20261221PD210/darwin-precisions-auo-component-cpo-packaging.html)
 
@@ -70,15 +79,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: This week’s coverage focused on intensifying competition and constraints across the AI semiconductor supply chain. Intel is expanding design services, reallocating Intel 3 capacity and developing packaging and custom-silicon businesses, while China’s AI chip …
 - [原文連結](https://www.digitimes.com/news/a20261221VL200/2026-intel-competition-design-packaging.html)
-
----
-
-### ⚠️ Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage
-- **題材**: `光通訊與矽光子` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-17T04:15:41Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Glass-fiber fabric maker Glotech said it successfully developed LowDK2 low-dielectric glass in 2026 and plans to submit samples for customer certification in 2027. The company aims to expand shipments of LowDK2 glass-fiber fabric and Q-glass in the second hal…
-- [原文連結](https://www.digitimes.com/news/a20261217PD221/glotech-shipments-2027-2026-price.html)
 
 ---
 
@@ -100,6 +100,15 @@
 
 ---
 
+### ⚖️ US HBM investment boom creates opportunities and dilemmas for South Korea
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-23T06:35:29Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: US semiconductor policy is having a dual impact on South Korea's memory industry. Micron Technology and SK Hynix are accelerating the establishment of advanced high-bandwidth memory (HBM) packaging facilities in the US, creating opportunities for South Korean…
+- [原文連結](https://www.digitimes.com/news/a20261223PD200/usa-hbm-fab-investment-equipment-policy.html)
+
+---
+
 ### ⚖️ Samsung taps Cubixel for HBM inspection tools
 - **題材**: `HBM記憶體` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-22T14:55:00Z)
@@ -118,12 +127,12 @@
 
 ---
 
-### 🚀 SK Hynix boosts HBM output despite DRAM price surge
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-17T04:16:21Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: SK Hynix is expanding high-bandwidth memory (HBM) production despite a surge in conventional DRAM prices, as the South Korean chipmaker seeks to defend its market leadership and meet long-term demand from major customers.
-- [原文連結](https://www.digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-production.html)
+### ⚠️ Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage
+- **題材**: `光通訊與矽光子` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-17T04:15:41Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Glass-fiber fabric maker Glotech said it successfully developed LowDK2 low-dielectric glass in 2026 and plans to submit samples for customer certification in 2027. The company aims to expand shipments of LowDK2 glass-fiber fabric and Q-glass in the second hal…
+- [原文連結](https://www.digitimes.com/news/a20261217PD221/glotech-shipments-2027-2026-price.html)
 
 ---
 
@@ -169,15 +178,6 @@
 - **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government. Read more
 - [原文連結](https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling)
-
----
-
-### 🚀 (PR) Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26
-- **題材**: `光通訊與矽光子` | **重要性**: `65`
-- **來源**: Techpowerup.com (2026-12-18T11:05:51Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: TrendForce's latest IC design industry research indicates that growing AI demand drove NVIDIA and Broadcom to achieve triple-digit YoY revenue growth in the third quarter of 2026, while suppliers specializing in interconnect and networking chips also benefite…
-- [原文連結](https://www.techpowerup.com/355924/global-top-ten-ic-design-houses-post-81-yoy-revenue-growth-in-3q26)
 
 ---
 
