@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-24T16:09:36.534082+00:00
+> 更新時間：2026-12-24T19:17:43.727368+00:00
 
 ### ⚖️ Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging
 - **題材**: `半導體先進製程` | **重要性**: `78`
@@ -163,21 +163,21 @@
 
 ---
 
-### ⚠️ Costco Received $489 Million in Tariff Refunds and Already Has a Plan for Most of the Money
-- **題材**: `總體風險` | **重要性**: `65`
-- **來源**: Thoughtcatalog.com (2026-12-22T01:15:11Z)
-- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Costco said it had received $489 million in tariff refunds and plans to return most of it to members through lower prices. The company made the disclosure on its Dec. 10, 2026, earnings call. Shopp…
-- [原文連結](https://thoughtcatalog.com/sari-moon/2026/12/costco-received-489-million-in-tariff-refunds-and-already-has-a-plan-for-most-of-the-money/)
-
----
-
 ### 🚀 (PR) Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26
 - **題材**: `光通訊與矽光子` | **重要性**: `65`
 - **來源**: Techpowerup.com (2026-12-18T11:05:51Z)
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: TrendForce's latest IC design industry research indicates that growing AI demand drove NVIDIA and Broadcom to achieve triple-digit YoY revenue growth in the third quarter of 2026, while suppliers specializing in interconnect and networking chips also benefite…
 - [原文連結](https://www.techpowerup.com/355924/global-top-ten-ic-design-houses-post-81-yoy-revenue-growth-in-3q26)
+
+---
+
+### 🚀 E2E Networks gains 4% as co adds over 1,000 NVIDIA GPUs to expand its AI computing capacity
+- **題材**: `AI伺服器` | **重要性**: `65`
+- **來源**: Economictimes.com (2026-12-18T04:16:37Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: E2E Networks commissioned its second NVIDIA B200 GPU cluster, adding over 1,000 Blackwell GPUs to its AI cloud infrastructure amid recent stock weakness.
+- [原文連結](https://m.economictimes.com/markets/stocks/news/e2e-networks-shares-in-focus-as-co-adds-over-1000-nvidia-gpus-to-expand-its-ai-computing-capacity/articleshow/136839179.cms)
 
 ---
 
