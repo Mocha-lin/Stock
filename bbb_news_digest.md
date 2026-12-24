@@ -1,5 +1,14 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-23T19:22:35.450876+00:00
+> 更新時間：2026-12-24T03:01:37.249042+00:00
+
+### ⚖️ Intel reportedly taps TSMC for more Nova Lake chips
+- **題材**: `半導體先進製程` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-23T00:20:46Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Intel is reportedly planning to expand orders with TSMC for its next-generation Nova Lake processors to ease pressure on its own manufacturing capacity, with several mainstream and high-end compute tile designs expected to use TSMC's advanced 2nm technology.
+- [原文連結](https://www.digitimes.com/news/a20261222VL227/intel-tsmc-manufacturing-taiwan-demand.html)
+
+---
 
 ### ⚖️ Semifive takes cues from Alchip in Samsung-led ASIC push
 - **題材**: `光通訊與矽光子` | **重要性**: `78`
@@ -19,24 +28,6 @@
 
 ---
 
-### 🚀 Interview: AUO's Darwin Precisions eyes CPO and advanced packaging, expects first products in 2027
-- **題材**: `光通訊與矽光子` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-21T00:46:47Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Darwin Precisions, a display component maker in the AUO Group, sees its ultra-precision processing technology as a way into the semiconductor market. The company is targeting advanced packaging and co-packaged optics (CPO) and expects to launch products in 20…
-- [原文連結](https://www.digitimes.com/news/a20261221PD210/darwin-precisions-auo-component-cpo-packaging.html)
-
----
-
-### ⚖️ Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-21T00:04:47Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: This week’s coverage focused on intensifying competition and constraints across the AI semiconductor supply chain. Intel is expanding design services, reallocating Intel 3 capacity and developing packaging and custom-silicon businesses, while China’s AI chip …
-- [原文連結](https://www.digitimes.com/news/a20261221VL200/2026-intel-competition-design-packaging.html)
-
----
-
 ### 🚀 Micron plans US$25B New York HBM packaging site
 - **題材**: `HBM記憶體` | **重要性**: `78`
 - **來源**: Digitimes (2026-12-18T04:15:14Z)
@@ -52,6 +43,33 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Samsung Electronics is reportedly preparing to invest more than KRW20 trillion (approx. US$15 billion) in DRAM production lines for HBM4E, its next-generation high-bandwidth memory (HBM), seeking to lower manufacturing costs and strengthen its price competiti…
 - [原文連結](https://www.digitimes.com/news/a20261222VL212/samsung-dram-expansion-production-capacity.html)
+
+---
+
+### ⚖️ Amkor opens Songdo test facility to pair with Gwangju advanced packaging for AI chips
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-21T07:55:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Amkor Technology has opened a new semiconductor test facility at its K5 campus in Songdo, Incheon, in a step toward linking testing in Songdo with advanced packaging in Gwangju to form an end-to-end back-end production chain for AI chips in South Korea.
+- [原文連結](https://www.digitimes.com/news/a20261221VL212/amkor-packaging-chips-testing-production.html)
+
+---
+
+### 🚀 Interview: AUO's Darwin Precisions eyes CPO and advanced packaging, expects first products in 2027
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-21T00:46:47Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Darwin Precisions, a display component maker in the AUO Group, sees its ultra-precision processing technology as a way into the semiconductor market. The company is targeting advanced packaging and co-packaged optics (CPO) and expects to launch products in 20…
+- [原文連結](https://www.digitimes.com/news/a20261221PD210/darwin-precisions-auo-component-cpo-packaging.html)
+
+---
+
+### ⚖️ Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-21T00:04:47Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: This week’s coverage focused on intensifying competition and constraints across the AI semiconductor supply chain. Intel is expanding design services, reallocating Intel 3 capacity and developing packaging and custom-silicon businesses, while China’s AI chip …
+- [原文連結](https://www.digitimes.com/news/a20261221VL200/2026-intel-competition-design-packaging.html)
 
 ---
 
@@ -79,6 +97,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Dec 17 : Micron Technology forecast second-quarter revenue above Wall Street expectations on Thursday, indicating strong demand for memory chips used in AI data centers.The largest US memory chipmaker forecast second-quarter revenue of $68 billion, plus or mi…
 - [原文連結](https://www.channelnewsasia.com/business/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-demand-6724116)
+
+---
+
+### ⚖️ Samsung taps Cubixel for HBM inspection tools
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-22T14:55:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics has taken delivery of a holographic inspection system, jointly developed with South Korean equipment maker Cubixel, for use on a mass-production line, as increasingly complex high-bandwidth memory (HBM) packages drive demand for advanced i…
+- [原文連結](https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html)
 
 ---
 
@@ -118,6 +145,24 @@
 
 ---
 
+### 🚀 Sorry, Americans. Canadians just got a shipment of Chinese-made EVs
+- **題材**: `總體風險` | **重要性**: `65`
+- **來源**: Business Insider (2026-12-22T19:34:20Z)
+- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Canada just got a boatload of Chinese EVs. Now, Canucks will be able to cross-shop homegrown Chinese brands in 2027.
+- [原文連結](https://www.businessinsider.com/china-ev-geely-shipmen-canada-2026-12)
+
+---
+
+### ⚠️ Costco Received $489 Million in Tariff Refunds and Already Has a Plan for Most of the Money
+- **題材**: `總體風險` | **重要性**: `65`
+- **來源**: Thoughtcatalog.com (2026-12-22T01:15:11Z)
+- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Costco said it had received $489 million in tariff refunds and plans to return most of it to members through lower prices. The company made the disclosure on its Dec. 10, 2026, earnings call. Shopp…
+- [原文連結](https://thoughtcatalog.com/sari-moon/2026/12/costco-received-489-million-in-tariff-refunds-and-already-has-a-plan-for-most-of-the-money/)
+
+---
+
 ### ⚠️ Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour
 - **題材**: `總體風險` | **重要性**: `65`
 - **來源**: Eurogamer.net (2026-12-21T09:29:10Z)
@@ -127,57 +172,12 @@
 
 ---
 
-### 🚀 E2E Networks gains 4% as co adds over 1,000 NVIDIA GPUs to expand its AI computing capacity
-- **題材**: `AI伺服器` | **重要性**: `65`
-- **來源**: Economictimes.com (2026-12-18T04:16:37Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: E2E Networks commissioned its second NVIDIA B200 GPU cluster, adding over 1,000 Blackwell GPUs to its AI cloud infrastructure amid recent stock weakness.
-- [原文連結](https://m.economictimes.com/markets/stocks/news/e2e-networks-shares-in-focus-as-co-adds-over-1000-nvidia-gpus-to-expand-its-ai-computing-capacity/articleshow/136839179.cms)
-
----
-
-### 🚀 The Dow is on track to erase its 2026 losses as chip stocks surge
-- **題材**: `半導體先進製程` | **重要性**: `65`
-- **來源**: Yahoo Entertainment (2026-12-17T17:49:08Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: US stocks soared in Thursday trading as tech stocks roared back following Commerce Secretary Howard Lutnick’s Senate hearing, while investors awaited Micron's (MU) earnings.The Dow Jones Industrial Average (^DJI) gained 2%, or over 950 points, while the S&P 5…
-- [原文連結](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html)
-
----
-
-### ⚖️ TSMC raises 2nm SRAM cell current by 7% as A14 advances
-- **題材**: `半導體先進製程` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-16T17:05:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: TSMC has increased the cell current of static random-access memory (SRAM) on its production 2nm (N2) platform by 7% without a reported yield penalty, while developing smaller SRAM cells for its next-generation A14 process.
-- [原文連結](https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html)
-
----
-
-### ⚖️ Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan
-- **題材**: `半導體先進製程` | **重要性**: `62`
-- **來源**: Tom's Hardware UK (2026-12-17T13:05:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung plans three more fabs in Taylor, Texas, raising its investment in the state to as much as $133 billion.
-- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support)
-
----
-
-### ⚖️ TSMC announces a $22.6 billion 2nm-capable fab in Texas
-- **題材**: `半導體先進製程` | **重要性**: `62`
-- **來源**: Tom's Hardware UK (2026-12-17T11:25:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: TSMC announces plans to build a $22.6-billion 2nm-capable fab in Brazos County, Texas.
-- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab)
-
----
-
-### 🚀 Samsung's Exynos 2700 is official, and it's promising big upgrades for the Galaxy S27
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: Android Central (2026-12-22T14:27:54Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung is getting serious about fixing Exynos thermal performance.
-- [原文連結](https://www.androidcentral.com/phones/samsung-galaxy/samsung-exynos-2700-is-official)
+### 🚀 (PR) Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26
+- **題材**: `光通訊與矽光子` | **重要性**: `65`
+- **來源**: Techpowerup.com (2026-12-18T11:05:51Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: TrendForce's latest IC design industry research indicates that growing AI demand drove NVIDIA and Broadcom to achieve triple-digit YoY revenue growth in the third quarter of 2026, while suppliers specializing in interconnect and networking chips also benefite…
+- [原文連結](https://www.techpowerup.com/355924/global-top-ten-ic-design-houses-post-81-yoy-revenue-growth-in-3q26)
 
 ---
 
