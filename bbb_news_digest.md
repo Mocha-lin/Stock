@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-24T06:55:03.981135+00:00
+> 更新時間：2026-12-24T16:09:36.534082+00:00
 
 ### ⚖️ Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging
 - **題材**: `半導體先進製程` | **重要性**: `78`
@@ -28,15 +28,6 @@
 
 ---
 
-### 🚀 AOET targets one million V-grooves monthly by end-2027, optical communications demand outpaces core business
-- **題材**: `光通訊與矽光子` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-21T08:20:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Optical lens manufacturer Ability Opto-Electronics Technology (AOET) held an investor conference on December 18, where chairman Vactor Kao identified V-groove components for the co-packaged optics (CPO) supply chain as the company's largest growth driver in 2…
-- [原文連結](https://www.digitimes.com/news/a20261221PD223/ability-opto-electronics-technology-demand-communications-business-cpo.html)
-
----
-
 ### 🚀 Micron plans US$25B New York HBM packaging site
 - **題材**: `HBM記憶體` | **重要性**: `78`
 - **來源**: Digitimes (2026-12-18T04:15:14Z)
@@ -55,12 +46,12 @@
 
 ---
 
-### ⚖️ Amkor opens Songdo test facility to pair with Gwangju advanced packaging for AI chips
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-21T07:55:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Amkor Technology has opened a new semiconductor test facility at its K5 campus in Songdo, Incheon, in a step toward linking testing in Songdo with advanced packaging in Gwangju to form an end-to-end back-end production chain for AI chips in South Korea.
-- [原文連結](https://www.digitimes.com/news/a20261221VL212/amkor-packaging-chips-testing-production.html)
+### 🚀 AOET targets one million V-grooves monthly by end-2027, optical communications demand outpaces core business
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-21T08:20:00Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Optical lens manufacturer Ability Opto-Electronics Technology (AOET) held an investor conference on December 18, where chairman Vactor Kao identified V-groove components for the co-packaged optics (CPO) supply chain as the company's largest growth driver in 2…
+- [原文連結](https://www.digitimes.com/news/a20261221PD223/ability-opto-electronics-technology-demand-communications-business-cpo.html)
 
 ---
 
@@ -154,6 +145,15 @@
 
 ---
 
+### 🚀 Exynos 2700 Official: 19% Faster CPU And New Thermal Design
+- **題材**: `半導體先進製程` | **重要性**: `65`
+- **來源**: Ubergizmo (2026-12-23T16:00:53Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung has officially unveiled the Exynos 2700, its newest flagship mobile processor built on a second-generation 2nm process. Currently in mass production, the chipset succeeds last year’s Exynos 2600 and brings notable upgrades across processing, graphics,…
+- [原文連結](https://www.ubergizmo.com/2026/12/exynos-2700-official/)
+
+---
+
 ### 🚀 Sorry, Americans. Canadians just got a shipment of Chinese-made EVs
 - **題材**: `總體風險` | **重要性**: `65`
 - **來源**: Business Insider (2026-12-22T19:34:20Z)
@@ -172,12 +172,12 @@
 
 ---
 
-### ⚠️ Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour
-- **題材**: `總體風險` | **重要性**: `65`
-- **來源**: Eurogamer.net (2026-12-21T09:29:10Z)
-- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government. Read more
-- [原文連結](https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling)
+### 🚀 (PR) Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26
+- **題材**: `光通訊與矽光子` | **重要性**: `65`
+- **來源**: Techpowerup.com (2026-12-18T11:05:51Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: TrendForce's latest IC design industry research indicates that growing AI demand drove NVIDIA and Broadcom to achieve triple-digit YoY revenue growth in the third quarter of 2026, while suppliers specializing in interconnect and networking chips also benefite…
+- [原文連結](https://www.techpowerup.com/355924/global-top-ten-ic-design-houses-post-81-yoy-revenue-growth-in-3q26)
 
 ---
 
