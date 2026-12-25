@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-25T16:16:16.171833+00:00
+> 更新時間：2026-12-25T19:05:34.442188+00:00
 
 ### 🚀 Taiwan ball screw maker to nearly triple miniature capacity on CPO, robot demand
 - **題材**: `光通訊與矽光子` | **重要性**: `88`
@@ -127,6 +127,15 @@
 
 ---
 
+### ⚖️ South Korean memory giant SK Hynix earmarks $10B for AI expansion
+- **題材**: `HBM記憶體` | **重要性**: `65`
+- **來源**: Theregister.com (2026-12-24T18:28:16Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Oh, you thought this was good news for memory pricing? Check back in three to five years
+- [原文連結](https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424)
+
+---
+
 ### 🚀 Exynos 2700 Official: 19% Faster CPU And New Thermal Design
 - **題材**: `半導體先進製程` | **重要性**: `65`
 - **來源**: Ubergizmo (2026-12-23T16:00:53Z)
@@ -169,15 +178,6 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung Electronics has unveiled an internally developed optical engine for co-packaged optics (CPO), advancing its efforts to compete with Taiwan Semiconductor Manufacturing Company (TSMC) in silicon photonics as demand for faster, more energy-efficient data…
 - [原文連結](https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html)
-
----
-
-### ⚖️ Samsung and SK hynix show two ways past today’s DRAM
-- **題材**: `HBM記憶體` | **重要性**: `62`
-- **來源**: Tom's Hardware UK (2026-12-24T14:20:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung stacks DRAM cells 16 tiers high and SK hynix drops the capacitor in two approaches to what comes after today’s memory.
-- [原文連結](https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other)
 
 ---
 
