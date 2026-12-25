@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-25T07:14:08.814916+00:00",
+  "generated_at": "2026-12-25T16:16:16.171833+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 72,
@@ -42,6 +42,44 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。"
+    },
+    {
+      "id": "075d2c7091246f73",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
+      "summary": "Continued expansion of AI data centers has driven demand for advanced and mature process nodes, as well as advanced packaging, lifting utilization across Taiwan's foundry industry quarter by quarter since early 2026. Overall utilization had exceeded 90% by ye…",
+      "original_title": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
+      "url": "https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-24T08:00:47Z",
+      "importance": 78,
+      "impact": "neutral",
+      "timeframe": "short_to_mid_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "d8d1ed71b6e0def3",
@@ -156,6 +194,41 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "c93b02d7262a5530",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "SK Hynix seeks Korean probe card suppliers as HBM demand surges",
+      "summary": "SK Hynix is reportedly stepping up efforts to qualify South Korean suppliers of probe cards used in high-bandwidth memory (HBM) production, as rising demand for AI chips stretches component supplies and threatens to slow the company's expansion.",
+      "original_title": "SK Hynix seeks Korean probe card suppliers as HBM demand surges",
+      "url": "https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-24T08:20:00Z",
+      "importance": 73,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "034b44736a796cdf",
@@ -310,44 +383,6 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
-      "id": "b51cabb829880c7f",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Japan's chip materials suppliers boost capacity for AI packaging",
-      "summary": "Japanese semiconductor materials suppliers are expanding production of wafer-processing tapes and insulating materials as increasingly complex artificial intelligence (AI) chips drive demand for advanced packaging, with additional capacity scheduled to come o…",
-      "original_title": "Japan's chip materials suppliers boost capacity for AI packaging",
-      "url": "https://www.digitimes.com/news/a20261218VL230/materials-packaging-capacity-production-manufacturing.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-19T16:25:00Z",
-      "importance": 73,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
       "id": "8eb052452c74dac8",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -394,41 +429,6 @@
       "source": "Digitimes",
       "domain": "digitimes.com",
       "published_at": "2026-12-23T06:35:29Z",
-      "importance": 68,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "e593766c3569498a",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Samsung taps Cubixel for HBM inspection tools",
-      "summary": "Samsung Electronics has taken delivery of a holographic inspection system, jointly developed with South Korean equipment maker Cubixel, for use on a mass-production line, as increasingly complex high-bandwidth memory (HBM) packages drive demand for advanced i…",
-      "original_title": "Samsung taps Cubixel for HBM inspection tools",
-      "url": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-22T14:55:00Z",
       "importance": 68,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -524,79 +524,6 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "6a0153142926b826",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
-      "summary": "Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export controls and import restrictions could complicate Intel's plans.",
-      "original_title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
-      "source": "Tom's Hardware UK",
-      "domain": "tomshardware.com",
-      "published_at": "2026-12-22T14:42:21Z",
-      "importance": 67,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "e12f22c08b22400a",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
-      "summary": "The Chinese tech giant is asking some of its customers to bring their own HBM chips for the Huawei AI chips they're buying, but domestic supply remains constrained.",
-      "original_title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
-      "source": "Tom's Hardware UK",
-      "domain": "tomshardware.com",
-      "published_at": "2026-12-18T13:20:37Z",
-      "importance": 67,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "3a8d4dac4a05bd1d",
@@ -710,32 +637,29 @@
       "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "6fcb9471f3138cc2",
+      "id": "e593766c3569498a",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "(PR) Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26",
-      "summary": "TrendForce's latest IC design industry research indicates that growing AI demand drove NVIDIA and Broadcom to achieve triple-digit YoY revenue growth in the third quarter of 2026, while suppliers specializing in interconnect and networking chips also benefite…",
-      "original_title": "(PR) Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26",
-      "url": "https://www.techpowerup.com/355924/global-top-ten-ic-design-houses-post-81-yoy-revenue-growth-in-3q26",
-      "source": "Techpowerup.com",
-      "domain": "techpowerup.com",
-      "published_at": "2026-12-18T11:05:51Z",
-      "importance": 65,
-      "impact": "positive",
+      "theme": "HBM記憶體",
+      "title": "Samsung taps Cubixel for HBM inspection tools",
+      "summary": "Samsung Electronics has taken delivery of a holographic inspection system, jointly developed with South Korean equipment maker Cubixel, for use on a mass-production line, as increasingly complex high-bandwidth memory (HBM) packages drive demand for advanced i…",
+      "original_title": "Samsung taps Cubixel for HBM inspection tools",
+      "url": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-22T14:55:00Z",
+      "importance": 63,
+      "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
+        "HBM",
+        "記憶體"
       ],
       "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
       ],
       "related_models": [
         "003",
@@ -745,7 +669,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "3ab8ee906d0ec939",
@@ -786,18 +710,18 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "ddb7f46fa489f331",
+      "id": "975607ab9dccf90f",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "HBM記憶體",
-      "title": "Samsung says KV cache demand could rise 150% a year",
-      "summary": "Samsung Electronics expects demand for key-value (KV) cache capacity to rise 150% annually as artificial intelligence (AI) inference workloads become more complex, creating new opportunities for low-power DRAM and NAND flash beyond high-bandwidth memory (HBM).",
-      "original_title": "Samsung says KV cache demand could rise 150% a year",
-      "url": "https://www.digitimes.com/news/a20261218VL215/samsung-demand-dram-hbm-capacity.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-18T05:46:37Z",
-      "importance": 63,
+      "title": "Samsung and SK hynix show two ways past today’s DRAM",
+      "summary": "Samsung stacks DRAM cells 16 tiers high and SK hynix drops the capacitor in two approaches to what comes after today’s memory.",
+      "original_title": "Samsung and SK hynix show two ways past today’s DRAM",
+      "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+      "source": "Tom's Hardware UK",
+      "domain": "tomshardware.com",
+      "published_at": "2026-12-24T14:20:00Z",
+      "importance": 62,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -819,6 +743,117 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "6a0153142926b826",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
+      "summary": "Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export controls and import restrictions could complicate Intel's plans.",
+      "original_title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators",
+      "source": "Tom's Hardware UK",
+      "domain": "tomshardware.com",
+      "published_at": "2026-12-22T14:42:21Z",
+      "importance": 62,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "e12f22c08b22400a",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+      "summary": "The Chinese tech giant is asking some of its customers to bring their own HBM chips for the Huawei AI chips they're buying, but domestic supply remains constrained.",
+      "original_title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
+      "source": "Tom's Hardware UK",
+      "domain": "tomshardware.com",
+      "published_at": "2026-12-18T13:20:37Z",
+      "importance": 62,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "98a0634d363c375c",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Jensen Huang's Christmas Message to Nvidia Employees Doubles Down on Open Weight AI, Promises Stronger Controls",
+      "summary": "Nvidia CEO Jensen Huang sent employees a Christmas email this week apologizing again for personal conduct that led to his brief ouster and reinstatement as chief executive weeks earlier. The tech titan promised employees that the company would strengthen its …",
+      "original_title": "Jensen Huang's Christmas Message to Nvidia Employees Doubles Down on Open Weight AI, Promises Stronger Controls",
+      "url": "https://www.breitbart.com/tech/2026/12/24/jensen-huangs-christmas-message-to-nvidia-employees-doubles-down-on-open-weight-ai-promises-stronger-controls/",
+      "source": "Breitbart News",
+      "domain": "breitbart.com",
+      "published_at": "2026-12-24T15:16:45Z",
+      "importance": 60,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "31715d7a68c28bf1",
@@ -935,158 +970,6 @@
       "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "96638049f886f58d",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "2024 Porsche 911 Carrera Coupe",
-      "summary": "This 2024 Porsche 911 Carrera is a Jet Black Metallic-over-Black coupe that was ordered with nearly $30k in options. The specification is highlighted by the Premium and Sport Chrono packages as well as a front-axle lift system, lightweight noise-insulated gla…",
-      "original_title": "2024 Porsche 911 Carrera Coupe",
-      "url": "https://bringatrailer.com/listing/2024-porsche-911-carrera-coupe-7/",
-      "source": "Bringatrailer.com",
-      "domain": "bringatrailer.com",
-      "published_at": "2026-12-23T00:27:10Z",
-      "importance": 60,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "9edcbbde31fdfca3",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Samsung's Exynos 2700 is official, and it's promising big upgrades for the Galaxy S27",
-      "summary": "Samsung is getting serious about fixing Exynos thermal performance.",
-      "original_title": "Samsung's Exynos 2700 is official, and it's promising big upgrades for the Galaxy S27",
-      "url": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-exynos-2700-is-official",
-      "source": "Android Central",
-      "domain": "androidcentral.com",
-      "published_at": "2026-12-22T14:27:54Z",
-      "importance": 60,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "b1a5ec9938667b55",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "CNET’s 2026 Word of the Year Nails a Major Pain Point",
-      "summary": "The AI-driven memory shortage defined 2026, making its apocalyptic nickname an easy pick for our Word of the Year.",
-      "original_title": "CNET’s 2026 Word of the Year Nails a Major Pain Point",
-      "url": "https://www.cnet.com/tech/word-of-the-year-2026/",
-      "source": "CNET",
-      "domain": "cnet.com",
-      "published_at": "2026-12-22T14:00:14Z",
-      "importance": 60,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "59d2c11e6d1c044f",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Windows Updates Left Unpatched Weeks After Release",
-      "summary": "Nexthink says a quarter of Windows devices hadn’t installed patches 20 days after release",
-      "original_title": "Windows Updates Left Unpatched Weeks After Release",
-      "url": "https://www.infosecurity-magazine.com/news/windows-updates-left-unpatched/",
-      "source": "Infosecurity Magazine",
-      "domain": "infosecurity-magazine.com",
-      "published_at": "2026-12-22T10:05:00Z",
-      "importance": 60,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "379e5b5d11cfbf6a",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1198,29 +1081,32 @@
       "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "f22053a87b899115",
+      "id": "6fcb9471f3138cc2",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Samsung expected to top global DRAM market in 2026 revenue-wise",
-      "summary": "The increasing use of AI has triggered a massive surge in demand for the hardware needed to power it, particularly memory chips. With production struggling to keep pace with demand and a handful of major companies dominating the global DRAM market, memory pri…",
-      "original_title": "Samsung expected to top global DRAM market in 2026 revenue-wise",
-      "url": "https://www.sammobile.com/news/samsung-expected-top-global-dram-market-2026-revenue-wise/",
-      "source": "SamMobile",
-      "domain": "sammobile.com",
-      "published_at": "2026-12-18T15:05:57Z",
+      "theme": "光通訊與矽光子",
+      "title": "(PR) Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26",
+      "summary": "TrendForce's latest IC design industry research indicates that growing AI demand drove NVIDIA and Broadcom to achieve triple-digit YoY revenue growth in the third quarter of 2026, while suppliers specializing in interconnect and networking chips also benefite…",
+      "original_title": "(PR) Global Top Ten IC Design Houses Post 81% YoY Revenue Growth in 3Q26",
+      "url": "https://www.techpowerup.com/355924/global-top-ten-ic-design-houses-post-81-yoy-revenue-growth-in-3q26",
+      "source": "Techpowerup.com",
+      "domain": "techpowerup.com",
+      "published_at": "2026-12-18T11:05:51Z",
       "importance": 60,
       "impact": "positive",
       "timeframe": "short_term",
       "tags": [
-        "HBM",
-        "記憶體"
+        "光通訊",
+        "CPO",
+        "矽光子"
       ],
       "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
       ],
       "related_models": [
         "003",
@@ -1230,7 +1116,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "ec18cd91896a5fa5",
@@ -1269,6 +1155,44 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "b9907eab786749e3",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "方正科技：已批量生产应用于1.6T高速交换机、1.6T光模块、AI服务器等领域的PCB产品",
+      "summary": "36氪获悉，方正科技发布投资者关系活动记录表公告，公司已批量生产应用于1.6T高速交换机、1.6T光模块、AI服务器等领域的PCB产品。当前公司稼动率处于较高状态。随着成熟工厂持续技改及新工厂产能爬坡，公司2026年产能较2025年同比有序增长，2027年产能在2026年基础上将有望进一步提升。",
+      "original_title": "方正科技：已批量生产应用于1.6T高速交换机、1.6T光模块、AI服务器等领域的PCB产品",
+      "url": "https://36kr.com/newsflashes/4126091954803206?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-24T11:13:38Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "d6ee3b478492566d",
@@ -1418,41 +1342,6 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "29e44968b6063a84",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Samsung and SK hynix Extend Maximum Memory Contract Terms to 7 Years",
-      "summary": "Some of the world's largest memory manufacturers, Samsung and SK hynix, have extended the maximum duration of their long-term agreement (LTA) contracts with customers to up to seven years, an increase from the previous five-year maximum. This change indicates…",
-      "original_title": "Samsung and SK hynix Extend Maximum Memory Contract Terms to 7 Years",
-      "url": "https://www.techpowerup.com/356069/samsung-and-sk-hynix-extend-maximum-memory-contract-terms-to-seven-years",
-      "source": "Techpowerup.com",
-      "domain": "techpowerup.com",
-      "published_at": "2026-12-23T09:57:02Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "96e3864f3ef57bc0",
@@ -1683,19 +1572,19 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "adc18974b6eac45a",
+      "id": "9edcbbde31fdfca3",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "半導體先進製程",
-      "title": "Samsung Exynos 2700 announced with up to 19% higher CPU performance and 33% better GPU performance",
-      "summary": "Samsung has announced the Exynos 2700 SoC, which comes with performance and efficiency improvements across the CPU, NPU, and GPU.\n\nThe Exynos 2700 is built on the second-gen 2nm process and has a deca-core CPU with one C2-Ultra core clocked up to 4.24 GHz, on…",
-      "original_title": "Samsung Exynos 2700 announced with up to 19% higher CPU performance and 33% better GPU performance",
-      "url": "https://www.gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php",
-      "source": "GSMArena.com",
-      "domain": "gsmarena.com",
-      "published_at": "2026-12-22T12:31:02Z",
+      "title": "Samsung's Exynos 2700 is official, and it's promising big upgrades for the Galaxy S27",
+      "summary": "Samsung is getting serious about fixing Exynos thermal performance.",
+      "original_title": "Samsung's Exynos 2700 is official, and it's promising big upgrades for the Galaxy S27",
+      "url": "https://www.androidcentral.com/phones/samsung-galaxy/samsung-exynos-2700-is-official",
+      "source": "Android Central",
+      "domain": "androidcentral.com",
+      "published_at": "2026-12-22T14:27:54Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "positive",
       "timeframe": "short_term",
       "tags": [
         "半導體",
@@ -1718,35 +1607,35 @@
         "009",
         "010"
       ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "1776263190a6bda2",
+      "id": "b1a5ec9938667b55",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Save $700 on Acer's powerful Predator Orion 6000 creative desktop",
-      "summary": "Save $700 on Acer's Predator Orion 6000 desktop and get a 20-core Intel CPU, Nvidia Blackwell graphics, and 1TB of SSD storage.",
-      "original_title": "Save $700 on Acer's powerful Predator Orion 6000 creative desktop",
-      "url": "https://www.techradar.com/pro/acers-predator-orion-6000-desktop-with-a-20-core-intel-processor-and-16gb-geforce-rtx-5060-ti-graphics-gets-a-huge-usd700-discount",
-      "source": "TechRadar",
-      "domain": "techradar.com",
-      "published_at": "2026-12-22T12:06:03Z",
+      "theme": "總體風險",
+      "title": "CNET’s 2026 Word of the Year Nails a Major Pain Point",
+      "summary": "The AI-driven memory shortage defined 2026, making its apocalyptic nickname an easy pick for our Word of the Year.",
+      "original_title": "CNET’s 2026 Word of the Year Nails a Major Pain Point",
+      "url": "https://www.cnet.com/tech/word-of-the-year-2026/",
+      "source": "CNET",
+      "domain": "cnet.com",
+      "published_at": "2026-12-22T14:00:14Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "negative",
       "timeframe": "short_term",
       "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
       ],
       "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
       ],
       "related_models": [
         "003",
@@ -1756,22 +1645,22 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "5a331ff594948f0e",
+      "id": "59d2c11e6d1c044f",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "光通訊與矽光子",
-      "title": "[VIC] Bananas $25 Per Box (15kg), Milk 3L $0.58, Eggs 800g $3 & More @ Woolworths Millers Junction",
-      "summary": "Various fresh items on clearance, milk exp 23rd A dozen or so boxes available, go bananas",
-      "original_title": "[VIC] Bananas $25 Per Box (15kg), Milk 3L $0.58, Eggs 800g $3 & More @ Woolworths Millers Junction",
-      "url": "https://www.ozbargain.com.au/node/990048",
-      "source": "Ozbargain.com.au",
-      "domain": "ozbargain.com.au",
-      "published_at": "2026-12-22T09:12:43Z",
+      "title": "Windows Updates Left Unpatched Weeks After Release",
+      "summary": "Nexthink says a quarter of Windows devices hadn’t installed patches 20 days after release",
+      "original_title": "Windows Updates Left Unpatched Weeks After Release",
+      "url": "https://www.infosecurity-magazine.com/news/windows-updates-left-unpatched/",
+      "source": "Infosecurity Magazine",
+      "domain": "infosecurity-magazine.com",
+      "published_at": "2026-12-22T10:05:00Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "positive",
       "timeframe": "short_term",
       "tags": [
         "光通訊",
@@ -1794,7 +1683,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "a39f6d51bc25d8d1",
@@ -1835,55 +1724,17 @@
       "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "2f2d1a0ddfeb7ce5",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "FastEV Imperial Hotel Bintulu EV charging station is now live with two 40kW charging bays",
-      "summary": "With less than two weeks before the year wraps up, FastEV has added another EV charging station to its rapidly growing network. This time around, Sarawak’s homegrown Charge Point Operator (CPO) has expanded its footprint into Bintulu. Located at Imperial Hote…",
-      "original_title": "FastEV Imperial Hotel Bintulu EV charging station is now live with two 40kW charging bays",
-      "url": "https://soyacincau.com/2026/12/19/fastev-imperial-hotel-bintulu-ev-chargers-live/",
-      "source": "SoyaCincau.com",
-      "domain": "soyacincau.com",
-      "published_at": "2026-12-19T09:24:19Z",
-      "importance": 55,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "3cf329d58fb3d8ac",
+      "id": "f22053a87b899115",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "HBM記憶體",
-      "title": "Samsung dominates the global DRAM market in 2026",
-      "summary": "The increasing use of AI has triggered a massive surge in demand for the hardware needed to power it, particularly memory chips. With production struggling to keep pace with demand and only three major companies manufacturing DRAM chips worldwide, memory pric…",
-      "original_title": "Samsung dominates the global DRAM market in 2026",
-      "url": "https://www.sammobile.com/news/samsung-dominates-global-dram-market-2026/",
+      "title": "Samsung expected to top global DRAM market in 2026 revenue-wise",
+      "summary": "The increasing use of AI has triggered a massive surge in demand for the hardware needed to power it, particularly memory chips. With production struggling to keep pace with demand and a handful of major companies dominating the global DRAM market, memory pri…",
+      "original_title": "Samsung expected to top global DRAM market in 2026 revenue-wise",
+      "url": "https://www.sammobile.com/news/samsung-expected-top-global-dram-market-2026-revenue-wise/",
       "source": "SamMobile",
       "domain": "sammobile.com",
-      "published_at": "2026-12-18T14:33:59Z",
+      "published_at": "2026-12-18T15:05:57Z",
       "importance": 55,
       "impact": "positive",
       "timeframe": "short_term",
@@ -1906,6 +1757,120 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "adc18974b6eac45a",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Samsung Exynos 2700 announced with up to 19% higher CPU performance and 33% better GPU performance",
+      "summary": "Samsung has announced the Exynos 2700 SoC, which comes with performance and efficiency improvements across the CPU, NPU, and GPU.\n\nThe Exynos 2700 is built on the second-gen 2nm process and has a deca-core CPU with one C2-Ultra core clocked up to 4.24 GHz, on…",
+      "original_title": "Samsung Exynos 2700 announced with up to 19% higher CPU performance and 33% better GPU performance",
+      "url": "https://www.gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php",
+      "source": "GSMArena.com",
+      "domain": "gsmarena.com",
+      "published_at": "2026-12-22T12:31:02Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "1776263190a6bda2",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Save $700 on Acer's powerful Predator Orion 6000 creative desktop",
+      "summary": "Save $700 on Acer's Predator Orion 6000 desktop and get a 20-core Intel CPU, Nvidia Blackwell graphics, and 1TB of SSD storage.",
+      "original_title": "Save $700 on Acer's powerful Predator Orion 6000 creative desktop",
+      "url": "https://www.techradar.com/pro/acers-predator-orion-6000-desktop-with-a-20-core-intel-processor-and-16gb-geforce-rtx-5060-ti-graphics-gets-a-huge-usd700-discount",
+      "source": "TechRadar",
+      "domain": "techradar.com",
+      "published_at": "2026-12-22T12:06:03Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "5a331ff594948f0e",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "[VIC] Bananas $25 Per Box (15kg), Milk 3L $0.58, Eggs 800g $3 & More @ Woolworths Millers Junction",
+      "summary": "Various fresh items on clearance, milk exp 23rd A dozen or so boxes available, go bananas",
+      "original_title": "[VIC] Bananas $25 Per Box (15kg), Milk 3L $0.58, Eggs 800g $3 & More @ Woolworths Millers Junction",
+      "url": "https://www.ozbargain.com.au/node/990048",
+      "source": "Ozbargain.com.au",
+      "domain": "ozbargain.com.au",
+      "published_at": "2026-12-22T09:12:43Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "c7bad1180de62be6",
@@ -2361,32 +2326,29 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "6e897fa433632879",
+      "id": "3cf329d58fb3d8ac",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Japan hikes interest rates to highest level since 1995",
-      "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
-      "original_title": "Japan hikes interest rates to highest level since 1995",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995",
-      "source": "Al Jazeera English",
-      "domain": "aljazeera.com",
-      "published_at": "2026-12-18T08:44:43Z",
+      "theme": "HBM記憶體",
+      "title": "Samsung dominates the global DRAM market in 2026",
+      "summary": "The increasing use of AI has triggered a massive surge in demand for the hardware needed to power it, particularly memory chips. With production struggling to keep pace with demand and only three major companies manufacturing DRAM chips worldwide, memory pric…",
+      "original_title": "Samsung dominates the global DRAM market in 2026",
+      "url": "https://www.sammobile.com/news/samsung-dominates-global-dram-market-2026/",
+      "source": "SamMobile",
+      "domain": "sammobile.com",
+      "published_at": "2026-12-18T14:33:59Z",
       "importance": 50,
-      "impact": "neutral",
+      "impact": "positive",
       "timeframe": "short_term",
       "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
+        "HBM",
+        "記憶體"
       ],
       "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
       ],
       "related_models": [
         "003",
@@ -2396,7 +2358,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "79cb6a99b4afb087",
@@ -2508,6 +2470,44 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "6e897fa433632879",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Japan hikes interest rates to highest level since 1995",
+      "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
+      "original_title": "Japan hikes interest rates to highest level since 1995",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995",
+      "source": "Al Jazeera English",
+      "domain": "aljazeera.com",
+      "published_at": "2026-12-18T08:44:43Z",
+      "importance": 45,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "16ae62b93b60c747",
