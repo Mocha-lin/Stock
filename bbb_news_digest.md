@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-26T15:32:02.916463+00:00
+> 更新時間：2026-12-26T17:52:18.338304+00:00
 
 ### 🚀 Taiwan ball screw maker to nearly triple miniature capacity on CPO, robot demand
 - **題材**: `光通訊與矽光子` | **重要性**: `88`
@@ -163,21 +163,21 @@
 
 ---
 
-### 🚀 Exynos 2700 Official: 19% Faster CPU And New Thermal Design
-- **題材**: `半導體先進製程` | **重要性**: `65`
-- **來源**: Ubergizmo (2026-12-23T16:00:53Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung has officially unveiled the Exynos 2700, its newest flagship mobile processor built on a second-generation 2nm process. Currently in mass production, the chipset succeeds last year’s Exynos 2600 and brings notable upgrades across processing, graphics,…
-- [原文連結](https://www.ubergizmo.com/2026/12/exynos-2700-official/)
-
----
-
 ### 🚀 Samsung plans massive HBM4E memory production expansion for 2027
 - **題材**: `HBM記憶體` | **重要性**: `65`
 - **來源**: SamMobile (2026-12-21T20:06:29Z)
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: As AI adoption continues to grow, demand for the hardware that powers it, particularly memory chips, has skyrocketed. With demand outpacing supply, memory prices have surged, allowing major manufacturers such as Samsung to enjoy substantial profits. Now, the …
 - [原文連結](https://www.sammobile.com/news/samsung-plans-massive-hbm4e-memory-production-expansion-2027/)
+
+---
+
+### ⚖️ US HBM investment boom creates opportunities and dilemmas for South Korea
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-23T06:35:29Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: US semiconductor policy is having a dual impact on South Korea's memory industry. Micron Technology and SK Hynix are accelerating the establishment of advanced high-bandwidth memory (HBM) packaging facilities in the US, creating opportunities for South Korean…
+- [原文連結](https://www.digitimes.com/news/a20261223PD200/usa-hbm-fab-investment-equipment-policy.html)
 
 ---
 
