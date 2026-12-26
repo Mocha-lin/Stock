@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-26T06:53:01.812998+00:00
+> 更新時間：2026-12-26T15:32:02.916463+00:00
 
 ### 🚀 Taiwan ball screw maker to nearly triple miniature capacity on CPO, robot demand
 - **題材**: `光通訊與矽光子` | **重要性**: `88`
@@ -7,15 +7,6 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
 - **摘要**: Taiwan-based linear motion component maker TBI Motion Technology is targeting 10% revenue growth in 2027, with orders for some products visible through the third quarter of that year and humanoid robots emerging as a new line of business.
 - [原文連結](https://www.digitimes.com/news/a20261224PD208/2027-revenue-component-growth-2026.html)
-
----
-
-### ⚖️ Samsung targets HBM lead, foundry profit in 2027
-- **題材**: `HBM記憶體` | **重要性**: `83`
-- **來源**: Digitimes (2026-12-23T07:27:38Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Samsung Electronics is targeting global leadership in high-bandwidth memory (HBM) shipments and a return to profitability at its foundry business in 2027, according to South Korean media, as semiconductor executives gather on December 23 to review the company…
-- [原文連結](https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html)
 
 ---
 
@@ -34,6 +25,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: As advanced packaging, electric vehicles (EVs), and AI data centers drive demand for power semiconductors and thermal materials, Formosa Plastics Group subsidiary Formosa Chemicals & Fibre (FCFC) has demonstrated its silicon carbide (SiC) wafer technology. Th…
 - [原文連結](https://www.digitimes.com/news/a20261223PD229/sic-packaging-supply-chain-12-inch-demand.html)
+
+---
+
+### ⚖️ Samsung targets HBM lead, foundry profit in 2027
+- **題材**: `HBM記憶體` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-23T07:27:38Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Samsung Electronics is targeting global leadership in high-bandwidth memory (HBM) shipments and a return to profitability at its foundry business in 2027, according to South Korean media, as semiconductor executives gather on December 23 to review the company…
+- [原文連結](https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html)
 
 ---
 
