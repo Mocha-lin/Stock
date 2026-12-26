@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-25T19:05:34.442188+00:00
+> 更新時間：2026-12-26T02:46:40.928782+00:00
 
 ### 🚀 Taiwan ball screw maker to nearly triple miniature capacity on CPO, robot demand
 - **題材**: `光通訊與矽光子` | **重要性**: `88`
@@ -7,6 +7,15 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
 - **摘要**: Taiwan-based linear motion component maker TBI Motion Technology is targeting 10% revenue growth in 2027, with orders for some products visible through the third quarter of that year and humanoid robots emerging as a new line of business.
 - [原文連結](https://www.digitimes.com/news/a20261224PD208/2027-revenue-component-growth-2026.html)
+
+---
+
+### ⚖️ Samsung targets HBM lead, foundry profit in 2027
+- **題材**: `HBM記憶體` | **重要性**: `83`
+- **來源**: Digitimes (2026-12-23T07:27:38Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Samsung Electronics is targeting global leadership in high-bandwidth memory (HBM) shipments and a return to profitability at its foundry business in 2027, according to South Korean media, as semiconductor executives gather on December 23 to review the company…
+- [原文連結](https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html)
 
 ---
 
@@ -37,12 +46,12 @@
 
 ---
 
-### ⚖️ Intel reportedly taps TSMC for more Nova Lake chips
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-23T00:20:46Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Intel is reportedly planning to expand orders with TSMC for its next-generation Nova Lake processors to ease pressure on its own manufacturing capacity, with several mainstream and high-end compute tile designs expected to use TSMC's advanced 2nm technology.
-- [原文連結](https://www.digitimes.com/news/a20261222VL227/intel-tsmc-manufacturing-taiwan-demand.html)
+### ⚠️ Hybrid bonding may see wider adoption in HBF ahead of HBM
+- **題材**: `HBM記憶體` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-22T02:15:17Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Memory manufacturers are developing hybrid bonding technology to overcome stacking and thermal constraints in high-bandwidth memory (HBM), but manufacturing yield and production efficiency challenges continue to delay its adoption in mass production. High-ban…
+- [原文連結](https://www.digitimes.com/news/a20261222PD219/hbm-hybrid-bonding-adoption-manufacturing.html)
 
 ---
 
@@ -55,12 +64,39 @@
 
 ---
 
+### ⚖️ Samsung's conventional DRAM profits set to dwarf HBM earnings
+- **題材**: `HBM記憶體` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-23T00:21:01Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Samsung Electronics is expected to earn KRW267 trillion (approx. US$200 billion) in operating profit from conventional DRAM in 2026, roughly ten times the KRW26.5 trillion projected for high-bandwidth memory (HBM), as surging demand for AI server memory drive…
+- [原文連結](https://www.digitimes.com/news/a20261222VL225/samsung-hbm-dram-operating-profit-2026.html)
+
+---
+
+### ⚖️ Intel reportedly taps TSMC for more Nova Lake chips
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-23T00:20:46Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Intel is reportedly planning to expand orders with TSMC for its next-generation Nova Lake processors to ease pressure on its own manufacturing capacity, with several mainstream and high-end compute tile designs expected to use TSMC's advanced 2nm technology.
+- [原文連結](https://www.digitimes.com/news/a20261222VL227/intel-tsmc-manufacturing-taiwan-demand.html)
+
+---
+
 ### ⚖️ Semifive takes cues from Alchip in Samsung-led ASIC push
 - **題材**: `光通訊與矽光子` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-21T23:24:17Z)
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: South Korean application-specific integrated circuit (ASIC) design services provider Semifive is seeking to replicate Alchip Technologies' success in integrating Taiwan's semiconductor supply chain, combining Samsung Electronics' foundry services with its own…
 - [原文連結](https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html)
+
+---
+
+### ⚖️ Samsung's US HBM push stops short of DRAM fab
+- **題材**: `HBM記憶體` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-21T09:15:27Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Samsung Electronics plans to manufacture high-bandwidth memory (HBM) base dies and expand advanced packaging capacity in Texas, but its latest US investment plan does not include a DRAM wafer fab, as Washington presses South Korean chipmakers to expand domest…
+- [原文連結](https://www.digitimes.com/news/a20261221VL221/samsung-usa-investment-dram-hbm-fab.html)
 
 ---
 
@@ -91,12 +127,12 @@
 
 ---
 
-### 🚀 Micron plans US$25B New York HBM packaging site
-- **題材**: `HBM記憶體` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-18T04:15:14Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Micron plans to invest US$25 billion to build its first US advanced packaging site for future high-bandwidth memory (HBM) products, expanding its US manufacturing as memory chip demand surges and Washington pushes to reshore semiconductor production. The faci…
-- [原文連結](https://www.digitimes.com/news/a20261218VL208/micron-hbm-packaging-cleanroom-production.html)
+### ⚖️ Japan's chip materials suppliers boost capacity for AI packaging
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-19T16:25:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Japanese semiconductor materials suppliers are expanding production of wafer-processing tapes and insulating materials as increasingly complex artificial intelligence (AI) chips drive demand for advanced packaging, with additional capacity scheduled to come o…
+- [原文連結](https://www.digitimes.com/news/a20261218VL230/materials-packaging-capacity-production-manufacturing.html)
 
 ---
 
@@ -127,57 +163,21 @@
 
 ---
 
+### 🚀 What’s behind the record $1 trillion US holiday shopping spree?
+- **題材**: `總體風險` | **重要性**: `65`
+- **來源**: Al Jazeera English (2026-12-24T22:08:21Z)
+- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.
+- [原文連結](https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree)
+
+---
+
 ### ⚖️ South Korean memory giant SK Hynix earmarks $10B for AI expansion
 - **題材**: `HBM記憶體` | **重要性**: `65`
 - **來源**: Theregister.com (2026-12-24T18:28:16Z)
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Oh, you thought this was good news for memory pricing? Check back in three to five years
 - [原文連結](https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424)
-
----
-
-### 🚀 Exynos 2700 Official: 19% Faster CPU And New Thermal Design
-- **題材**: `半導體先進製程` | **重要性**: `65`
-- **來源**: Ubergizmo (2026-12-23T16:00:53Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung has officially unveiled the Exynos 2700, its newest flagship mobile processor built on a second-generation 2nm process. Currently in mass production, the chipset succeeds last year’s Exynos 2600 and brings notable upgrades across processing, graphics,…
-- [原文連結](https://www.ubergizmo.com/2026/12/exynos-2700-official/)
-
----
-
-### 🚀 Sorry, Americans. Canadians just got a shipment of Chinese-made EVs
-- **題材**: `總體風險` | **重要性**: `65`
-- **來源**: Business Insider (2026-12-22T19:34:20Z)
-- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Canada just got a boatload of Chinese EVs. Now, Canucks will be able to cross-shop homegrown Chinese brands in 2027.
-- [原文連結](https://www.businessinsider.com/china-ev-geely-shipmen-canada-2026-12)
-
----
-
-### 🚀 Samsung plans massive HBM4E memory production expansion for 2027
-- **題材**: `HBM記憶體` | **重要性**: `65`
-- **來源**: SamMobile (2026-12-21T20:06:29Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: As AI adoption continues to grow, demand for the hardware that powers it, particularly memory chips, has skyrocketed. With demand outpacing supply, memory prices have surged, allowing major manufacturers such as Samsung to enjoy substantial profits. Now, the …
-- [原文連結](https://www.sammobile.com/news/samsung-plans-massive-hbm4e-memory-production-expansion-2027/)
-
----
-
-### ⚖️ Samsung taps Cubixel for HBM inspection tools
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-22T14:55:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics has taken delivery of a holographic inspection system, jointly developed with South Korean equipment maker Cubixel, for use on a mass-production line, as increasingly complex high-bandwidth memory (HBM) packages drive demand for advanced i…
-- [原文連結](https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html)
-
----
-
-### ⚖️ Samsung unveils optical engine to challenge TSMC
-- **題材**: `光通訊與矽光子` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-22T04:06:24Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics has unveiled an internally developed optical engine for co-packaged optics (CPO), advancing its efforts to compete with Taiwan Semiconductor Manufacturing Company (TSMC) in silicon photonics as demand for faster, more energy-efficient data…
-- [原文連結](https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html)
 
 ---
 
