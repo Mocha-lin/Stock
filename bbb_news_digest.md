@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-26T02:46:40.928782+00:00
+> 更新時間：2026-12-26T06:53:01.812998+00:00
 
 ### 🚀 Taiwan ball screw maker to nearly triple miniature capacity on CPO, robot demand
 - **題材**: `光通訊與矽光子` | **重要性**: `88`
@@ -37,15 +37,6 @@
 
 ---
 
-### ⚖️ Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-23T04:55:22Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Samsung Electronics is reportedly working with Broadcom to develop panel-level packaging (PLP) for next-generation artificial intelligence (AI) chips. The collaboration could give the US chip designer another source of advanced packaging capacity as Taiwan Se…
-- [原文連結](https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html)
-
----
-
 ### ⚠️ Hybrid bonding may see wider adoption in HBF ahead of HBM
 - **題材**: `HBM記憶體` | **重要性**: `78`
 - **來源**: Digitimes (2026-12-22T02:15:17Z)
@@ -61,6 +52,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: SK Hynix is reportedly stepping up efforts to qualify South Korean suppliers of probe cards used in high-bandwidth memory (HBM) production, as rising demand for AI chips stretches component supplies and threatens to slow the company's expansion.
 - [原文連結](https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html)
+
+---
+
+### ⚖️ Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-23T04:55:22Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Samsung Electronics is reportedly working with Broadcom to develop panel-level packaging (PLP) for next-generation artificial intelligence (AI) chips. The collaboration could give the US chip designer another source of advanced packaging capacity as Taiwan Se…
+- [原文連結](https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html)
 
 ---
 
@@ -127,24 +127,6 @@
 
 ---
 
-### ⚖️ Japan's chip materials suppliers boost capacity for AI packaging
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-19T16:25:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Japanese semiconductor materials suppliers are expanding production of wafer-processing tapes and insulating materials as increasingly complex artificial intelligence (AI) chips drive demand for advanced packaging, with additional capacity scheduled to come o…
-- [原文連結](https://www.digitimes.com/news/a20261218VL230/materials-packaging-capacity-production-manufacturing.html)
-
----
-
-### ⚖️ US HBM investment boom creates opportunities and dilemmas for South Korea
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-23T06:35:29Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: US semiconductor policy is having a dual impact on South Korea's memory industry. Micron Technology and SK Hynix are accelerating the establishment of advanced high-bandwidth memory (HBM) packaging facilities in the US, creating opportunities for South Korean…
-- [原文連結](https://www.digitimes.com/news/a20261223PD200/usa-hbm-fab-investment-equipment-policy.html)
-
----
-
 ### ⚖️ Samsung eyes US$15 billion HBM4E expansion
 - **題材**: `HBM記憶體` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-22T03:05:00Z)
@@ -178,6 +160,24 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Oh, you thought this was good news for memory pricing? Check back in three to five years
 - [原文連結](https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424)
+
+---
+
+### 🚀 Exynos 2700 Official: 19% Faster CPU And New Thermal Design
+- **題材**: `半導體先進製程` | **重要性**: `65`
+- **來源**: Ubergizmo (2026-12-23T16:00:53Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung has officially unveiled the Exynos 2700, its newest flagship mobile processor built on a second-generation 2nm process. Currently in mass production, the chipset succeeds last year’s Exynos 2600 and brings notable upgrades across processing, graphics,…
+- [原文連結](https://www.ubergizmo.com/2026/12/exynos-2700-official/)
+
+---
+
+### 🚀 Samsung plans massive HBM4E memory production expansion for 2027
+- **題材**: `HBM記憶體` | **重要性**: `65`
+- **來源**: SamMobile (2026-12-21T20:06:29Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: As AI adoption continues to grow, demand for the hardware that powers it, particularly memory chips, has skyrocketed. With demand outpacing supply, memory prices have surged, allowing major manufacturers such as Samsung to enjoy substantial profits. Now, the …
+- [原文連結](https://www.sammobile.com/news/samsung-plans-massive-hbm4e-memory-production-expansion-2027/)
 
 ---
 
