@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-26T17:52:18.338304+00:00",
+  "generated_at": "2026-12-26T22:30:29.075655+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 72,
@@ -885,6 +885,44 @@
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "78f24ce839093853",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Building a Private AI Homelab",
+      "summary": "In August 2026 I built a private AI server around a 32 GB graphics card for about $2,590 before tax. It runs a 35-billion-parameter chat model, and my prompts and documents stay on my own hardware. This is for anyone building their first one.",
+      "original_title": "Building a Private AI Homelab",
+      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+      "source": "Warman.life",
+      "domain": "warman.life",
+      "published_at": "2026-12-25T19:46:29Z",
+      "importance": 60,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "98a0634d363c375c",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -959,44 +997,6 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "31715d7a68c28bf1",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Bank of Canada saw 'clear consensus' for December interest-rate hike despite falling gas prices",
-      "summary": "The Bank of Canada's top decision-makers were resolute about their decision to deliver a second consecutive interest rate hike to close out 2026, even as falling global oil prices removed some inflationary risks.",
-      "original_title": "Bank of Canada saw 'clear consensus' for December interest-rate hike despite falling gas prices",
-      "url": "https://www.cbc.ca/news/business/bank-of-canada-interest-rate-deliberations-9.7473661",
-      "source": "CBC News",
-      "domain": "cbc.ca",
-      "published_at": "2026-12-23T21:23:37Z",
-      "importance": 60,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "3a8d4dac4a05bd1d",
@@ -1414,19 +1414,19 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "67aadef6118928a6",
+      "id": "31715d7a68c28bf1",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "總體風險",
-      "title": "Trump signs first U.S. farm bill since 2018 as growers face high costs",
-      "summary": "By Jarrett Renshaw and Tom Polansek PALM BEACH, Florida, Dec 23 (Reuters) - President Donald Trump signed the first five-year farm bill since 2018 on Wednesday, enacting a nearly $1.4 trillion package that updates subsidies, raises farm loan ‌limits, allows y…",
-      "original_title": "Trump signs first U.S. farm bill since 2018 as growers face high costs",
-      "url": "https://www.yahoo.com/news/politics/articles/trump-sign-first-farm-bill-110933073.html",
-      "source": "Yahoo Entertainment",
-      "domain": "yahoo.com",
-      "published_at": "2026-12-23T22:20:47Z",
+      "title": "Bank of Canada saw 'clear consensus' for December interest-rate hike despite falling gas prices",
+      "summary": "The Bank of Canada's top decision-makers were resolute about their decision to deliver a second consecutive interest rate hike to close out 2026, even as falling global oil prices removed some inflationary risks.",
+      "original_title": "Bank of Canada saw 'clear consensus' for December interest-rate hike despite falling gas prices",
+      "url": "https://www.cbc.ca/news/business/bank-of-canada-interest-rate-deliberations-9.7473661",
+      "source": "CBC News",
+      "domain": "cbc.ca",
+      "published_at": "2026-12-23T21:23:37Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "negative",
       "timeframe": "short_term",
       "tags": [
         "總體",
@@ -1449,7 +1449,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "1c55dab9d6fe83b7",
@@ -1718,44 +1718,6 @@
       "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "7ece2cbec21854bb",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "The criminal 'fixer' helping the DOJ with its Nvidia chip-smuggling investigation",
-      "summary": "Ting-Wei Sun staged a warehouse full of fake servers with Nvidia chips to fool the Commerce Department. Now he's helping the feds.",
-      "original_title": "The criminal 'fixer' helping the DOJ with its Nvidia chip-smuggling investigation",
-      "url": "https://www.businessinsider.com/chip-smuggler-helps-doj-commerce-megaspeed-nvidia-china-investigations-2026-12",
-      "source": "Business Insider",
-      "domain": "businessinsider.com",
-      "published_at": "2026-12-21T11:00:01Z",
-      "importance": 55,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "8d0f93272375fe51",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1789,6 +1751,44 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "67aadef6118928a6",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Trump signs first U.S. farm bill since 2018 as growers face high costs",
+      "summary": "By Jarrett Renshaw and Tom Polansek PALM BEACH, Florida, Dec 23 (Reuters) - President Donald Trump signed the first five-year farm bill since 2018 on Wednesday, enacting a nearly $1.4 trillion package that updates subsidies, raises farm loan ‌limits, allows y…",
+      "original_title": "Trump signs first U.S. farm bill since 2018 as growers face high costs",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-sign-first-farm-bill-110933073.html",
+      "source": "Yahoo Entertainment",
+      "domain": "yahoo.com",
+      "published_at": "2026-12-23T22:20:47Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "12419191dcb39993",
