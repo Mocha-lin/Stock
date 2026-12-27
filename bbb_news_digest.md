@@ -1,10 +1,10 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-26T22:30:29.075655+00:00
+> 更新時間：2026-12-27T02:16:49.403949+00:00
 
 ### 🚀 Taiwan ball screw maker to nearly triple miniature capacity on CPO, robot demand
-- **題材**: `光通訊與矽光子` | **重要性**: `88`
+- **題材**: `光通訊與矽光子` | **重要性**: `83`
 - **來源**: Digitimes (2026-12-24T01:28:52Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Taiwan-based linear motion component maker TBI Motion Technology is targeting 10% revenue growth in 2027, with orders for some products visible through the third quarter of that year and humanoid robots emerging as a new line of business.
 - [原文連結](https://www.digitimes.com/news/a20261224PD208/2027-revenue-component-growth-2026.html)
 
@@ -16,15 +16,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Continued expansion of AI data centers has driven demand for advanced and mature process nodes, as well as advanced packaging, lifting utilization across Taiwan's foundry industry quarter by quarter since early 2026. Overall utilization had exceeded 90% by ye…
 - [原文連結](https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html)
-
----
-
-### ⚖️ Formosa Chemicals & Fiber targets non-China SiC supply chain, 12-inch wafers for advanced packaging
-- **題材**: `半導體先進製程` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-23T23:57:12Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: As advanced packaging, electric vehicles (EVs), and AI data centers drive demand for power semiconductors and thermal materials, Formosa Plastics Group subsidiary Formosa Chemicals & Fibre (FCFC) has demonstrated its silicon carbide (SiC) wafer technology. Th…
-- [原文連結](https://www.digitimes.com/news/a20261223PD229/sic-packaging-supply-chain-12-inch-demand.html)
 
 ---
 
@@ -52,6 +43,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: SK Hynix is reportedly stepping up efforts to qualify South Korean suppliers of probe cards used in high-bandwidth memory (HBM) production, as rising demand for AI chips stretches component supplies and threatens to slow the company's expansion.
 - [原文連結](https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html)
+
+---
+
+### ⚖️ Formosa Chemicals & Fiber targets non-China SiC supply chain, 12-inch wafers for advanced packaging
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-23T23:57:12Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: As advanced packaging, electric vehicles (EVs), and AI data centers drive demand for power semiconductors and thermal materials, Formosa Plastics Group subsidiary Formosa Chemicals & Fibre (FCFC) has demonstrated its silicon carbide (SiC) wafer technology. Th…
+- [原文連結](https://www.digitimes.com/news/a20261223PD229/sic-packaging-supply-chain-12-inch-demand.html)
 
 ---
 
