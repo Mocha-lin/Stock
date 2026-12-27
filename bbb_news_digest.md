@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-27T18:16:19.410582+00:00
+> 更新時間：2026-12-27T22:41:30.398413+00:00
 
 ### 🚀 Taiwan ball screw maker to nearly triple miniature capacity on CPO, robot demand
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -136,24 +136,6 @@
 
 ---
 
-### 🚀 What’s behind the record $1 trillion US holiday shopping spree?
-- **題材**: `總體風險` | **重要性**: `65`
-- **來源**: Al Jazeera English (2026-12-24T22:08:21Z)
-- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.
-- [原文連結](https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree)
-
----
-
-### ⚖️ South Korean memory giant SK Hynix earmarks $10B for AI expansion
-- **題材**: `HBM記憶體` | **重要性**: `65`
-- **來源**: Theregister.com (2026-12-24T18:28:16Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Oh, you thought this was good news for memory pricing? Check back in three to five years
-- [原文連結](https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424)
-
----
-
 ### 🚀 Samsung plans massive HBM4E memory production expansion for 2027
 - **題材**: `HBM記憶體` | **重要性**: `65`
 - **來源**: SamMobile (2026-12-21T20:06:29Z)
@@ -178,6 +160,24 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung Electronics has taken delivery of a holographic inspection system, jointly developed with South Korean equipment maker Cubixel, for use on a mass-production line, as increasingly complex high-bandwidth memory (HBM) packages drive demand for advanced i…
 - [原文連結](https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html)
+
+---
+
+### ⚖️ Samsung unveils optical engine to challenge TSMC
+- **題材**: `光通訊與矽光子` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-22T04:06:24Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics has unveiled an internally developed optical engine for co-packaged optics (CPO), advancing its efforts to compete with Taiwan Semiconductor Manufacturing Company (TSMC) in silicon photonics as demand for faster, more energy-efficient data…
+- [原文連結](https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html)
+
+---
+
+### ⚖️ Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants
+- **題材**: `半導體先進製程` | **重要性**: `62`
+- **來源**: Tom's Hardware UK (2026-12-22T14:42:21Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export controls and import restrictions could complicate Intel's plans.
+- [原文連結](https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators)
 
 ---
 
