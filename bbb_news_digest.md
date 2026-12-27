@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-27T15:53:11.901287+00:00
+> 更新時間：2026-12-27T18:16:19.410582+00:00
 
 ### 🚀 Taiwan ball screw maker to nearly triple miniature capacity on CPO, robot demand
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -7,15 +7,6 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Taiwan-based linear motion component maker TBI Motion Technology is targeting 10% revenue growth in 2027, with orders for some products visible through the third quarter of that year and humanoid robots emerging as a new line of business.
 - [原文連結](https://www.digitimes.com/news/a20261224PD208/2027-revenue-component-growth-2026.html)
-
----
-
-### ⚖️ Samsung targets HBM lead, foundry profit in 2027
-- **題材**: `HBM記憶體` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-23T07:27:38Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Samsung Electronics is targeting global leadership in high-bandwidth memory (HBM) shipments and a return to profitability at its foundry business in 2027, according to South Korean media, as semiconductor executives gather on December 23 to review the company…
-- [原文連結](https://www.digitimes.com/news/a20261223VL216/samsung-hbm-2027-shipments-production.html)
 
 ---
 
@@ -79,6 +70,15 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: South Korean application-specific integrated circuit (ASIC) design services provider Semifive is seeking to replicate Alchip Technologies' success in integrating Taiwan's semiconductor supply chain, combining Samsung Electronics' foundry services with its own…
 - [原文連結](https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html)
+
+---
+
+### ⚖️ Samsung's US HBM push stops short of DRAM fab
+- **題材**: `HBM記憶體` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-21T09:15:27Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Samsung Electronics plans to manufacture high-bandwidth memory (HBM) base dies and expand advanced packaging capacity in Texas, but its latest US investment plan does not include a DRAM wafer fab, as Washington presses South Korean chipmakers to expand domest…
+- [原文連結](https://www.digitimes.com/news/a20261221VL221/samsung-usa-investment-dram-hbm-fab.html)
 
 ---
 
