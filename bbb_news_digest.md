@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-27T02:16:49.403949+00:00
+> 更新時間：2026-12-27T06:44:58.674067+00:00
 
 ### 🚀 Taiwan ball screw maker to nearly triple miniature capacity on CPO, robot demand
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -28,12 +28,12 @@
 
 ---
 
-### ⚠️ Hybrid bonding may see wider adoption in HBF ahead of HBM
-- **題材**: `HBM記憶體` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-22T02:15:17Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Memory manufacturers are developing hybrid bonding technology to overcome stacking and thermal constraints in high-bandwidth memory (HBM), but manufacturing yield and production efficiency challenges continue to delay its adoption in mass production. High-ban…
-- [原文連結](https://www.digitimes.com/news/a20261222PD219/hbm-hybrid-bonding-adoption-manufacturing.html)
+### ⚖️ 2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up
+- **題材**: `HBM記憶體` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-26T05:15:26Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as HBM4 shipments accelerated, with all three major memory manufacturers, including US rival Micron Technology, sampling next-generation HBM4E by December.
+- [原文連結](https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html)
 
 ---
 
