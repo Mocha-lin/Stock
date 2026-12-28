@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-28T02:41:10.216601+00:00",
+  "generated_at": "2026-12-28T07:36:15.630028+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 72,
@@ -1148,44 +1148,6 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "534face562b64a10",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
-      "summary": "三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP与DRAM封装布局改善散热、提升AI性能与能效。NPU通过改进内部存储架构和数据传输通道，计算性能最高提升33%，能效最高提升50%，还支持可控制多个应用、执行复杂任务的智能体AI。（新浪财经）",
-      "original_title": "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
-      "url": "https://36kr.com/newsflashes/4127047241914880?f=rss",
-      "source": "36kr.com",
-      "domain": "36kr.com",
-      "published_at": "2026-12-25T02:49:33Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "98a0634d363c375c",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1564,6 +1526,44 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "534face562b64a10",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
+      "summary": "三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP与DRAM封装布局改善散热、提升AI性能与能效。NPU通过改进内部存储架构和数据传输通道，计算性能最高提升33%，能效最高提升50%，还支持可控制多个应用、执行复杂任务的智能体AI。（新浪财经）",
+      "original_title": "三星电子Exynos 2700处理器已量产，NPU能效最高提升50%",
+      "url": "https://36kr.com/newsflashes/4127047241914880?f=rss",
+      "source": "36kr.com",
+      "domain": "36kr.com",
+      "published_at": "2026-12-25T02:49:33Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "b1232aa3919c4ba7",
@@ -2594,7 +2594,7 @@
       "source": "Yahoo Entertainment",
       "domain": "finance.yahoo.com",
       "published_at": "2026-12-21T04:48:29Z",
-      "importance": 50,
+      "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -2618,7 +2618,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "f08bf3ce96a77b59",
@@ -2632,7 +2632,7 @@
       "source": "BBC News",
       "domain": "bbc.co.uk",
       "published_at": "2026-12-21T04:24:23Z",
-      "importance": 50,
+      "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -2656,7 +2656,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "23bc6d637e9fde6f",
