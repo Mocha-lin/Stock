@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-27T22:41:30.398413+00:00
+> 更新時間：2026-12-28T02:41:10.216601+00:00
 
 ### 🚀 Taiwan ball screw maker to nearly triple miniature capacity on CPO, robot demand
 - **題材**: `光通訊與矽光子` | **重要性**: `83`
@@ -46,15 +46,6 @@
 
 ---
 
-### ⚖️ Samsung's conventional DRAM profits set to dwarf HBM earnings
-- **題材**: `HBM記憶體` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-23T00:21:01Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Samsung Electronics is expected to earn KRW267 trillion (approx. US$200 billion) in operating profit from conventional DRAM in 2026, roughly ten times the KRW26.5 trillion projected for high-bandwidth memory (HBM), as surging demand for AI server memory drive…
-- [原文連結](https://www.digitimes.com/news/a20261222VL225/samsung-hbm-dram-operating-profit-2026.html)
-
----
-
 ### ⚖️ Intel reportedly taps TSMC for more Nova Lake chips
 - **題材**: `半導體先進製程` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-23T00:20:46Z)
@@ -73,39 +64,12 @@
 
 ---
 
-### ⚖️ Samsung's US HBM push stops short of DRAM fab
-- **題材**: `HBM記憶體` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-21T09:15:27Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Samsung Electronics plans to manufacture high-bandwidth memory (HBM) base dies and expand advanced packaging capacity in Texas, but its latest US investment plan does not include a DRAM wafer fab, as Washington presses South Korean chipmakers to expand domest…
-- [原文連結](https://www.digitimes.com/news/a20261221VL221/samsung-usa-investment-dram-hbm-fab.html)
-
----
-
 ### 🚀 AOET targets one million V-grooves monthly by end-2027, optical communications demand outpaces core business
 - **題材**: `光通訊與矽光子` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-21T08:20:00Z)
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Optical lens manufacturer Ability Opto-Electronics Technology (AOET) held an investor conference on December 18, where chairman Vactor Kao identified V-groove components for the co-packaged optics (CPO) supply chain as the company's largest growth driver in 2…
 - [原文連結](https://www.digitimes.com/news/a20261221PD223/ability-opto-electronics-technology-demand-communications-business-cpo.html)
-
----
-
-### 🚀 Interview: AUO's Darwin Precisions eyes CPO and advanced packaging, expects first products in 2027
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-21T00:46:47Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Darwin Precisions, a display component maker in the AUO Group, sees its ultra-precision processing technology as a way into the semiconductor market. The company is targeting advanced packaging and co-packaged optics (CPO) and expects to launch products in 20…
-- [原文連結](https://www.digitimes.com/news/a20261221PD210/darwin-precisions-auo-component-cpo-packaging.html)
-
----
-
-### ⚖️ Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-21T00:04:47Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: This week’s coverage focused on intensifying competition and constraints across the AI semiconductor supply chain. Intel is expanding design services, reallocating Intel 3 capacity and developing packaging and custom-silicon businesses, while China’s AI chip …
-- [原文連結](https://www.digitimes.com/news/a20261221VL200/2026-intel-competition-design-packaging.html)
 
 ---
 
@@ -133,6 +97,33 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Amkor Technology has opened a new semiconductor test facility at its K5 campus in Songdo, Incheon, in a step toward linking testing in Songdo with advanced packaging in Gwangju to form an end-to-end back-end production chain for AI chips in South Korea.
 - [原文連結](https://www.digitimes.com/news/a20261221VL212/amkor-packaging-chips-testing-production.html)
+
+---
+
+### 🚀 Interview: AUO's Darwin Precisions eyes CPO and advanced packaging, expects first products in 2027
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-21T00:46:47Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Darwin Precisions, a display component maker in the AUO Group, sees its ultra-precision processing technology as a way into the semiconductor market. The company is targeting advanced packaging and co-packaged optics (CPO) and expects to launch products in 20…
+- [原文連結](https://www.digitimes.com/news/a20261221PD210/darwin-precisions-auo-component-cpo-packaging.html)
+
+---
+
+### ⚖️ Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-21T00:04:47Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: This week’s coverage focused on intensifying competition and constraints across the AI semiconductor supply chain. Intel is expanding design services, reallocating Intel 3 capacity and developing packaging and custom-silicon businesses, while China’s AI chip …
+- [原文連結](https://www.digitimes.com/news/a20261221VL200/2026-intel-competition-design-packaging.html)
+
+---
+
+### 🚀 SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
+- **題材**: `HBM記憶體` | **重要性**: `65`
+- **來源**: CNA (2026-12-27T00:12:14Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SEOUL, Dec 27 : South Korea's SK Hynix said on Sunday it had started mass production of its next-generation 8-layer HBM4E chips, as the Nvidia supplier seeks to fend off growing competition from rival Samsung Electronics in supplying critical components for A…
+- [原文連結](https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946)
 
 ---
 
@@ -178,6 +169,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export controls and import restrictions could complicate Intel's plans.
 - [原文連結](https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators)
+
+---
+
+### 🚀 SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
+- **題材**: `HBM記憶體` | **重要性**: `60`
+- **來源**: CNA (2026-12-27T00:12:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SK Hynix said the next-generation high-bandwidth memory (HBM) chips offer major improvements in both performance and power efficiency, enabling AI processors to handle complex workloads faster and more efficiently.
+- [原文連結](https://www.channelnewsasia.com/east-asia/sk-hynix-nvidia-supplier-chip-samsung-rivalry-data-centres-6737946)
 
 ---
 
