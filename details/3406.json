@@ -1,11 +1,11 @@
 {
   "id": "3406",
   "name": "玉晶光",
-  "lastUpdated": "2026-12-27 22:08:36",
+  "lastUpdated": "2026-12-29 01:25:47",
   "basicInfo": {
-    "price": "650.00",
-    "change": "-5.00",
-    "changePercent": "-0.76%"
+    "price": "662.00",
+    "change": "12.00",
+    "changePercent": "1.85%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-28",
+        "foreign_lots": 82.52,
+        "it_lots": 0.0,
+        "dealer_lots": -40.842999999999996,
+        "sum_lots": 41.677,
+        "pct_float": 0.0036966342064392406
+      },
+      {
         "date": "2026-12-24",
         "foreign_lots": 504.344,
         "it_lots": -866.0,
@@ -389,14 +397,6 @@
         "dealer_lots": -64.062,
         "sum_lots": 214.517,
         "pct_float": 0.019027062410027756
-      },
-      {
-        "date": "2026-12-04",
-        "foreign_lots": -368.967,
-        "it_lots": 139.0,
-        "dealer_lots": 33.187,
-        "sum_lots": -196.77999999999997,
-        "pct_float": -0.01745383974717743
       }
     ],
     "returns_table": [
@@ -417,12 +417,12 @@
       },
       {
         "year": 2023,
-        "return_pct": 24.26215189576222,
+        "return_pct": 24.262164154066834,
         "period": "01/03~12/29"
       },
       {
         "year": 2022,
-        "return_pct": -37.549208347058396,
+        "return_pct": -37.54920193846986,
         "period": "01/03~12/30"
       }
     ],
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "3406",
       "ticker": "3406.TW",
-      "asof": "2026-12-25",
+      "asof": "2026-12-28",
       "c_score": 1.7206569309134179,
       "benchmark_pe": 58.318701831556,
       "source": [
@@ -707,14 +707,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 535.0,
+          "avg_price": 530.3333333333334,
           "eps": 8.25,
           "revenue_q": null,
-          "pe_ratio": 64.84848484848484,
+          "pe_ratio": 64.28282828282829,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 1.1119672216948358,
+          "deviation": 1.1022678191379962,
           "theo_price": 481.12929011033697
         }
       ],
@@ -728,27 +728,6 @@
       "stock_name": "玉晶光"
     },
     "kline_data": [
-      {
-        "date": "2026-07-03",
-        "symbol": "3406.TW",
-        "open": 644.0,
-        "high": 651.0,
-        "low": 634.0,
-        "close": 636.0,
-        "volume": 924140.0,
-        "adjclose": 636.0,
-        "dividends": 0.0,
-        "MA5": 647.4,
-        "MA20": 698.9,
-        "MA60": 593.1916666666667,
-        "bb_mid": 698.9,
-        "bb_up": 784.6692252500852,
-        "bb_dn": 613.1307747499147,
-        "DIF": 11.751867361440304,
-        "DEA": 29.04658465077925,
-        "HIST": -34.589434578677896,
-        "volume_lot": 924.14
-      },
       {
         "date": "2026-07-06",
         "symbol": "3406.TW",
@@ -3247,6 +3226,27 @@
         "DEA": -55.68644268242032,
         "HIST": 15.412697416503562,
         "volume_lot": 3434.058
+      },
+      {
+        "date": "2026-12-28",
+        "symbol": "3406.TW",
+        "open": 638.0,
+        "high": 678.0,
+        "low": 632.0,
+        "close": null,
+        "volume": 3173540.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -47.98009397416854,
+        "DEA": -54.14517294076997,
+        "HIST": 12.330157933202855,
+        "volume_lot": 3173.54
       }
     ]
   }

@@ -1,11 +1,11 @@
 {
   "id": "2345",
   "name": "智邦",
-  "lastUpdated": "2026-12-27 22:08:36",
+  "lastUpdated": "2026-12-29 01:25:47",
   "basicInfo": {
-    "price": "1590.00",
-    "change": "95.00",
-    "changePercent": "6.35%"
+    "price": "1635.00",
+    "change": "45.00",
+    "changePercent": "2.83%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-28",
+        "foreign_lots": -177.518,
+        "it_lots": 82.354,
+        "dealer_lots": 71.543,
+        "sum_lots": -23.620999999999995,
+        "pct_float": -0.00042096322359347284
+      },
+      {
         "date": "2026-12-24",
         "foreign_lots": 516.641,
         "it_lots": 103.645,
@@ -389,14 +397,6 @@
         "dealer_lots": -1.4030000000000005,
         "sum_lots": 999.6800000000001,
         "pct_float": 0.017815863653610053
-      },
-      {
-        "date": "2026-12-04",
-        "foreign_lots": -380.718,
-        "it_lots": -204.197,
-        "dealer_lots": -16.738,
-        "sum_lots": -601.653,
-        "pct_float": -0.010722398982459835
       }
     ],
     "returns_table": [
@@ -412,17 +412,17 @@
       },
       {
         "year": 2024,
-        "return_pct": 59.755267167727034,
+        "return_pct": 59.75529033450013,
         "period": "01/02~12/31"
       },
       {
         "year": 2023,
-        "return_pct": 120.28738729688477,
+        "return_pct": 120.28740068235089,
         "period": "01/03~12/29"
       },
       {
         "year": 2022,
-        "return_pct": -7.979850346385331,
+        "return_pct": -7.979843990749503,
         "period": "01/03~12/30"
       }
     ],
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "2345",
       "ticker": "2345.TW",
-      "asof": "2026-12-25",
+      "asof": "2026-12-28",
       "c_score": 1.1030189772510954,
       "benchmark_pe": 84.6683925370812,
       "source": [
@@ -707,14 +707,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 260.0,
+          "avg_price": 260.5,
           "eps": 2.74,
           "revenue_q": null,
-          "pe_ratio": 94.8905109489051,
+          "pe_ratio": 95.07299270072993,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 1.1207312210084424,
+          "deviation": 1.1228864733565354,
           "theo_price": 231.99139555160252
         }
       ],
@@ -728,27 +728,6 @@
       "stock_name": "智邦"
     },
     "kline_data": [
-      {
-        "date": "2026-07-03",
-        "symbol": "2345.TW",
-        "open": 2750.0,
-        "high": 2800.0,
-        "low": 2675.0,
-        "close": 2735.0,
-        "volume": 2924605.0,
-        "adjclose": 2713.603759765625,
-        "dividends": 0.0,
-        "MA5": 2596.0,
-        "MA20": 2469.25,
-        "MA60": 2371.4166666666665,
-        "bb_mid": 2469.25,
-        "bb_up": 2722.41545972941,
-        "bb_dn": 2216.08454027059,
-        "DIF": 59.79928965061754,
-        "DEA": 30.62763175506424,
-        "HIST": 58.3433157911066,
-        "volume_lot": 2924.605
-      },
       {
         "date": "2026-07-06",
         "symbol": "2345.TW",
@@ -3247,6 +3226,27 @@
         "DEA": 24.89253629437093,
         "HIST": -6.140186103334955,
         "volume_lot": 4472.139
+      },
+      {
+        "date": "2026-12-28",
+        "symbol": "2345.TW",
+        "open": 1590.0,
+        "high": 1675.0,
+        "low": 1510.0,
+        "close": null,
+        "volume": 4264251.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": 21.822443242703457,
+        "DEA": 24.278517684037443,
+        "HIST": -4.912148882667971,
+        "volume_lot": 4264.251
       }
     ]
   }

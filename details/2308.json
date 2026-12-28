@@ -1,11 +1,11 @@
 {
   "id": "2308",
   "name": "台達電",
-  "lastUpdated": "2026-12-27 22:08:36",
+  "lastUpdated": "2026-12-29 01:25:47",
   "basicInfo": {
-    "price": "1035.00",
-    "change": "45.00",
-    "changePercent": "4.55%"
+    "price": "1045.00",
+    "change": "10.00",
+    "changePercent": "0.97%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-28",
+        "foreign_lots": -898.788,
+        "it_lots": -95.024,
+        "dealer_lots": 20.538,
+        "sum_lots": -973.274,
+        "pct_float": -0.003746901928449085
+      },
+      {
         "date": "2026-12-24",
         "foreign_lots": 861.871,
         "it_lots": -107.398,
@@ -389,14 +397,6 @@
         "dealer_lots": -22.379000000000005,
         "sum_lots": 818.6360000000001,
         "pct_float": 0.00315157787745059
-      },
-      {
-        "date": "2026-12-04",
-        "foreign_lots": -2435.583,
-        "it_lots": 1247.318,
-        "dealer_lots": -282.54200000000003,
-        "sum_lots": -1470.8070000000002,
-        "pct_float": -0.005662300220365913
       }
     ],
     "returns_table": [
@@ -412,17 +412,17 @@
       },
       {
         "year": 2024,
-        "return_pct": 41.45493519609425,
+        "return_pct": 41.454920683807,
         "period": "01/02~12/31"
       },
       {
         "year": 2023,
-        "return_pct": 12.988486577225444,
+        "return_pct": 12.988499528436193,
         "period": "01/03~12/29"
       },
       {
         "year": 2022,
-        "return_pct": 4.019918756131635,
+        "return_pct": 4.019954878506082,
         "period": "01/03~12/30"
       }
     ],
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "2308",
       "ticker": "2308.TW",
-      "asof": "2026-12-25",
+      "asof": "2026-12-28",
       "c_score": 1.1747180287032088,
       "benchmark_pe": 100.8852423620857,
       "source": [
@@ -707,14 +707,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 275.3,
+          "avg_price": 276.8333333333333,
           "eps": 2.41,
           "revenue_q": null,
-          "pe_ratio": 114.23236514522821,
+          "pe_ratio": 114.86860304287688,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 1.1323000517284634,
+          "deviation": 1.1386066024464085,
           "theo_price": 243.13343409262657
         }
       ],
@@ -728,27 +728,6 @@
       "stock_name": "台達電"
     },
     "kline_data": [
-      {
-        "date": "2026-07-03",
-        "symbol": "2308.TW",
-        "open": 1920.0,
-        "high": 2075.0,
-        "low": 1885.0,
-        "close": 2075.0,
-        "volume": 14301078.0,
-        "adjclose": 2075.0,
-        "dividends": 0.0,
-        "MA5": 1978.0,
-        "MA20": 2110.0,
-        "MA60": 2109.0,
-        "bb_mid": 2110.0,
-        "bb_up": 2401.255901227777,
-        "bb_dn": 1818.744098772223,
-        "DIF": -59.88017907482868,
-        "DEA": -44.71450774732785,
-        "HIST": -30.33134265500165,
-        "volume_lot": 14301.078
-      },
       {
         "date": "2026-07-06",
         "symbol": "2308.TW",
@@ -3247,6 +3226,27 @@
         "DEA": -64.19861755235975,
         "HIST": 27.648772511009525,
         "volume_lot": 9096.609
+      },
+      {
+        "date": "2026-12-28",
+        "symbol": "2308.TW",
+        "open": 1020.0,
+        "high": 1060.0,
+        "low": 1005.0,
+        "close": null,
+        "volume": 9209582.0,
+        "adjclose": null,
+        "dividends": 0.0,
+        "MA5": null,
+        "MA20": null,
+        "MA60": null,
+        "bb_mid": null,
+        "bb_up": null,
+        "bb_dn": null,
+        "DIF": -50.37423129685499,
+        "DEA": -61.4337403012588,
+        "HIST": 22.11901800880763,
+        "volume_lot": 9209.582
       }
     ]
   }
