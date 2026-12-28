@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-28T19:47:54.298809+00:00
+> 更新時間：2026-12-28T23:04:04.406668+00:00
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
 - **題材**: `半導體先進製程` | **重要性**: `88`
@@ -127,15 +127,6 @@
 
 ---
 
-### 🚀 Samsung plans massive HBM4E memory production expansion for 2027
-- **題材**: `HBM記憶體` | **重要性**: `65`
-- **來源**: SamMobile (2026-12-21T20:06:29Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: As AI adoption continues to grow, demand for the hardware that powers it, particularly memory chips, has skyrocketed. With demand outpacing supply, memory prices have surged, allowing major manufacturers such as Samsung to enjoy substantial profits. Now, the …
-- [原文連結](https://www.sammobile.com/news/samsung-plans-massive-hbm4e-memory-production-expansion-2027/)
-
----
-
 ### ⚖️ US HBM investment boom creates opportunities and dilemmas for South Korea
 - **題材**: `HBM記憶體` | **重要性**: `63`
 - **來源**: Digitimes (2026-12-23T06:35:29Z)
@@ -178,6 +169,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export controls and import restrictions could complicate Intel's plans.
 - [原文連結](https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators)
+
+---
+
+### ⚖️ Samsung reveals extra $133 billion spending on Texas fab site — Taylor facility will now have five fabs, but three have no start date
+- **題材**: `半導體先進製程` | **重要性**: `60`
+- **來源**: TechRadar (2026-12-27T13:00:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: $96 billion in new money, three more fabs, zero dates: here's what Samsung's Taylor expansion does and doesn't tell us.
+- [原文連結](https://www.techradar.com/pro/samsung-reveals-extra-usd133-billion-spending-on-texas-fab-site-taylor-facility-will-now-have-five-fabs-but-three-have-no-start-date)
 
 ---
 
