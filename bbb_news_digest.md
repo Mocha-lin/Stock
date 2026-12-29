@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-29T16:58:04.160797+00:00
+> 更新時間：2026-12-29T20:31:02.621334+00:00
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
 - **題材**: `半導體先進製程` | **重要性**: `88`
@@ -154,6 +154,15 @@
 
 ---
 
+### ⚖️ Why Goldman isn’t sweating one of the stock market’s biggest hurdles heading into 2027
+- **題材**: `總體風險` | **重要性**: `60`
+- **來源**: Business Insider (2026-12-28T17:53:28Z)
+- **AI 判讀**: 屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Goldman Sachs expects only one Federal Reserve rate hike in 2027, while markets are pricing in two.
+- [原文連結](https://www.businessinsider.com/fed-rate-hikes-stock-market-biggest-hurdles-2027-inflation-warsh-2026-12)
+
+---
+
 ### 🚀 Trump calls Federal Reserve the U.S.'s 'biggest and most dangerous enemy'
 - **題材**: `總體風險` | **重要性**: `60`
 - **來源**: Yahoo Entertainment (2026-12-28T16:26:24Z)
@@ -169,15 +178,6 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Earlier this month, we learned that Samsung had completed development of HBM4E memory and planned to begin mass production in the first half of 2027. With no other company having announced plans to kick off mass production of the next-generation memory, Samsu…
 - [原文連結](https://www.sammobile.com/news/samsung-misses-out-on-becoming-first-hbm4e-mass-producer/)
-
----
-
-### ⚖️ Samsung reveals extra $133 billion spending on Texas fab site — Taylor facility will now have five fabs, but three have no start date
-- **題材**: `半導體先進製程` | **重要性**: `60`
-- **來源**: TechRadar (2026-12-27T13:00:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: $96 billion in new money, three more fabs, zero dates: here's what Samsung's Taylor expansion does and doesn't tell us.
-- [原文連結](https://www.techradar.com/pro/samsung-reveals-extra-usd133-billion-spending-on-texas-fab-site-taylor-facility-will-now-have-five-fabs-but-three-have-no-start-date)
 
 ---
 

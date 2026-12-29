@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-29T16:58:04.160797+00:00",
+  "generated_at": "2026-12-29T20:31:02.621334+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 72,
@@ -637,6 +637,44 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "1f203c341aff02e6",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Why Goldman isn’t sweating one of the stock market’s biggest hurdles heading into 2027",
+      "summary": "Goldman Sachs expects only one Federal Reserve rate hike in 2027, while markets are pricing in two.",
+      "original_title": "Why Goldman isn’t sweating one of the stock market’s biggest hurdles heading into 2027",
+      "url": "https://www.businessinsider.com/fed-rate-hikes-stock-market-biggest-hurdles-2027-inflation-warsh-2026-12",
+      "source": "Business Insider",
+      "domain": "businessinsider.com",
+      "published_at": "2026-12-28T17:53:28Z",
+      "importance": 60,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "fcd967a80572b891",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -932,44 +970,6 @@
       "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "0661587f281aa542",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Sorry, Americans. Canadians just got a shipment of Chinese-made EVs",
-      "summary": "Canada just got a boatload of Chinese EVs. Now, Canucks will be able to cross-shop homegrown Chinese brands in 2027.",
-      "original_title": "Sorry, Americans. Canadians just got a shipment of Chinese-made EVs",
-      "url": "https://www.businessinsider.com/china-ev-geely-shipmen-canada-2026-12",
-      "source": "Business Insider",
-      "domain": "businessinsider.com",
-      "published_at": "2026-12-22T19:34:20Z",
-      "importance": 60,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "3ab8ee906d0ec939",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1079,6 +1079,44 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "3df34b40ad1e96f3",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "台股盤中漲逾800點　PCB與CPO股走強",
+      "summary": "（中央社記者何秀玲台北29日電）台股今天開高震盪走高，盤中最高來到38724.18點，上漲853.84點。權王台積電上漲20元，聯發科漲逾5%、台達電漲近5%，印刷電路板（PCB）及共同封裝光學（CPO）概念股走強，櫃買指數上漲逾3%。",
+      "original_title": "台股盤中漲逾800點　PCB與CPO股走強",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_04458a1e-7a75-4e72-b9f8-e0da9a134749",
+      "source": "Yahoo Entertainment",
+      "domain": "consent.yahoo.com",
+      "published_at": "2026-12-28T19:02:17Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "f92937c5622d3b4b",
@@ -1572,57 +1610,19 @@
       "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "96638049f886f58d",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "2024 Porsche 911 Carrera Coupe",
-      "summary": "This 2024 Porsche 911 Carrera is a Jet Black Metallic-over-Black coupe that was ordered with nearly $30k in options. The specification is highlighted by the Premium and Sport Chrono packages as well as a front-axle lift system, lightweight noise-insulated gla…",
-      "original_title": "2024 Porsche 911 Carrera Coupe",
-      "url": "https://bringatrailer.com/listing/2024-porsche-911-carrera-coupe-7/",
-      "source": "Bringatrailer.com",
-      "domain": "bringatrailer.com",
-      "published_at": "2026-12-23T00:27:10Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "04406e52318013c8",
+      "id": "0661587f281aa542",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "總體風險",
-      "title": "Costco Received $489 Million in Tariff Refunds and Already Has a Plan for Most of the Money",
-      "summary": "Costco said it had received $489 million in tariff refunds and plans to return most of it to members through lower prices. The company made the disclosure on its Dec. 10, 2026, earnings call. Shopp…",
-      "original_title": "Costco Received $489 Million in Tariff Refunds and Already Has a Plan for Most of the Money",
-      "url": "https://thoughtcatalog.com/sari-moon/2026/12/costco-received-489-million-in-tariff-refunds-and-already-has-a-plan-for-most-of-the-money/",
-      "source": "Thoughtcatalog.com",
-      "domain": "thoughtcatalog.com",
-      "published_at": "2026-12-22T01:15:11Z",
+      "title": "Sorry, Americans. Canadians just got a shipment of Chinese-made EVs",
+      "summary": "Canada just got a boatload of Chinese EVs. Now, Canucks will be able to cross-shop homegrown Chinese brands in 2027.",
+      "original_title": "Sorry, Americans. Canadians just got a shipment of Chinese-made EVs",
+      "url": "https://www.businessinsider.com/china-ev-geely-shipmen-canada-2026-12",
+      "source": "Business Insider",
+      "domain": "businessinsider.com",
+      "published_at": "2026-12-22T19:34:20Z",
       "importance": 55,
-      "impact": "negative",
+      "impact": "positive",
       "timeframe": "short_term",
       "tags": [
         "總體",
@@ -1645,7 +1645,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "9a64be76fd7673fe",
