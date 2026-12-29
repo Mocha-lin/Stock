@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-28T23:04:04.406668+00:00
+> 更新時間：2026-12-29T04:34:20.358952+00:00
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
 - **題材**: `半導體先進製程` | **重要性**: `88`
@@ -16,6 +16,33 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Taiwan-based linear motion component maker TBI Motion Technology is targeting 10% revenue growth in 2027, with orders for some products visible through the third quarter of that year and humanoid robots emerging as a new line of business.
 - [原文連結](https://www.digitimes.com/news/a20261224PD208/2027-revenue-component-growth-2026.html)
+
+---
+
+### ⚖️ Weekly news roundup: AI demand fills Taiwan's foundries as Samsung plans 1.4nm challenge to TSMC
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-28T00:16:54Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: AI infrastructure demand dominated the semiconductor industry this week, strengthening TSMC's foundry leadership, pushing Taiwan utilization above 90%, and driving expansion in advanced nodes, packaging, wafers and silicon photonics. Samsung pursued responses…
+- [原文連結](https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html)
+
+---
+
+### ⚖️ China's new silicon photonics foundry gives itself six months to match global leaders
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-28T03:21:58Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Xingyue Photonics has opened what is described as China's first dedicated 8-inch, 90nm silicon photonics production line, giving the country's optical chip designers a domestic route from prototype to volume manufacturing. The Suzhou foundry unveiled its firs…
+- [原文連結](https://www.digitimes.com/news/a20261228VL207/photonics-silicon-90nm-materials-manufacturing.html)
+
+---
+
+### ⚖️ SK Hynix starts HBM4E production early as Samsung gains ground
+- **題材**: `HBM記憶體` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-28T02:50:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: SK Hynix said on December 27 that it had begun mass production of HBM4E, its next-generation high-bandwidth memory (HBM), ahead of schedule, prioritizing eight-layer chips as artificial intelligence (AI) accelerator developers seek to secure more HBM amid tig…
+- [原文連結](https://www.digitimes.com/news/a20261228VL208/sk-hynix-production-samsung-hbm-micron.html)
 
 ---
 
@@ -37,6 +64,15 @@
 
 ---
 
+### ⚖️ Formosa Chemicals & Fiber targets non-China SiC supply chain, 12-inch wafers for advanced packaging
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-23T23:57:12Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: As advanced packaging, electric vehicles (EVs), and AI data centers drive demand for power semiconductors and thermal materials, Formosa Plastics Group subsidiary Formosa Chemicals & Fibre (FCFC) has demonstrated its silicon carbide (SiC) wafer technology. Th…
+- [原文連結](https://www.digitimes.com/news/a20261223PD229/sic-packaging-supply-chain-12-inch-demand.html)
+
+---
+
 ### ⚖️ Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging
 - **題材**: `半導體先進製程` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-23T04:55:22Z)
@@ -55,12 +91,12 @@
 
 ---
 
-### ⚖️ Semifive takes cues from Alchip in Samsung-led ASIC push
-- **題材**: `光通訊與矽光子` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-21T23:24:17Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: South Korean application-specific integrated circuit (ASIC) design services provider Semifive is seeking to replicate Alchip Technologies' success in integrating Taiwan's semiconductor supply chain, combining Samsung Electronics' foundry services with its own…
-- [原文連結](https://www.digitimes.com/news/a20261221PD215/asic-alchip-design-chips-revenue.html)
+### 🚀 Ledlink Optics strengthens automotive lens business and steps up AI cooling push
+- **題材**: `AI伺服器` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-22T10:06:35Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Optical lens maker Ledlink Optics said it will refine its product mix and expand into higher-value markets. It sees two core growth drivers: optical lenses for automotive and professional smart lighting, and AI server cooling and precision plastic components.…
+- [原文連結](https://www.digitimes.com/news/a20261222PD228/ledlink-optics-automotive-lens-maker-cooling-business.html)
 
 ---
 
@@ -70,42 +106,6 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: SK Hynix is reportedly stepping up efforts to qualify South Korean suppliers of probe cards used in high-bandwidth memory (HBM) production, as rising demand for AI chips stretches component supplies and threatens to slow the company's expansion.
 - [原文連結](https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html)
-
----
-
-### ⚖️ Samsung eyes US$15 billion HBM4E expansion
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-22T03:05:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics is reportedly preparing to invest more than KRW20 trillion (approx. US$15 billion) in DRAM production lines for HBM4E, its next-generation high-bandwidth memory (HBM), seeking to lower manufacturing costs and strengthen its price competiti…
-- [原文連結](https://www.digitimes.com/news/a20261222VL212/samsung-dram-expansion-production-capacity.html)
-
----
-
-### 🚀 AOET targets one million V-grooves monthly by end-2027, optical communications demand outpaces core business
-- **題材**: `光通訊與矽光子` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-21T08:20:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Optical lens manufacturer Ability Opto-Electronics Technology (AOET) held an investor conference on December 18, where chairman Vactor Kao identified V-groove components for the co-packaged optics (CPO) supply chain as the company's largest growth driver in 2…
-- [原文連結](https://www.digitimes.com/news/a20261221PD223/ability-opto-electronics-technology-demand-communications-business-cpo.html)
-
----
-
-### 🚀 Interview: AUO's Darwin Precisions eyes CPO and advanced packaging, expects first products in 2027
-- **題材**: `光通訊與矽光子` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-21T00:46:47Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Darwin Precisions, a display component maker in the AUO Group, sees its ultra-precision processing technology as a way into the semiconductor market. The company is targeting advanced packaging and co-packaged optics (CPO) and expects to launch products in 20…
-- [原文連結](https://www.digitimes.com/news/a20261221PD210/darwin-precisions-auo-component-cpo-packaging.html)
-
----
-
-### ⚖️ Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges
-- **題材**: `半導體先進製程` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-21T00:04:47Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: This week’s coverage focused on intensifying competition and constraints across the AI semiconductor supply chain. Intel is expanding design services, reallocating Intel 3 capacity and developing packaging and custom-silicon businesses, while China’s AI chip …
-- [原文連結](https://www.digitimes.com/news/a20261221VL200/2026-intel-competition-design-packaging.html)
 
 ---
 
@@ -145,21 +145,12 @@
 
 ---
 
-### ⚖️ Samsung unveils optical engine to challenge TSMC
-- **題材**: `光通訊與矽光子` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-22T04:06:24Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics has unveiled an internally developed optical engine for co-packaged optics (CPO), advancing its efforts to compete with Taiwan Semiconductor Manufacturing Company (TSMC) in silicon photonics as demand for faster, more energy-efficient data…
-- [原文連結](https://www.digitimes.com/news/a20261222VL217/samsung-tsmc-photonics-data-silicon.html)
-
----
-
-### ⚖️ Amkor opens Songdo test facility to pair with Gwangju advanced packaging for AI chips
-- **題材**: `半導體先進製程` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-21T07:55:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Amkor Technology has opened a new semiconductor test facility at its K5 campus in Songdo, Incheon, in a step toward linking testing in Songdo with advanced packaging in Gwangju to form an end-to-end back-end production chain for AI chips in South Korea.
-- [原文連結](https://www.digitimes.com/news/a20261221VL212/amkor-packaging-chips-testing-production.html)
+### ⚖️ Samsung eyes US$15 billion HBM4E expansion
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-22T03:05:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics is reportedly preparing to invest more than KRW20 trillion (approx. US$15 billion) in DRAM production lines for HBM4E, its next-generation high-bandwidth memory (HBM), seeking to lower manufacturing costs and strengthen its price competiti…
+- [原文連結](https://www.digitimes.com/news/a20261222VL212/samsung-dram-expansion-production-capacity.html)
 
 ---
 
@@ -178,6 +169,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: $96 billion in new money, three more fabs, zero dates: here's what Samsung's Taylor expansion does and doesn't tell us.
 - [原文連結](https://www.techradar.com/pro/samsung-reveals-extra-usd133-billion-spending-on-texas-fab-site-taylor-facility-will-now-have-five-fabs-but-three-have-no-start-date)
+
+---
+
+### 🚀 Advwin FC-361 3L Electric Composter $144.95 Delivered @ Advwin via Kmart
+- **題材**: `光通訊與矽光子` | **重要性**: `60`
+- **來源**: Ozbargain.com.au (2026-12-27T09:57:51Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: The Advwin FC-361 is an electric food waste processor, available at Kmart (online only) for $144.95; it was $289.90. It cuts, dries and grinds food scraps, and has a detachable grinder, replaceable …
+- [原文連結](https://www.ozbargain.com.au/node/990786)
 
 ---
 
