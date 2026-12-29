@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-29T04:34:20.358952+00:00
+> 更新時間：2026-12-29T07:49:12.941801+00:00
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
 - **題材**: `半導體先進製程` | **重要性**: `88`
@@ -46,15 +46,6 @@
 
 ---
 
-### ⚖️ 2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up
-- **題材**: `HBM記憶體` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-26T05:15:26Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as HBM4 shipments accelerated, with all three major memory manufacturers, including US rival Micron Technology, sampling next-generation HBM4E by December.
-- [原文連結](https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html)
-
----
-
 ### ⚖️ Taiwan foundry utilization tops 90%, TSMC and UMC raise prices
 - **題材**: `半導體先進製程` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-24T08:00:47Z)
@@ -97,6 +88,15 @@
 - **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Optical lens maker Ledlink Optics said it will refine its product mix and expand into higher-value markets. It sees two core growth drivers: optical lenses for automotive and professional smart lighting, and AI server cooling and precision plastic components.…
 - [原文連結](https://www.digitimes.com/news/a20261222PD228/ledlink-optics-automotive-lens-maker-cooling-business.html)
+
+---
+
+### ⚖️ 2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-26T05:15:26Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as HBM4 shipments accelerated, with all three major memory manufacturers, including US rival Micron Technology, sampling next-generation HBM4E by December.
+- [原文連結](https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html)
 
 ---
 
