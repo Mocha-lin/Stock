@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-29T07:49:12.941801+00:00
+> 更新時間：2026-12-29T16:58:04.160797+00:00
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
 - **題材**: `半導體先進製程` | **重要性**: `88`
@@ -82,15 +82,6 @@
 
 ---
 
-### 🚀 Ledlink Optics strengthens automotive lens business and steps up AI cooling push
-- **題材**: `AI伺服器` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-22T10:06:35Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Optical lens maker Ledlink Optics said it will refine its product mix and expand into higher-value markets. It sees two core growth drivers: optical lenses for automotive and professional smart lighting, and AI server cooling and precision plastic components.…
-- [原文連結](https://www.digitimes.com/news/a20261222PD228/ledlink-optics-automotive-lens-maker-cooling-business.html)
-
----
-
 ### ⚖️ 2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up
 - **題材**: `HBM記憶體` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-26T05:15:26Z)
@@ -109,21 +100,21 @@
 
 ---
 
+### ⚖️ Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate
+- **題材**: `AI伺服器` | **重要性**: `67`
+- **來源**: Tom's Hardware UK (2026-12-28T13:50:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.
+- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell)
+
+---
+
 ### ⚖️ Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023
 - **題材**: `AI伺服器` | **重要性**: `65`
 - **來源**: Epoch.ai (2026-12-27T13:29:24Z)
 - **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.
 - [原文連結](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
-
----
-
-### 🚀 SK Hynix starts HBM4E chip production as Samsung rivalry intensifies
-- **題材**: `HBM記憶體` | **重要性**: `65`
-- **來源**: CNA (2026-12-27T00:12:14Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: SEOUL, Dec 27 : South Korea's SK Hynix said on Sunday it had started mass production of its next-generation 8-layer HBM4E chips, as the Nvidia supplier seeks to fend off growing competition from rival Samsung Electronics in supplying critical components for A…
-- [原文連結](https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946)
 
 ---
 
@@ -136,15 +127,6 @@
 
 ---
 
-### ⚖️ Samsung taps Cubixel for HBM inspection tools
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-22T14:55:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics has taken delivery of a holographic inspection system, jointly developed with South Korean equipment maker Cubixel, for use on a mass-production line, as increasingly complex high-bandwidth memory (HBM) packages drive demand for advanced i…
-- [原文連結](https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html)
-
----
-
 ### ⚖️ Samsung eyes US$15 billion HBM4E expansion
 - **題材**: `HBM記憶體` | **重要性**: `63`
 - **來源**: Digitimes (2026-12-22T03:05:00Z)
@@ -154,12 +136,39 @@
 
 ---
 
-### ⚖️ Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants
-- **題材**: `半導體先進製程` | **重要性**: `62`
-- **來源**: Tom's Hardware UK (2026-12-22T14:42:21Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export controls and import restrictions could complicate Intel's plans.
-- [原文連結](https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators)
+### ⚖️ Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements
+- **題材**: `AI伺服器` | **重要性**: `62`
+- **來源**: Tom's Hardware UK (2026-12-28T13:28:14Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.
+- [原文連結](https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds)
+
+---
+
+### ⚖️ Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease — January 5 ROG event now promises 'innovative' GPU and power solutions
+- **題材**: `AI伺服器` | **重要性**: `62`
+- **來源**: Tom's Hardware UK (2026-12-28T11:30:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Asus removes mention of 'next-generation graphics cards' from CES 2027 press release, suggesting that there will be nothing truly new at the trade show when it comes to graphics cards.
+- [原文連結](https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions)
+
+---
+
+### 🚀 Trump calls Federal Reserve the U.S.'s 'biggest and most dangerous enemy'
+- **題材**: `總體風險` | **重要性**: `60`
+- **來源**: Yahoo Entertainment (2026-12-28T16:26:24Z)
+- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: President Trump renewed his criticism of the Federal Reserve over high US borrowing costs, calling the central bank the US’s "biggest and most dangerous enemy." "Interest Expense is our Number One cost, higher than the Military, or anything else!" Trump poste…
+- [原文連結](https://finance.yahoo.com/economy/policy/article/trump-calls-federal-reserve-the-uss-biggest-most-dangerous-enemy-162624565.html)
+
+---
+
+### ⚖️ Samsung misses out on becoming first HBM4E mass producer
+- **題材**: `HBM記憶體` | **重要性**: `60`
+- **來源**: SamMobile (2026-12-28T10:15:06Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Earlier this month, we learned that Samsung had completed development of HBM4E memory and planned to begin mass production in the first half of 2027. With no other company having announced plans to kick off mass production of the next-generation memory, Samsu…
+- [原文連結](https://www.sammobile.com/news/samsung-misses-out-on-becoming-first-hbm4e-mass-producer/)
 
 ---
 
@@ -169,15 +178,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: $96 billion in new money, three more fabs, zero dates: here's what Samsung's Taylor expansion does and doesn't tell us.
 - [原文連結](https://www.techradar.com/pro/samsung-reveals-extra-usd133-billion-spending-on-texas-fab-site-taylor-facility-will-now-have-five-fabs-but-three-have-no-start-date)
-
----
-
-### 🚀 Advwin FC-361 3L Electric Composter $144.95 Delivered @ Advwin via Kmart
-- **題材**: `光通訊與矽光子` | **重要性**: `60`
-- **來源**: Ozbargain.com.au (2026-12-27T09:57:51Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: The Advwin FC-361 is an electric food waste processor, available at Kmart (online only) for $144.95; it was $289.90. It cuts, dries and grinds food scraps, and has a detachable grinder, replaceable …
-- [原文連結](https://www.ozbargain.com.au/node/990786)
 
 ---
 
