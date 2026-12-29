@@ -1,11 +1,11 @@
 {
   "id": "6732",
   "name": "昇佳電子",
-  "lastUpdated": "2026-12-29 01:25:47",
+  "lastUpdated": "2026-12-29 23:32:56",
   "basicInfo": {
-    "price": "117.50",
-    "change": "-1.50",
-    "changePercent": "-1.26%"
+    "price": "119.00",
+    "change": "1.50",
+    "changePercent": "1.28%"
   },
   "status": null,
   "themes": [],
@@ -279,6 +279,14 @@
     ],
     "chips_table": [
       {
+        "date": "2026-12-29",
+        "foreign_lots": 21.985,
+        "it_lots": 0.0,
+        "dealer_lots": 0.0,
+        "sum_lots": 21.985,
+        "pct_float": 0.004494751863528007
+      },
+      {
         "date": "2026-12-28",
         "foreign_lots": 13.04,
         "it_lots": 0.0,
@@ -389,21 +397,13 @@
         "dealer_lots": 0.003,
         "sum_lots": 15.711,
         "pct_float": 0.003212055789305823
-      },
-      {
-        "date": "2026-12-07",
-        "foreign_lots": 4.08,
-        "it_lots": 0.0,
-        "dealer_lots": -0.082,
-        "sum_lots": 3.998,
-        "pct_float": 0.0008173762997673402
       }
     ],
     "returns_table": [
       {
         "year": 2026,
         "return_pct": -29.892955921233778,
-        "period": "01/02~12/24"
+        "period": "01/02~12/29"
       },
       {
         "year": 2025,
@@ -431,7 +431,7 @@
       "dataset": "structure_c_score",
       "stock_id": "6732",
       "ticker": "6732.TWO",
-      "asof": "2026-12-28",
+      "asof": "2026-12-29",
       "c_score": 1.1484163958823006,
       "benchmark_pe": 105.07571134956567,
       "source": [
@@ -707,14 +707,14 @@
         },
         {
           "period": "2021Q4",
-          "avg_price": 515.3333333333334,
+          "avg_price": 516.5,
           "eps": 6.65,
           "revenue_q": null,
-          "pe_ratio": 77.4937343358396,
+          "pe_ratio": 77.66917293233082,
           "rev_growth": null,
           "eps_growth": null,
           "rt_weight": 1.0,
-          "deviation": 0.7375037802792845,
+          "deviation": 0.7391734201440824,
           "theo_price": 698.7534804746117
         }
       ],
@@ -728,27 +728,6 @@
       "stock_name": "昇佳電子"
     },
     "kline_data": [
-      {
-        "date": "2026-07-06",
-        "symbol": "6732.TWO",
-        "open": 202.0,
-        "high": 209.0,
-        "low": 202.0,
-        "close": 209.0,
-        "volume": 2232708.0,
-        "adjclose": 209.0,
-        "dividends": 0.0,
-        "MA5": 181.2,
-        "MA20": 165.675,
-        "MA60": 164.18333333333334,
-        "bb_mid": 165.675,
-        "bb_up": 192.2781483099284,
-        "bb_dn": 139.0718516900716,
-        "DIF": 5.674280709181005,
-        "DEA": 1.506030144081953,
-        "HIST": 8.336501130198105,
-        "volume_lot": 2232.708
-      },
       {
         "date": "2026-07-07",
         "symbol": "6732.TWO",
@@ -3233,20 +3212,41 @@
         "open": 119.0,
         "high": 119.5,
         "low": 116.0,
-        "close": null,
-        "volume": 54518.0,
-        "adjclose": null,
+        "close": 117.5,
+        "volume": 53009.0,
+        "adjclose": 117.5,
         "dividends": 0.0,
-        "MA5": null,
-        "MA20": null,
-        "MA60": null,
-        "bb_mid": null,
-        "bb_up": null,
-        "bb_dn": null,
-        "DIF": -0.2495430119353727,
-        "DEA": -2.229505994731476,
-        "HIST": 3.9599259655922063,
-        "volume_lot": 54.518
+        "MA5": 120.7,
+        "MA20": 112.875,
+        "MA60": 127.05833333333334,
+        "bb_mid": 112.875,
+        "bb_up": 124.79504614085316,
+        "bb_dn": 100.95495385914684,
+        "DIF": -0.0676830094970171,
+        "DEA": -2.1931339942438046,
+        "HIST": 4.250901969493575,
+        "volume_lot": 53.009
+      },
+      {
+        "date": "2026-12-29",
+        "symbol": "6732.TWO",
+        "open": 119.0,
+        "high": 119.5,
+        "low": 117.5,
+        "close": 119.0,
+        "volume": 46809.0,
+        "adjclose": 119.0,
+        "dividends": 0.0,
+        "MA5": 120.3,
+        "MA20": 113.225,
+        "MA60": 126.50833333333334,
+        "bb_mid": 113.225,
+        "bb_up": 125.42940494248155,
+        "bb_dn": 101.02059505751843,
+        "DIF": 0.1952293344019438,
+        "DEA": -1.715461328514655,
+        "HIST": 3.8213813258331975,
+        "volume_lot": 46.809
       }
     ]
   }
