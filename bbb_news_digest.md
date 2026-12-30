@@ -1,10 +1,10 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-30T07:29:53.146660+00:00
+> 更新時間：2026-12-30T16:50:23.953182+00:00
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
-- **題材**: `半導體先進製程` | **重要性**: `88`
+- **題材**: `半導體先進製程` | **重要性**: `83`
 - **來源**: Digitimes (2026-12-27T16:05:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: TSMC is ending 2026 with a record share of contract chipmaking and more demand than it can meet. Samsung Electronics has turned a landmark Tesla order into a broader 2nm pipeline, while Intel has found its clearest foundry opening in advanced packaging.
 - [原文連結](https://www.digitimes.com/news/a20261223VL223/tsmc-2026-packaging-2nm-ai-chip.html)
 
@@ -163,21 +163,21 @@
 
 ---
 
-### ⚖️ Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023
-- **題材**: `AI伺服器` | **重要性**: `65`
-- **來源**: Epoch.ai (2026-12-27T13:29:24Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.
-- [原文連結](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
+### ⚠️ The 10 companies that defined 2026
+- **題材**: `HBM記憶體` | **重要性**: `65`
+- **來源**: Business Insider (2026-12-29T12:17:01Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Big Tech companies dominated headlines and public consciousness this year, whether it was because of Nvidia CEO Jensen Huang, or record IPOs.
+- [原文連結](https://www.businessinsider.com/companies-defined-this-year-2026-12)
 
 ---
 
-### ⚖️ Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements
-- **題材**: `AI伺服器` | **重要性**: `62`
-- **來源**: Tom's Hardware UK (2026-12-28T13:28:14Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.
-- [原文連結](https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds)
+### ⚖️ Samsung could become world’s biggest HBM company next year
+- **題材**: `HBM記憶體` | **重要性**: `65`
+- **來源**: SamMobile (2026-12-29T07:30:57Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics, the world’s largest memory chipmaker, is projected to take the crown as the biggest high-bandwidth memory (HBM) supplier in 2027. It could overtake the current market leader, SK Hynix, in both revenue and shipment volume. Samsung projecte…
+- [原文連結](https://www.sammobile.com/news/samsung-world-biggest-hbm-company-2027-market-share-revenue/)
 
 ---
 

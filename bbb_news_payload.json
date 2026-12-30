@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-30T07:29:53.146660+00:00",
+  "generated_at": "2026-12-30T16:50:23.953182+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 68,
@@ -17,7 +17,7 @@
       "source": "Digitimes",
       "domain": "digitimes.com",
       "published_at": "2026-12-27T16:05:00Z",
-      "importance": 88,
+      "importance": 83,
       "impact": "positive",
       "timeframe": "short_to_mid_term",
       "tags": [
@@ -41,7 +41,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「半導體先進製程」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。"
+      "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "6bdf12e81a7346da",
@@ -675,32 +675,29 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "28a9138dc6312078",
+      "id": "9e29a668e6784300",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.",
-      "original_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Epoch.ai",
-      "domain": "epoch.ai",
-      "published_at": "2026-12-27T13:29:24Z",
+      "theme": "HBM記憶體",
+      "title": "The 10 companies that defined 2026",
+      "summary": "Big Tech companies dominated headlines and public consciousness this year, whether it was because of Nvidia CEO Jensen Huang, or record IPOs.",
+      "original_title": "The 10 companies that defined 2026",
+      "url": "https://www.businessinsider.com/companies-defined-this-year-2026-12",
+      "source": "Business Insider",
+      "domain": "businessinsider.com",
+      "published_at": "2026-12-29T12:17:01Z",
       "importance": 65,
-      "impact": "neutral",
+      "impact": "negative",
       "timeframe": "short_term",
       "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
+        "HBM",
+        "記憶體"
       ],
       "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
       ],
       "related_models": [
         "003",
@@ -710,7 +707,42 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "31b71b8d37f7dae1",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "Samsung could become world’s biggest HBM company next year",
+      "summary": "Samsung Electronics, the world’s largest memory chipmaker, is projected to take the crown as the biggest high-bandwidth memory (HBM) supplier in 2027. It could overtake the current market leader, SK Hynix, in both revenue and shipment volume. Samsung projecte…",
+      "original_title": "Samsung could become world’s biggest HBM company next year",
+      "url": "https://www.sammobile.com/news/samsung-world-biggest-hbm-company-2027-market-share-revenue/",
+      "source": "SamMobile",
+      "domain": "sammobile.com",
+      "published_at": "2026-12-29T07:30:57Z",
+      "importance": 65,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "690541bf831f8ea9",
@@ -789,32 +821,32 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "0b8bf50f8291f8f4",
+      "id": "db93b84b3a8d1f73",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
-      "summary": "NEW DELHI, Dec 29 : Oil prices rose on Tuesday, as attacks on shipping in the Strait of Hormuz and renewed geopolitical tensions in the Gulf kept investors focused on supply risks.Brent crude futures were up $1.06, or 1.2 per cent, at $91.21 a barrel by 0459 …",
-      "original_title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
-      "url": "https://www.channelnewsasia.com/business/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concern-6740511",
-      "source": "CNA",
-      "domain": "channelnewsasia.com",
-      "published_at": "2026-12-29T01:44:44Z",
+      "theme": "半導體先進製程",
+      "title": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more",
+      "summary": "A variety of new reports and leaks today offer updates on what to expect from the iPhone 20 Pro, iPhone Air 2, and a potential iPhone 18e upgrade.\n\n\n\n more…",
+      "original_title": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more",
+      "url": "https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more/",
+      "source": "9to5Mac",
+      "domain": "9to5mac.com",
+      "published_at": "2026-12-29T15:52:03Z",
       "importance": 60,
-      "impact": "negative",
+      "impact": "positive",
       "timeframe": "short_term",
       "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
+        "半導體",
+        "CoWoS",
+        "先進製程"
       ],
       "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
       ],
       "related_models": [
         "003",
@@ -824,7 +856,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "1f203c341aff02e6",
@@ -903,29 +935,32 @@
       "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "5c8a061aed1e757a",
+      "id": "28a9138dc6312078",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "Samsung misses out on becoming first HBM4E mass producer",
-      "summary": "Earlier this month, we learned that Samsung had completed development of HBM4E memory and planned to begin mass production in the first half of 2027. With no other company having announced plans to kick off mass production of the next-generation memory, Samsu…",
-      "original_title": "Samsung misses out on becoming first HBM4E mass producer",
-      "url": "https://www.sammobile.com/news/samsung-misses-out-on-becoming-first-hbm4e-mass-producer/",
-      "source": "SamMobile",
-      "domain": "sammobile.com",
-      "published_at": "2026-12-28T10:15:06Z",
+      "theme": "AI伺服器",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.",
+      "original_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Epoch.ai",
+      "domain": "epoch.ai",
+      "published_at": "2026-12-27T13:29:24Z",
       "importance": 60,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "HBM",
-        "記憶體"
+        "AI",
+        "伺服器",
+        "資料中心"
       ],
       "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
       ],
       "related_models": [
         "003",
@@ -935,83 +970,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "4c937753b93748ea",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Samsung reveals extra $133 billion spending on Texas fab site — Taylor facility will now have five fabs, but three have no start date",
-      "summary": "$96 billion in new money, three more fabs, zero dates: here's what Samsung's Taylor expansion does and doesn't tell us.",
-      "original_title": "Samsung reveals extra $133 billion spending on Texas fab site — Taylor facility will now have five fabs, but three have no start date",
-      "url": "https://www.techradar.com/pro/samsung-reveals-extra-usd133-billion-spending-on-texas-fab-site-taylor-facility-will-now-have-five-fabs-but-three-have-no-start-date",
-      "source": "TechRadar",
-      "domain": "techradar.com",
-      "published_at": "2026-12-27T13:00:00Z",
-      "importance": 60,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "d3429cb6ab0c13ed",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Advwin FC-361 3L Electric Composter $144.95 Delivered @ Advwin via Kmart",
-      "summary": "The Advwin FC-361 is an electric food waste processor, available at Kmart (online only) for $144.95; it was $289.90. It cuts, dries and grinds food scraps, and has a detachable grinder, replaceable …",
-      "original_title": "Advwin FC-361 3L Electric Composter $144.95 Delivered @ Advwin via Kmart",
-      "url": "https://www.ozbargain.com.au/node/990786",
-      "source": "Ozbargain.com.au",
-      "domain": "ozbargain.com.au",
-      "published_at": "2026-12-27T09:57:51Z",
-      "importance": 60,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "fbba586b87fbf5a2",
@@ -1087,44 +1046,6 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "3a8d4dac4a05bd1d",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Exynos 2700 Official: 19% Faster CPU And New Thermal Design",
-      "summary": "Samsung has officially unveiled the Exynos 2700, its newest flagship mobile processor built on a second-generation 2nm process. Currently in mass production, the chipset succeeds last year’s Exynos 2600 and brings notable upgrades across processing, graphics,…",
-      "original_title": "Exynos 2700 Official: 19% Faster CPU And New Thermal Design",
-      "url": "https://www.ubergizmo.com/2026/12/exynos-2700-official/",
-      "source": "Ubergizmo",
-      "domain": "ubergizmo.com",
-      "published_at": "2026-12-23T16:00:53Z",
-      "importance": 60,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "4dec48b357c7da21",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1193,6 +1114,158 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "f587188f496c5a58",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Honor's next foldable is tipped to have an even larger battery, and it puts the iPhone Duo to shame",
+      "summary": "Honor's first wide foldable is the same size as the iPhone Duo, but with a bigger battery.",
+      "original_title": "Honor's next foldable is tipped to have an even larger battery, and it puts the iPhone Duo to shame",
+      "url": "https://www.androidcentral.com/phones/honor-phones/honors-next-foldable-is-tipped-to-have-an-even-larger-battery-and-it-puts-the-iphone-duo-to-shame",
+      "source": "Android Central",
+      "domain": "androidcentral.com",
+      "published_at": "2026-12-29T12:16:13Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "5fe2763d45d8f919",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "A telescope that films the sky just kick-started a new era of astronomy",
+      "summary": "The Vera C. Rubin Observatory began a 10-year science survey this year that will shape our view of the cosmos",
+      "original_title": "A telescope that films the sky just kick-started a new era of astronomy",
+      "url": "https://www.scientificamerican.com/article/a-telescope-that-films-the-sky-just-kick-started-a-new-era-of-astronomy/",
+      "source": "Scientific American",
+      "domain": "scientificamerican.com",
+      "published_at": "2026-12-29T11:00:00Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "f3b75e00845c7b64",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Will inflation come down in 2027? Americans and Wall Street don't agree.",
+      "summary": "Wall Street and Main Street are looking at the same economy and seeing two very different 2027s. Consumers expect prices to keep rising and jobs to get harder to find. The bond market expects inflation to cool off quickly.The New York Fed's latest consumer su…",
+      "original_title": "Will inflation come down in 2027? Americans and Wall Street don't agree.",
+      "url": "https://finance.yahoo.com/economy/article/will-inflation-come-down-in-2027-why-americans-and-wall-street-dont-agree-chart-of-the-day-110000428.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-29T11:00:00Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "caaea61a039a8de2",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Social Security, Medicare and taxes: What changes for retirees in 2027",
+      "summary": "The new year will ring in a host of changes to retirees' finances, including a healthy increase in monthly Social Security benefits. But other costs are going up, especially in healthcare, where retirees spend so much of their money.Here's a roundup of what t…",
+      "original_title": "Social Security, Medicare and taxes: What changes for retirees in 2027",
+      "url": "https://finance.yahoo.com/economy/article/whats-changing-for-retirees-in-medicare-social-security-and-more-in-2027-110000546.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-29T11:00:00Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "d1bfa3c36f3092fc",
@@ -1347,44 +1420,6 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "7cf8e9be7679a037",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Dollar demand, costlier oil pull rupee down by 56 paise to 93.49",
-      "summary": "The rupee dropped 56 paise to 93.49, its steepest daily fall since July, as month-end dollar demand, rising tensions and higher oil prices lifted the US currency. Trump said US forces struck military installations and destroyed weapons in Havana, while the do…",
-      "original_title": "Dollar demand, costlier oil pull rupee down by 56 paise to 93.49",
-      "url": "https://m.economictimes.com/markets/forex/dollar-demand-costlier-oil-pull-rupee-down-by-56-paise-to-93-49/articleshow/137124729.cms",
-      "source": "Economictimes.com",
-      "domain": "m.economictimes.com",
-      "published_at": "2026-12-29T00:48:30Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "da07bae62f37b01c",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1499,19 +1534,57 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "73eb58af15c289e3",
+      "id": "4c937753b93748ea",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Samsung reveals extra $133 billion spending on Texas fab site — Taylor facility will now have five fabs, but three have no start date",
+      "summary": "$96 billion in new money, three more fabs, zero dates: here's what Samsung's Taylor expansion does and doesn't tell us.",
+      "original_title": "Samsung reveals extra $133 billion spending on Texas fab site — Taylor facility will now have five fabs, but three have no start date",
+      "url": "https://www.techradar.com/pro/samsung-reveals-extra-usd133-billion-spending-on-texas-fab-site-taylor-facility-will-now-have-five-fabs-but-three-have-no-start-date",
+      "source": "TechRadar",
+      "domain": "techradar.com",
+      "published_at": "2026-12-27T13:00:00Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "d3429cb6ab0c13ed",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "光通訊與矽光子",
-      "title": "光模組升1.6T　石英元件5強受矚目",
-      "summary": "AI資料中心規模持續擴大，光模組由800G升級至1.6T，帶動高頻石英元件進入放量期。法人看好晶技等台廠因高階產能緊俏及產品組合優化，2027年營運挑戰歷史新高，AI與車用營收佔比將突破五成，推升獲利結構。",
-      "original_title": "光模組升1.6T　石英元件5強受矚目",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_9e3ab58b-1599-4470-82ed-5f584151784e",
-      "source": "Yahoo Entertainment",
-      "domain": "consent.yahoo.com",
-      "published_at": "2026-12-27T09:35:00Z",
+      "title": "Advwin FC-361 3L Electric Composter $144.95 Delivered @ Advwin via Kmart",
+      "summary": "The Advwin FC-361 is an electric food waste processor, available at Kmart (online only) for $144.95; it was $289.90. It cuts, dries and grinds food scraps, and has a detachable grinder, replaceable …",
+      "original_title": "Advwin FC-361 3L Electric Composter $144.95 Delivered @ Advwin via Kmart",
+      "url": "https://www.ozbargain.com.au/node/990786",
+      "source": "Ozbargain.com.au",
+      "domain": "ozbargain.com.au",
+      "published_at": "2026-12-27T09:57:51Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "positive",
       "timeframe": "short_term",
       "tags": [
         "光通訊",
@@ -1534,42 +1607,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "04ce0a2199929cd0",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-      "summary": "SK Hynix said the next-generation high-bandwidth memory (HBM) chips offer major improvements in both performance and power efficiency, enabling AI processors to handle complex workloads faster and more efficiently.",
-      "original_title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-      "url": "https://www.channelnewsasia.com/east-asia/sk-hynix-nvidia-supplier-chip-samsung-rivalry-data-centres-6737946",
-      "source": "CNA",
-      "domain": "channelnewsasia.com",
-      "published_at": "2026-12-27T00:12:00Z",
-      "importance": 55,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "cfd2f7f4a50bfcce",
@@ -1800,6 +1838,82 @@
       "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "3a8d4dac4a05bd1d",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Exynos 2700 Official: 19% Faster CPU And New Thermal Design",
+      "summary": "Samsung has officially unveiled the Exynos 2700, its newest flagship mobile processor built on a second-generation 2nm process. Currently in mass production, the chipset succeeds last year’s Exynos 2600 and brings notable upgrades across processing, graphics,…",
+      "original_title": "Exynos 2700 Official: 19% Faster CPU And New Thermal Design",
+      "url": "https://www.ubergizmo.com/2026/12/exynos-2700-official/",
+      "source": "Ubergizmo",
+      "domain": "ubergizmo.com",
+      "published_at": "2026-12-23T16:00:53Z",
+      "importance": 55,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "73eb58af15c289e3",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "光模組升1.6T　石英元件5強受矚目",
+      "summary": "AI資料中心規模持續擴大，光模組由800G升級至1.6T，帶動高頻石英元件進入放量期。法人看好晶技等台廠因高階產能緊俏及產品組合優化，2027年營運挑戰歷史新高，AI與車用營收佔比將突破五成，推升獲利結構。",
+      "original_title": "光模組升1.6T　石英元件5強受矚目",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_9e3ab58b-1599-4470-82ed-5f584151784e",
+      "source": "Yahoo Entertainment",
+      "domain": "consent.yahoo.com",
+      "published_at": "2026-12-27T09:35:00Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "7b6cb875bb9e97ec",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1874,44 +1988,6 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "4b2c559206445d96",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "CES27: DEEPX giới thiệu chip AI tạo sinh 2nm 5W DX-M2 và nền tảng robot DX-Newton",
-      "summary": "DEEPX, công ty bán dẫn AI tiêu thụ điện năng cực thấp, vừa công bố những điểm nhấn công nghệ và ứng dụng Physical AI thực tế sẽ mang tới CES 2027, diễn ra từ ngày 6 đến 9/1/2027 tại Las Vegas. Với chủ đề \"Silicon for a World That Thinks\"…",
-      "original_title": "CES27: DEEPX giới thiệu chip AI tạo sinh 2nm 5W DX-M2 và nền tảng robot DX-Newton",
-      "url": "https://tinhte.vn/thread/ces27-deepx-gioi-thieu-chip-ai-tao-sinh-2nm-5w-dx-m2-va-nen-tang-robot-dx-newton.4204428/",
-      "source": "Tinhte.vn",
-      "domain": "tinhte.vn",
-      "published_at": "2026-12-26T10:05:06Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "9a64be76fd7673fe",
@@ -2299,7 +2375,7 @@
       "source": "Yahoo Entertainment",
       "domain": "finance.yahoo.com",
       "published_at": "2026-12-23T13:50:02Z",
-      "importance": 50,
+      "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -2323,7 +2399,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "e3060991d7bb4006",
@@ -2337,7 +2413,7 @@
       "source": "Yahoo Entertainment",
       "domain": "finance.yahoo.com",
       "published_at": "2026-12-23T11:13:45Z",
-      "importance": 50,
+      "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -2361,45 +2437,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "630495cc75d63bf0",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Samsung Exynos 2700: Everything you need to know",
-      "summary": "The Exynos 2700 is Samsung’s flagship smartphone system-on-chip (SoC) for 2027. The 2nm processor is expected to power the Galaxy S27, Galaxy S27+, and Galaxy S27 Pro in most countries worldwide. It brings significant improvements in both performance and powe…",
-      "original_title": "Samsung Exynos 2700: Everything you need to know",
-      "url": "https://www.sammobile.com/news/samsung-exynos-2700-everything-to-know/",
-      "source": "SamMobile",
-      "domain": "sammobile.com",
-      "published_at": "2026-12-23T10:05:11Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "96e3864f3ef57bc0",
@@ -2413,7 +2451,7 @@
       "source": "Golem.de",
       "domain": "golem.de",
       "published_at": "2026-12-23T08:30:02Z",
-      "importance": 50,
+      "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -2437,7 +2475,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "fa8cc72d911b1a3d",
@@ -2478,48 +2516,10 @@
       "reason": "屬「光通訊與矽光子」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
-      "id": "44c1dfd988948741",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "SpaceX is reportedly working on its own AI chip with Broadcom — but Elon Musk says it's 'not true', at least for now",
-      "summary": "A reported SpaceX and Broadcom AI chip, a two-word denial from Elon Musk, and what it all signals about Nvidia's grip on AI compute.",
-      "original_title": "SpaceX is reportedly working on its own AI chip with Broadcom — but Elon Musk says it's 'not true', at least for now",
-      "url": "https://www.techradar.com/pro/spacex-is-reportedly-working-on-its-own-ai-chip-with-broadcom-but-elon-musk-says-its-not-true-at-least-for-now",
-      "source": "TechRadar",
-      "domain": "techradar.com",
-      "published_at": "2026-12-23T01:10:00Z",
-      "importance": 45,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
-    },
-    {
       "id": "b399190790070cf3",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
+      "theme": "總體風險",
       "title": "Why TV prices are beating inflation",
       "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
       "original_title": "Why TV prices are beating inflation",
@@ -2531,17 +2531,17 @@
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
       ],
       "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
       ],
       "related_models": [
         "003",
@@ -2551,7 +2551,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「AI伺服器」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
+      "reason": "屬「總體風險」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     }
   ]
 }
