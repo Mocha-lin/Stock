@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-29T20:31:02.621334+00:00
+> 更新時間：2026-12-30T03:15:51.602904+00:00
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
 - **題材**: `半導體先進製程` | **重要性**: `88`
@@ -19,12 +19,57 @@
 
 ---
 
+### 🚀 Taiwan targets NT$1 trillion silicon photonics industry by 2031 as AI drives growth
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-29T00:21:40Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Taiwan aims to build silicon photonics into its next NT$1 trillion (US$30.27 billion) industry by 2031, Minister of Economic Affairs Ming-hsin Kung said on December 28, as artificial intelligence (AI) drives what is forecast to be the economy's fastest growth…
+- [原文連結](https://www.digitimes.com/news/a20261228PD227/taiwan-silicon-photonics-growth-transmission.html)
+
+---
+
 ### ⚖️ Weekly news roundup: AI demand fills Taiwan's foundries as Samsung plans 1.4nm challenge to TSMC
 - **題材**: `光通訊與矽光子` | **重要性**: `78`
 - **來源**: Digitimes (2026-12-28T00:16:54Z)
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: AI infrastructure demand dominated the semiconductor industry this week, strengthening TSMC's foundry leadership, pushing Taiwan utilization above 90%, and driving expansion in advanced nodes, packaging, wafers and silicon photonics. Samsung pursued responses…
 - [原文連結](https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html)
+
+---
+
+### 🚀 Mexico's AI server exports surpass vehicles for the first time as US shipments surge over 30% — exports to US hit record highs as Mexico doubles down on server assembly
+- **題材**: `AI伺服器` | **重要性**: `77`
+- **來源**: Tom's Hardware UK (2026-12-28T12:30:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: The capital city of Guadalajara in western Mexico is becoming a hot bed of foreign investment to build design and validation plants for companies like Intel, Micron, and more.
+- [原文連結](https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly)
+
+---
+
+### ⚖️ SK Hynix eyes 2027 prototype for DRAM stacked on AI chips
+- **題材**: `HBM記憶體` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-29T02:58:52Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: SK Hynix is reportedly targeting 2027 for a prototype that stacks dynamic random-access memory (DRAM) directly on artificial intelligence (AI) processors, stepping up competition with Samsung Electronics and Micron Technology over memory architectures beyond …
+- [原文連結](https://www.digitimes.com/news/a20261229VL206/sk-hynix-dram-2027-chips-hbm.html)
+
+---
+
+### ⚖️ Nvidia's share of HBM demand set to fall below 50% in 2027
+- **題材**: `HBM記憶體` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-29T00:16:56Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Nvidia's share of global high-bandwidth memory (HBM) demand is forecast to fall below 50% in 2027 as rival artificial intelligence (AI) chip developers expand purchases, creating an opportunity for Samsung Electronics to overtake SK Hynix in HBM shipments.
+- [原文連結](https://www.digitimes.com/news/a20261228VL224/hbm-nvidia-2027-demand-samsung.html)
+
+---
+
+### ⚖️ Samsung revamps 2nm design kit to boost mobile chips
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-28T04:29:20Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Samsung Electronics has substantially revised its 2nm process design kit (PDK) as its chip design and foundry divisions work more closely together to incorporate chip design requirements early in process development. The benefits are expected to become increa…
+- [原文連結](https://www.digitimes.com/news/a20261228PD211/samsung-design-2nm-mobile-development.html)
 
 ---
 
@@ -73,15 +118,6 @@
 
 ---
 
-### ⚖️ Intel reportedly taps TSMC for more Nova Lake chips
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-23T00:20:46Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Intel is reportedly planning to expand orders with TSMC for its next-generation Nova Lake processors to ease pressure on its own manufacturing capacity, with several mainstream and high-end compute tile designs expected to use TSMC's advanced 2nm technology.
-- [原文連結](https://www.digitimes.com/news/a20261222VL227/intel-tsmc-manufacturing-taiwan-demand.html)
-
----
-
 ### ⚖️ 2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up
 - **題材**: `HBM記憶體` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-26T05:15:26Z)
@@ -97,6 +133,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: SK Hynix is reportedly stepping up efforts to qualify South Korean suppliers of probe cards used in high-bandwidth memory (HBM) production, as rising demand for AI chips stretches component supplies and threatens to slow the company's expansion.
 - [原文連結](https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html)
+
+---
+
+### ⚖️ Intel reportedly taps TSMC for more Nova Lake chips
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-23T00:20:46Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Intel is reportedly planning to expand orders with TSMC for its next-generation Nova Lake processors to ease pressure on its own manufacturing capacity, with several mainstream and high-end compute tile designs expected to use TSMC's advanced 2nm technology.
+- [原文連結](https://www.digitimes.com/news/a20261222VL227/intel-tsmc-manufacturing-taiwan-demand.html)
 
 ---
 
@@ -127,57 +172,12 @@
 
 ---
 
-### ⚖️ Samsung eyes US$15 billion HBM4E expansion
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-22T03:05:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics is reportedly preparing to invest more than KRW20 trillion (approx. US$15 billion) in DRAM production lines for HBM4E, its next-generation high-bandwidth memory (HBM), seeking to lower manufacturing costs and strengthen its price competiti…
-- [原文連結](https://www.digitimes.com/news/a20261222VL212/samsung-dram-expansion-production-capacity.html)
-
----
-
 ### ⚖️ Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements
 - **題材**: `AI伺服器` | **重要性**: `62`
 - **來源**: Tom's Hardware UK (2026-12-28T13:28:14Z)
 - **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.
 - [原文連結](https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds)
-
----
-
-### ⚖️ Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease — January 5 ROG event now promises 'innovative' GPU and power solutions
-- **題材**: `AI伺服器` | **重要性**: `62`
-- **來源**: Tom's Hardware UK (2026-12-28T11:30:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Asus removes mention of 'next-generation graphics cards' from CES 2027 press release, suggesting that there will be nothing truly new at the trade show when it comes to graphics cards.
-- [原文連結](https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions)
-
----
-
-### ⚖️ Why Goldman isn’t sweating one of the stock market’s biggest hurdles heading into 2027
-- **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Business Insider (2026-12-28T17:53:28Z)
-- **AI 判讀**: 屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Goldman Sachs expects only one Federal Reserve rate hike in 2027, while markets are pricing in two.
-- [原文連結](https://www.businessinsider.com/fed-rate-hikes-stock-market-biggest-hurdles-2027-inflation-warsh-2026-12)
-
----
-
-### 🚀 Trump calls Federal Reserve the U.S.'s 'biggest and most dangerous enemy'
-- **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Yahoo Entertainment (2026-12-28T16:26:24Z)
-- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: President Trump renewed his criticism of the Federal Reserve over high US borrowing costs, calling the central bank the US’s "biggest and most dangerous enemy." "Interest Expense is our Number One cost, higher than the Military, or anything else!" Trump poste…
-- [原文連結](https://finance.yahoo.com/economy/policy/article/trump-calls-federal-reserve-the-uss-biggest-most-dangerous-enemy-162624565.html)
-
----
-
-### ⚖️ Samsung misses out on becoming first HBM4E mass producer
-- **題材**: `HBM記憶體` | **重要性**: `60`
-- **來源**: SamMobile (2026-12-28T10:15:06Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Earlier this month, we learned that Samsung had completed development of HBM4E memory and planned to begin mass production in the first half of 2027. With no other company having announced plans to kick off mass production of the next-generation memory, Samsu…
-- [原文連結](https://www.sammobile.com/news/samsung-misses-out-on-becoming-first-hbm4e-mass-producer/)
 
 ---
 
