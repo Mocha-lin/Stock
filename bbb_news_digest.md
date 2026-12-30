@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-30T03:15:51.602904+00:00
+> 更新時間：2026-12-30T07:29:53.146660+00:00
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
 - **題材**: `半導體先進製程` | **重要性**: `88`
@@ -16,6 +16,15 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Taiwan-based linear motion component maker TBI Motion Technology is targeting 10% revenue growth in 2027, with orders for some products visible through the third quarter of that year and humanoid robots emerging as a new line of business.
 - [原文連結](https://www.digitimes.com/news/a20261224PD208/2027-revenue-component-growth-2026.html)
+
+---
+
+### ⚖️ SiPh nears electric-to-optical milestone, ASE eyes 2027 supply chain
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-29T03:35:00Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: As silicon photonics (SiPh) moves toward mass production, the semiconductor industry is approaching a key "electric-to-optical" milestone, said C.P. Hung, vice president of corporate R&D at ASE and co-chair of the SEMI Silicon Photonics Industry Alliance (SiP…
+- [原文連結](https://www.digitimes.com/news/a20261229PD214/siph-silicon-ase-photonics-supply-chain.html)
 
 ---
 
@@ -64,15 +73,6 @@
 
 ---
 
-### ⚖️ Samsung revamps 2nm design kit to boost mobile chips
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-28T04:29:20Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Samsung Electronics has substantially revised its 2nm process design kit (PDK) as its chip design and foundry divisions work more closely together to incorporate chip design requirements early in process development. The benefits are expected to become increa…
-- [原文連結](https://www.digitimes.com/news/a20261228PD211/samsung-design-2nm-mobile-development.html)
-
----
-
 ### ⚖️ China's new silicon photonics foundry gives itself six months to match global leaders
 - **題材**: `光通訊與矽光子` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-28T03:21:58Z)
@@ -109,12 +109,12 @@
 
 ---
 
-### ⚖️ Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-23T04:55:22Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Samsung Electronics is reportedly working with Broadcom to develop panel-level packaging (PLP) for next-generation artificial intelligence (AI) chips. The collaboration could give the US chip designer another source of advanced packaging capacity as Taiwan Se…
-- [原文連結](https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html)
+### ⚖️ MOEA targets 12.8Tbps SiPh module by 2029, 50% share by 2031
+- **題材**: `光通訊與矽光子` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-29T03:16:53Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: The Department of Industrial Technology (DOIT) under Taiwan's Ministry of Economic Affairs (MOEA) held a press conference on December 28 to present the results of silicon photonics technology development and industry collaboration. Working with 20 Taiwan-base…
+- [原文連結](https://www.digitimes.com/news/a20261228PD228/taiwan-silicon-photonics-testing-development.html)
 
 ---
 
@@ -133,6 +133,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: SK Hynix is reportedly stepping up efforts to qualify South Korean suppliers of probe cards used in high-bandwidth memory (HBM) production, as rising demand for AI chips stretches component supplies and threatens to slow the company's expansion.
 - [原文連結](https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html)
+
+---
+
+### ⚖️ Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-23T04:55:22Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics is reportedly working with Broadcom to develop panel-level packaging (PLP) for next-generation artificial intelligence (AI) chips. The collaboration could give the US chip designer another source of advanced packaging capacity as Taiwan Se…
+- [原文連結](https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html)
 
 ---
 
@@ -160,15 +169,6 @@
 - **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.
 - [原文連結](https://epoch.ai/data-insights/nvidia-euv-capacity-share)
-
----
-
-### ⚖️ US HBM investment boom creates opportunities and dilemmas for South Korea
-- **題材**: `HBM記憶體` | **重要性**: `63`
-- **來源**: Digitimes (2026-12-23T06:35:29Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: US semiconductor policy is having a dual impact on South Korea's memory industry. Micron Technology and SK Hynix are accelerating the establishment of advanced high-bandwidth memory (HBM) packaging facilities in the US, creating opportunities for South Korean…
-- [原文連結](https://www.digitimes.com/news/a20261223PD200/usa-hbm-fab-investment-equipment-policy.html)
 
 ---
 
