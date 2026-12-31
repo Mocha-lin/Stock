@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-31T07:33:56.495677+00:00
+> 更新時間：2026-12-31T16:59:23.032229+00:00
 
 ### 🚀 Jochu bets on AI server racks to drive 2027 growth
 - **題材**: `AI伺服器` | **重要性**: `88`
@@ -46,21 +46,12 @@
 
 ---
 
-### 🚀 Mexico's AI server exports surpass vehicles for the first time as US shipments surge over 30% — exports to US hit record highs as Mexico doubles down on server assembly
-- **題材**: `AI伺服器` | **重要性**: `77`
-- **來源**: Tom's Hardware UK (2026-12-28T12:30:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: The capital city of Guadalajara in western Mexico is becoming a hot bed of foreign investment to build design and validation plants for companies like Intel, Micron, and more.
-- [原文連結](https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly)
-
----
-
-### 🚀 America’s AI empire runs through Taiwan, and Trump’s China rhetoric is testing the partnership
-- **題材**: `半導體先進製程` | **重要性**: `75`
-- **來源**: Naturalnews.com (2026-12-30T06:00:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: The United States is racing to dominate artificial intelligence, pouring billions of dollars into advanced computing infrastructure, semiconductor development and next-generation data centers. Yet the technological foundation of that ambition rests heavily on…
-- [原文連結](https://www.naturalnews.com/2026-12-30-americas-ai-empire-runs-through-taiwan-and-trumps-china-rhetoric-is-testing-partnership.html)
+### ⚖️ TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-30T09:10:53Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: This report examines supply and demand factors for the CoWoS/CoWoS-like packaging market in 2027, covering packaging for high-end cloud AI accelerators and server CPUs. It analyzes TSMC's CoWoS customer demand and capacity, CoWoS-like packaging demand and
+- [原文連結](https://www.digitimes.com/reports/item.php?id=20261230RS400)
 
 ---
 
@@ -100,12 +91,12 @@
 
 ---
 
-### ⚖️ Taiwan foundry utilization tops 90%, TSMC and UMC raise prices
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-24T08:00:47Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Continued expansion of AI data centers has driven demand for advanced and mature process nodes, as well as advanced packaging, lifting utilization across Taiwan's foundry industry quarter by quarter since early 2026. Overall utilization had exceeded 90% by ye…
-- [原文連結](https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html)
+### 🚀 Mexico's AI server exports surpass vehicles for the first time as US shipments surge over 30% — exports to US hit record highs as Mexico doubles down on server assembly
+- **題材**: `AI伺服器` | **重要性**: `72`
+- **來源**: Tom's Hardware UK (2026-12-28T12:30:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: The capital city of Guadalajara in western Mexico is becoming a hot bed of foreign investment to build design and validation plants for companies like Intel, Micron, and more.
+- [原文連結](https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly)
 
 ---
 
@@ -145,21 +136,12 @@
 
 ---
 
-### 🚀 SK Hynix seeks Korean probe card suppliers as HBM demand surges
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-24T08:20:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: SK Hynix is reportedly stepping up efforts to qualify South Korean suppliers of probe cards used in high-bandwidth memory (HBM) production, as rising demand for AI chips stretches component supplies and threatens to slow the company's expansion.
-- [原文連結](https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html)
-
----
-
-### ⚖️ Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate
-- **題材**: `AI伺服器` | **重要性**: `67`
-- **來源**: Tom's Hardware UK (2026-12-28T13:50:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.
-- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell)
+### ⚖️ Taiwan foundry utilization tops 90%, TSMC and UMC raise prices
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-24T08:00:47Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Continued expansion of AI data centers has driven demand for advanced and mature process nodes, as well as advanced packaging, lifting utilization across Taiwan's foundry industry quarter by quarter since early 2026. Overall utilization had exceeded 90% by ye…
+- [原文連結](https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html)
 
 ---
 
@@ -178,6 +160,24 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Big Tech companies dominated headlines and public consciousness this year, whether it was because of Nvidia CEO Jensen Huang, or record IPOs.
 - [原文連結](https://www.businessinsider.com/companies-defined-this-year-2026-12)
+
+---
+
+### ⚖️ Samsung could become world’s biggest HBM company next year
+- **題材**: `HBM記憶體` | **重要性**: `65`
+- **來源**: SamMobile (2026-12-29T07:30:57Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics, the world’s largest memory chipmaker, is projected to take the crown as the biggest high-bandwidth memory (HBM) supplier in 2027. It could overtake the current market leader, SK Hynix, in both revenue and shipment volume. Samsung projecte…
+- [原文連結](https://www.sammobile.com/news/samsung-world-biggest-hbm-company-2027-market-share-revenue/)
+
+---
+
+### 🚀 SK Hynix seeks Korean probe card suppliers as HBM demand surges
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-24T08:20:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SK Hynix is reportedly stepping up efforts to qualify South Korean suppliers of probe cards used in high-bandwidth memory (HBM) production, as rising demand for AI chips stretches component supplies and threatens to slow the company's expansion.
+- [原文連結](https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html)
 
 ---
 
