@@ -1,10 +1,48 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2026-12-31T03:26:17.541425+00:00",
+  "generated_at": "2026-12-31T07:33:56.495677+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
-  "total_count": 68,
+  "total_count": 67,
   "items": [
+    {
+      "id": "8b1e409a4957f901",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Jochu bets on AI server racks to drive 2027 growth",
+      "summary": "Taiwanese component manufacturer Jochu Technology expects its server rack business to drive revenue and earnings growth in 2027 as it expands production capacity in Vietnam and converts a home furnishings production line in Taiwan to server rack manufacturing.",
+      "original_title": "Jochu bets on AI server racks to drive 2027 growth",
+      "url": "https://www.digitimes.com/news/a20261229PD231/2027-growth-component-revenue-production.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-30T07:33:00Z",
+      "importance": 88,
+      "impact": "positive",
+      "timeframe": "short_to_mid_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。"
+    },
     {
       "id": "0ec71746625afa42",
       "dataset": "market_news",
@@ -42,44 +80,6 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "ac288fb329daeb22",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "DIGITIMES Insight: Optical shortages to center on high-power lasers and 3nm DSPs from 2H27 as low-power laser prices face pressure",
-      "summary": "Shortages in the optical communications supply chain will start to diverge in the second half of 2027, easing first for 800G modules and standard continuous-wave (CW) lasers, according to DIGITIMES. Only a few vendors will still supply 400mW high-power lasers…",
-      "original_title": "DIGITIMES Insight: Optical shortages to center on high-power lasers and 3nm DSPs from 2H27 as low-power laser prices face pressure",
-      "url": "https://www.digitimes.com/news/a20261229PD228/high-power-laser-3nm-supply-chain-2027.html?chid=12",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-30T03:14:00Z",
-      "importance": 78,
-      "impact": "negative",
-      "timeframe": "short_to_mid_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "0ae8d831acd73172",
@@ -234,6 +234,82 @@
       "reason": "屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
+      "id": "02b079dda5d61e9b",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "America’s AI empire runs through Taiwan, and Trump’s China rhetoric is testing the partnership",
+      "summary": "The United States is racing to dominate artificial intelligence, pouring billions of dollars into advanced computing infrastructure, semiconductor development and next-generation data centers. Yet the technological foundation of that ambition rests heavily on…",
+      "original_title": "America’s AI empire runs through Taiwan, and Trump’s China rhetoric is testing the partnership",
+      "url": "https://www.naturalnews.com/2026-12-30-americas-ai-empire-runs-through-taiwan-and-trumps-china-rhetoric-is-testing-partnership.html",
+      "source": "Naturalnews.com",
+      "domain": "naturalnews.com",
+      "published_at": "2026-12-30T06:00:00Z",
+      "importance": 75,
+      "impact": "positive",
+      "timeframe": "short_to_mid_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "c501e19e1a55ef57",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "IDMs move to fill InP gap ahead of silicon photonics showdown; Taiwanese companies race to stake their claims",
+      "summary": "TSMC's Compact Universal Photonic Engine (COUPE) and CoWoS have become the leading high-end advanced packaging technologies. Traditional European and US integrated device manufacturers (IDMs), however, have been quietly preparing for the \"silicon photonics sh…",
+      "original_title": "IDMs move to fill InP gap ahead of silicon photonics showdown; Taiwanese companies race to stake their claims",
+      "url": "https://www.digitimes.com/news/a20261230PD227/tsmc-inp-photonics-silicon-vpec.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-30T04:05:25Z",
+      "importance": 73,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
       "id": "a74925e0a6a7de20",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -302,44 +378,6 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "656bb3efbebd1922",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "Samsung revamps 2nm design kit to boost mobile chips",
-      "summary": "Samsung Electronics has substantially revised its 2nm process design kit (PDK) as its chip design and foundry divisions work more closely together to incorporate chip design requirements early in process development. The benefits are expected to become increa…",
-      "original_title": "Samsung revamps 2nm design kit to boost mobile chips",
-      "url": "https://www.digitimes.com/news/a20261228PD211/samsung-design-2nm-mobile-development.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-28T04:29:20Z",
-      "importance": 73,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "50bad8f83565b4e5",
@@ -637,6 +675,44 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "51b44fafc4256061",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Samsung is cashing in on the AI data center boom in more ways than you think",
+      "summary": "The first things that come to mind when you think about Samsung are home appliances, smartphones, smartwatches, and TVs. In reality, the company earns most of its profit from semiconductor chips. This year alone, it is expected to post an operating profit of …",
+      "original_title": "Samsung is cashing in on the AI data center boom in more ways than you think",
+      "url": "https://www.sammobile.com/news/samsung-cashing-ai-data-center-boom-more-ways-than-you-think/",
+      "source": "SamMobile",
+      "domain": "sammobile.com",
+      "published_at": "2026-12-30T05:11:41Z",
+      "importance": 65,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "9e29a668e6784300",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -819,44 +895,6 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "e89c3178ff127a16",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "How a possible Chinese invasion of Taiwan could rattle global markets",
-      "summary": "The risk of China invading Taiwan should be top of mind for investors, Sevens Report Research says.",
-      "original_title": "How a possible Chinese invasion of Taiwan could rattle global markets",
-      "url": "https://www.businessinsider.com/china-taiwan-possible-invasion-impact-stocks-cuba-chips-export-ban-2026-12",
-      "source": "Business Insider",
-      "domain": "businessinsider.com",
-      "published_at": "2026-12-29T17:20:21Z",
-      "importance": 60,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "db93b84b3a8d1f73",
@@ -1724,44 +1762,6 @@
       "reason": "屬「光通訊與矽光子」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "b6c7889c608a7e41",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Millwall earn narrow win at Cardiff",
-      "summary": "Report and free match highlights from the Sky Bet Championship match between Cardiff and Millwall at the Cardiff City Stadium on Boxing Day; Mathis Servais scores the only goal as Alex Neil’s Lions claim a narrow away win.",
-      "original_title": "Millwall earn narrow win at Cardiff",
-      "url": "https://www.skysports.com/football/news/13627238/cardiff-0-1-millwall-mathis-servais-nets-early-winner-for-lions",
-      "source": "Sky Sports",
-      "domain": "skysports.com",
-      "published_at": "2026-12-26T17:00:00Z",
-      "importance": 55,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "cfd2f7f4a50bfcce",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2139,44 +2139,6 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "5b21534944d24dfd",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-      "summary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
-      "original_title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
-      "source": "Al Jazeera English",
-      "domain": "aljazeera.com",
-      "published_at": "2026-12-25T04:52:42Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "534face562b64a10",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2454,7 +2416,7 @@
       "source": "36kr.com",
       "domain": "36kr.com",
       "published_at": "2026-12-24T05:53:29Z",
-      "importance": 50,
+      "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -2475,7 +2437,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「HBM記憶體」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "c58fc315ca0c10c3",

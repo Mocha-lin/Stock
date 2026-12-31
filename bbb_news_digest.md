@@ -1,5 +1,14 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-31T03:26:17.541425+00:00
+> 更新時間：2026-12-31T07:33:56.495677+00:00
+
+### 🚀 Jochu bets on AI server racks to drive 2027 growth
+- **題材**: `AI伺服器` | **重要性**: `88`
+- **來源**: Digitimes (2026-12-30T07:33:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
+- **摘要**: Taiwanese component manufacturer Jochu Technology expects its server rack business to drive revenue and earnings growth in 2027 as it expands production capacity in Vietnam and converts a home furnishings production line in Taiwan to server rack manufacturing.
+- [原文連結](https://www.digitimes.com/news/a20261229PD231/2027-growth-component-revenue-production.html)
+
+---
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
 - **題材**: `半導體先進製程` | **重要性**: `83`
@@ -7,15 +16,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: TSMC is ending 2026 with a record share of contract chipmaking and more demand than it can meet. Samsung Electronics has turned a landmark Tesla order into a broader 2nm pipeline, while Intel has found its clearest foundry opening in advanced packaging.
 - [原文連結](https://www.digitimes.com/news/a20261223VL223/tsmc-2026-packaging-2nm-ai-chip.html)
-
----
-
-### ⚠️ DIGITIMES Insight: Optical shortages to center on high-power lasers and 3nm DSPs from 2H27 as low-power laser prices face pressure
-- **題材**: `光通訊與矽光子` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-30T03:14:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Shortages in the optical communications supply chain will start to diverge in the second half of 2027, easing first for 800G modules and standard continuous-wave (CW) lasers, according to DIGITIMES. Only a few vendors will still supply 400mW high-power lasers…
-- [原文連結](https://www.digitimes.com/news/a20261229PD228/high-power-laser-3nm-supply-chain-2027.html?chid=12)
 
 ---
 
@@ -55,6 +55,24 @@
 
 ---
 
+### 🚀 America’s AI empire runs through Taiwan, and Trump’s China rhetoric is testing the partnership
+- **題材**: `半導體先進製程` | **重要性**: `75`
+- **來源**: Naturalnews.com (2026-12-30T06:00:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: The United States is racing to dominate artificial intelligence, pouring billions of dollars into advanced computing infrastructure, semiconductor development and next-generation data centers. Yet the technological foundation of that ambition rests heavily on…
+- [原文連結](https://www.naturalnews.com/2026-12-30-americas-ai-empire-runs-through-taiwan-and-trumps-china-rhetoric-is-testing-partnership.html)
+
+---
+
+### ⚖️ IDMs move to fill InP gap ahead of silicon photonics showdown; Taiwanese companies race to stake their claims
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-30T04:05:25Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: TSMC's Compact Universal Photonic Engine (COUPE) and CoWoS have become the leading high-end advanced packaging technologies. Traditional European and US integrated device manufacturers (IDMs), however, have been quietly preparing for the "silicon photonics sh…
+- [原文連結](https://www.digitimes.com/news/a20261230PD227/tsmc-inp-photonics-silicon-vpec.html)
+
+---
+
 ### ⚖️ SK Hynix eyes 2027 prototype for DRAM stacked on AI chips
 - **題材**: `HBM記憶體` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-29T02:58:52Z)
@@ -70,15 +88,6 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Nvidia's share of global high-bandwidth memory (HBM) demand is forecast to fall below 50% in 2027 as rival artificial intelligence (AI) chip developers expand purchases, creating an opportunity for Samsung Electronics to overtake SK Hynix in HBM shipments.
 - [原文連結](https://www.digitimes.com/news/a20261228VL224/hbm-nvidia-2027-demand-samsung.html)
-
----
-
-### ⚖️ Samsung revamps 2nm design kit to boost mobile chips
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-28T04:29:20Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Samsung Electronics has substantially revised its 2nm process design kit (PDK) as its chip design and foundry divisions work more closely together to incorporate chip design requirements early in process development. The benefits are expected to become increa…
-- [原文連結](https://www.digitimes.com/news/a20261228PD211/samsung-design-2nm-mobile-development.html)
 
 ---
 
@@ -154,30 +163,21 @@
 
 ---
 
+### ⚖️ Samsung is cashing in on the AI data center boom in more ways than you think
+- **題材**: `AI伺服器` | **重要性**: `65`
+- **來源**: SamMobile (2026-12-30T05:11:41Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: The first things that come to mind when you think about Samsung are home appliances, smartphones, smartwatches, and TVs. In reality, the company earns most of its profit from semiconductor chips. This year alone, it is expected to post an operating profit of …
+- [原文連結](https://www.sammobile.com/news/samsung-cashing-ai-data-center-boom-more-ways-than-you-think/)
+
+---
+
 ### ⚠️ The 10 companies that defined 2026
 - **題材**: `HBM記憶體` | **重要性**: `65`
 - **來源**: Business Insider (2026-12-29T12:17:01Z)
 - **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Big Tech companies dominated headlines and public consciousness this year, whether it was because of Nvidia CEO Jensen Huang, or record IPOs.
 - [原文連結](https://www.businessinsider.com/companies-defined-this-year-2026-12)
-
----
-
-### ⚖️ Samsung could become world’s biggest HBM company next year
-- **題材**: `HBM記憶體` | **重要性**: `65`
-- **來源**: SamMobile (2026-12-29T07:30:57Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics, the world’s largest memory chipmaker, is projected to take the crown as the biggest high-bandwidth memory (HBM) supplier in 2027. It could overtake the current market leader, SK Hynix, in both revenue and shipment volume. Samsung projecte…
-- [原文連結](https://www.sammobile.com/news/samsung-world-biggest-hbm-company-2027-market-share-revenue/)
-
----
-
-### ⚖️ Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements
-- **題材**: `AI伺服器` | **重要性**: `62`
-- **來源**: Tom's Hardware UK (2026-12-28T13:28:14Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.
-- [原文連結](https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds)
 
 ---
 
