@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2026-12-30T19:57:34.891344+00:00
+> 更新時間：2026-12-31T03:26:17.541425+00:00
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
 - **題材**: `半導體先進製程` | **重要性**: `83`
@@ -10,12 +10,12 @@
 
 ---
 
-### 🚀 Taiwan ball screw maker to nearly triple miniature capacity on CPO, robot demand
-- **題材**: `光通訊與矽光子` | **重要性**: `83`
-- **來源**: Digitimes (2026-12-24T01:28:52Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Taiwan-based linear motion component maker TBI Motion Technology is targeting 10% revenue growth in 2027, with orders for some products visible through the third quarter of that year and humanoid robots emerging as a new line of business.
-- [原文連結](https://www.digitimes.com/news/a20261224PD208/2027-revenue-component-growth-2026.html)
+### ⚠️ DIGITIMES Insight: Optical shortages to center on high-power lasers and 3nm DSPs from 2H27 as low-power laser prices face pressure
+- **題材**: `光通訊與矽光子` | **重要性**: `78`
+- **來源**: Digitimes (2026-12-30T03:14:00Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Shortages in the optical communications supply chain will start to diverge in the second half of 2027, easing first for 800G modules and standard continuous-wave (CW) lasers, according to DIGITIMES. Only a few vendors will still supply 400mW high-power lasers…
+- [原文連結](https://www.digitimes.com/news/a20261229PD228/high-power-laser-3nm-supply-chain-2027.html?chid=12)
 
 ---
 
@@ -37,12 +37,12 @@
 
 ---
 
-### ⚖️ Weekly news roundup: AI demand fills Taiwan's foundries as Samsung plans 1.4nm challenge to TSMC
+### 🚀 Taiwan ball screw maker to nearly triple miniature capacity on CPO, robot demand
 - **題材**: `光通訊與矽光子` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-28T00:16:54Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: AI infrastructure demand dominated the semiconductor industry this week, strengthening TSMC's foundry leadership, pushing Taiwan utilization above 90%, and driving expansion in advanced nodes, packaging, wafers and silicon photonics. Samsung pursued responses…
-- [原文連結](https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html)
+- **來源**: Digitimes (2026-12-24T01:28:52Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Taiwan-based linear motion component maker TBI Motion Technology is targeting 10% revenue growth in 2027, with orders for some products visible through the third quarter of that year and humanoid robots emerging as a new line of business.
+- [原文連結](https://www.digitimes.com/news/a20261224PD208/2027-revenue-component-growth-2026.html)
 
 ---
 
@@ -73,21 +73,21 @@
 
 ---
 
-### ⚖️ China's new silicon photonics foundry gives itself six months to match global leaders
-- **題材**: `光通訊與矽光子` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-28T03:21:58Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Xingyue Photonics has opened what is described as China's first dedicated 8-inch, 90nm silicon photonics production line, giving the country's optical chip designers a domestic route from prototype to volume manufacturing. The Suzhou foundry unveiled its firs…
-- [原文連結](https://www.digitimes.com/news/a20261228VL207/photonics-silicon-90nm-materials-manufacturing.html)
+### ⚖️ Samsung revamps 2nm design kit to boost mobile chips
+- **題材**: `半導體先進製程` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-28T04:29:20Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: Samsung Electronics has substantially revised its 2nm process design kit (PDK) as its chip design and foundry divisions work more closely together to incorporate chip design requirements early in process development. The benefits are expected to become increa…
+- [原文連結](https://www.digitimes.com/news/a20261228PD211/samsung-design-2nm-mobile-development.html)
 
 ---
 
-### ⚖️ SK Hynix starts HBM4E production early as Samsung gains ground
-- **題材**: `HBM記憶體` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-28T02:50:00Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: SK Hynix said on December 27 that it had begun mass production of HBM4E, its next-generation high-bandwidth memory (HBM), ahead of schedule, prioritizing eight-layer chips as artificial intelligence (AI) accelerator developers seek to secure more HBM amid tig…
-- [原文連結](https://www.digitimes.com/news/a20261228VL208/sk-hynix-production-samsung-hbm-micron.html)
+### ⚖️ Weekly news roundup: AI demand fills Taiwan's foundries as Samsung plans 1.4nm challenge to TSMC
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-28T00:16:54Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: AI infrastructure demand dominated the semiconductor industry this week, strengthening TSMC's foundry leadership, pushing Taiwan utilization above 90%, and driving expansion in advanced nodes, packaging, wafers and silicon photonics. Samsung pursued responses…
+- [原文連結](https://www.digitimes.com/news/a20261228VL200/2026-tsmc-infrastructure-demand-2027.html)
 
 ---
 
@@ -100,21 +100,30 @@
 
 ---
 
-### ⚖️ Formosa Chemicals & Fiber targets non-China SiC supply chain, 12-inch wafers for advanced packaging
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-23T23:57:12Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: As advanced packaging, electric vehicles (EVs), and AI data centers drive demand for power semiconductors and thermal materials, Formosa Plastics Group subsidiary Formosa Chemicals & Fibre (FCFC) has demonstrated its silicon carbide (SiC) wafer technology. Th…
-- [原文連結](https://www.digitimes.com/news/a20261223PD229/sic-packaging-supply-chain-12-inch-demand.html)
-
----
-
 ### ⚖️ MOEA targets 12.8Tbps SiPh module by 2029, 50% share by 2031
 - **題材**: `光通訊與矽光子` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-29T03:16:53Z)
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: The Department of Industrial Technology (DOIT) under Taiwan's Ministry of Economic Affairs (MOEA) held a press conference on December 28 to present the results of silicon photonics technology development and industry collaboration. Working with 20 Taiwan-base…
 - [原文連結](https://www.digitimes.com/news/a20261228PD228/taiwan-silicon-photonics-testing-development.html)
+
+---
+
+### ⚖️ China's new silicon photonics foundry gives itself six months to match global leaders
+- **題材**: `光通訊與矽光子` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-28T03:21:58Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Xingyue Photonics has opened what is described as China's first dedicated 8-inch, 90nm silicon photonics production line, giving the country's optical chip designers a domestic route from prototype to volume manufacturing. The Suzhou foundry unveiled its firs…
+- [原文連結](https://www.digitimes.com/news/a20261228VL207/photonics-silicon-90nm-materials-manufacturing.html)
+
+---
+
+### ⚖️ SK Hynix starts HBM4E production early as Samsung gains ground
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-28T02:50:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SK Hynix said on December 27 that it had begun mass production of HBM4E, its next-generation high-bandwidth memory (HBM), ahead of schedule, prioritizing eight-layer chips as artificial intelligence (AI) accelerator developers seek to secure more HBM amid tig…
+- [原文連結](https://www.digitimes.com/news/a20261228VL208/sk-hynix-production-samsung-hbm-micron.html)
 
 ---
 
@@ -133,24 +142,6 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: SK Hynix is reportedly stepping up efforts to qualify South Korean suppliers of probe cards used in high-bandwidth memory (HBM) production, as rising demand for AI chips stretches component supplies and threatens to slow the company's expansion.
 - [原文連結](https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html)
-
----
-
-### ⚖️ Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging
-- **題材**: `半導體先進製程` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-23T04:55:22Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics is reportedly working with Broadcom to develop panel-level packaging (PLP) for next-generation artificial intelligence (AI) chips. The collaboration could give the US chip designer another source of advanced packaging capacity as Taiwan Se…
-- [原文連結](https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html)
-
----
-
-### ⚖️ Intel reportedly taps TSMC for more Nova Lake chips
-- **題材**: `半導體先進製程` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-23T00:20:46Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Intel is reportedly planning to expand orders with TSMC for its next-generation Nova Lake processors to ease pressure on its own manufacturing capacity, with several mainstream and high-end compute tile designs expected to use TSMC's advanced 2nm technology.
-- [原文連結](https://www.digitimes.com/news/a20261222VL227/intel-tsmc-manufacturing-taiwan-demand.html)
 
 ---
 
@@ -178,6 +169,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Samsung Electronics, the world’s largest memory chipmaker, is projected to take the crown as the biggest high-bandwidth memory (HBM) supplier in 2027. It could overtake the current market leader, SK Hynix, in both revenue and shipment volume. Samsung projecte…
 - [原文連結](https://www.sammobile.com/news/samsung-world-biggest-hbm-company-2027-market-share-revenue/)
+
+---
+
+### ⚖️ Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements
+- **題材**: `AI伺服器` | **重要性**: `62`
+- **來源**: Tom's Hardware UK (2026-12-28T13:28:14Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.
+- [原文連結](https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds)
 
 ---
 
