@@ -1,14 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2027-01-01T03:32:08.220498+00:00
-
-### 🚀 Jochu bets on AI server racks to drive 2027 growth
-- **題材**: `AI伺服器` | **重要性**: `88`
-- **來源**: Digitimes (2026-12-30T07:33:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
-- **摘要**: Taiwanese component manufacturer Jochu Technology expects its server rack business to drive revenue and earnings growth in 2027 as it expands production capacity in Vietnam and converts a home furnishings production line in Taiwan to server rack manufacturing.
-- [原文連結](https://www.digitimes.com/news/a20261229PD231/2027-growth-component-revenue-production.html)
-
----
+> 更新時間：2027-01-01T07:46:59.820908+00:00
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
 - **題材**: `半導體先進製程` | **重要性**: `83`
@@ -25,15 +16,6 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: Shortages in the optical communications supply chain will start to diverge in the second half of 2027, easing first for 800G modules and standard continuous-wave (CW) lasers, according to DIGITIMES. Only a few vendors will still supply 400mW high-power lasers…
 - [原文連結](https://www.digitimes.com/news/a20261229PD228/high-power-laser-3nm-supply-chain-2027.html?chid=12)
-
----
-
-### ⚖️ SiPh nears electric-to-optical milestone, ASE eyes 2027 supply chain
-- **題材**: `光通訊與矽光子` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-29T03:35:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: As silicon photonics (SiPh) moves toward mass production, the semiconductor industry is approaching a key "electric-to-optical" milestone, said C.P. Hung, vice president of corporate R&D at ASE and co-chair of the SEMI Silicon Photonics Industry Alliance (SiP…
-- [原文連結](https://www.digitimes.com/news/a20261229PD214/siph-silicon-ase-photonics-supply-chain.html)
 
 ---
 
@@ -61,6 +43,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: TSMC's Compact Universal Photonic Engine (COUPE) and CoWoS have become the leading high-end advanced packaging technologies. Traditional European and US integrated device manufacturers (IDMs), however, have been quietly preparing for the "silicon photonics sh…
 - [原文連結](https://www.digitimes.com/news/a20261230PD227/tsmc-inp-photonics-silicon-vpec.html)
+
+---
+
+### ⚖️ SiPh nears electric-to-optical milestone, ASE eyes 2027 supply chain
+- **題材**: `光通訊與矽光子` | **重要性**: `73`
+- **來源**: Digitimes (2026-12-29T03:35:00Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: As silicon photonics (SiPh) moves toward mass production, the semiconductor industry is approaching a key "electric-to-optical" milestone, said C.P. Hung, vice president of corporate R&D at ASE and co-chair of the SEMI Silicon Photonics Industry Alliance (SiP…
+- [原文連結](https://www.digitimes.com/news/a20261229PD214/siph-silicon-ase-photonics-supply-chain.html)
 
 ---
 
@@ -154,15 +145,6 @@
 
 ---
 
-### ⚖️ Samsung could become world’s biggest HBM company next year
-- **題材**: `HBM記憶體` | **重要性**: `65`
-- **來源**: SamMobile (2026-12-29T07:30:57Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics, the world’s largest memory chipmaker, is projected to take the crown as the biggest high-bandwidth memory (HBM) supplier in 2027. It could overtake the current market leader, SK Hynix, in both revenue and shipment volume. Samsung projecte…
-- [原文連結](https://www.sammobile.com/news/samsung-world-biggest-hbm-company-2027-market-share-revenue/)
-
----
-
 ### ⚖️ MOEA targets 12.8Tbps SiPh module by 2029, 50% share by 2031
 - **題材**: `光通訊與矽光子` | **重要性**: `63`
 - **來源**: Digitimes (2026-12-29T03:16:53Z)
@@ -178,6 +160,24 @@
 - **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.
 - [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell)
+
+---
+
+### 🚀 The best career advice we heard from stars in 2026, from quieting self-doubt to learning from missed chances
+- **題材**: `AI伺服器` | **重要性**: `60`
+- **來源**: Business Insider (2026-12-31T05:00:01Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: From quieting self-doubt to learning from missed chances, here's the best career advice we heard from stars in 2026.
+- [原文連結](https://www.businessinsider.com/best-career-advice-celebrities-business-leaders-athletes-workplace-2026-12)
+
+---
+
+### 🚀 How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report
+- **題材**: `總體風險` | **重要性**: `60`
+- **來源**: Al Jazeera English (2026-12-30T12:53:38Z)
+- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.
+- [原文連結](https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report)
 
 ---
 
