@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2027-01-01T07:46:59.820908+00:00",
+  "generated_at": "2027-01-01T17:07:47.447946+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 67,
@@ -526,6 +526,44 @@
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "e7780afb669350c4",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+      "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+      "original_title": "Oil prices spike after reports Trump considering new strikes on Iran",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+      "source": "Al Jazeera English",
+      "domain": "aljazeera.com",
+      "published_at": "2026-12-31T08:39:21Z",
+      "importance": 65,
+      "impact": "positive",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "51b44fafc4256061",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -562,41 +600,6 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "9e29a668e6784300",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "The 10 companies that defined 2026",
-      "summary": "Big Tech companies dominated headlines and public consciousness this year, whether it was because of Nvidia CEO Jensen Huang, or record IPOs.",
-      "original_title": "The 10 companies that defined 2026",
-      "url": "https://www.businessinsider.com/companies-defined-this-year-2026-12",
-      "source": "Business Insider",
-      "domain": "businessinsider.com",
-      "published_at": "2026-12-29T12:17:01Z",
-      "importance": 65,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "427143bed483e562",
@@ -675,6 +678,158 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "c03f80fe493323c4",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+      "summary": "DUBAI, Dec 31 (Reuters) - Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action. \"Do …",
+      "original_title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+      "url": "https://www.yahoo.com/news/articles/iran-says-us-attack-threaten-085154309.html",
+      "source": "Yahoo Entertainment",
+      "domain": "yahoo.com",
+      "published_at": "2026-12-31T15:00:25Z",
+      "importance": 60,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "50d0ac7707f1deaa",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Wars, Hacks and the AI Race Top 2027 Geopolitical Risk Watchlist",
+      "summary": "Investors are looking ahead to 2027 with a number of nagging fears: war, cyber hacks, an AI-related shock, or some other unexpected event that could upend markets. This past year’s shocks arrived in waves, the biggest of which was the …",
+      "original_title": "Wars, Hacks and the AI Race Top 2027 Geopolitical Risk Watchlist",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/31/897624.htm",
+      "source": "Insurance Journal",
+      "domain": "insurancejournal.com",
+      "published_at": "2026-12-31T13:34:20Z",
+      "importance": 60,
+      "impact": "negative",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "d9e92996944dc416",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+      "summary": "DUBAI, Dec 31 (Reuters) - Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action. \"Do …",
+      "original_title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+      "url": "https://uk.news.yahoo.com/iran-says-us-attack-threaten-085154309.html",
+      "source": "Yahoo Entertainment",
+      "domain": "uk.news.yahoo.com",
+      "published_at": "2026-12-31T12:17:19Z",
+      "importance": 60,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "84d4c36526c29d84",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "A slowdown in the AI boom could change the Fed's plans for interest rates",
+      "summary": "The Federal Reserve has projected two to three interest rate hikes next year to combat stubborn core inflation, but several uncertainties could throw the Fed off that expected path.Fed governor Michelle Bowman noted recently the risks that could shift her rat…",
+      "original_title": "A slowdown in the AI boom could change the Fed's plans for interest rates",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_887a58a3-c7f5-4d86-813e-5e0fc4d6541a",
+      "source": "Yahoo Entertainment",
+      "domain": "consent.yahoo.com",
+      "published_at": "2026-12-31T11:00:00Z",
+      "importance": 60,
+      "impact": "negative",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "3c2d5fb91ee8c79a",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -711,82 +866,6 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "1a1de5baa1e3b003",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
-      "summary": "Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.",
-      "original_title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
-      "url": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report",
-      "source": "Al Jazeera English",
-      "domain": "aljazeera.com",
-      "published_at": "2026-12-30T12:53:38Z",
-      "importance": 60,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "7caee5ef43921d50",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "A U.S. Debt Crisis Isn’t Coming—It’s Here",
-      "summary": "America’s financial health is deteriorating at such a glacially slow rate that voters might not notice until it’s too late.",
-      "original_title": "A U.S. Debt Crisis Isn’t Coming—It’s Here",
-      "url": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/?utm_source=feed",
-      "source": "The Atlantic",
-      "domain": "theatlantic.com",
-      "published_at": "2026-12-30T12:00:00Z",
-      "importance": 60,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "e56cb36cfa63d78e",
@@ -827,32 +906,29 @@
       "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "db93b84b3a8d1f73",
+      "id": "9e29a668e6784300",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more",
-      "summary": "A variety of new reports and leaks today offer updates on what to expect from the iPhone 20 Pro, iPhone Air 2, and a potential iPhone 18e upgrade.\n\n\n\n more…",
-      "original_title": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more",
-      "url": "https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more/",
-      "source": "9to5Mac",
-      "domain": "9to5mac.com",
-      "published_at": "2026-12-29T15:52:03Z",
+      "theme": "HBM記憶體",
+      "title": "The 10 companies that defined 2026",
+      "summary": "Big Tech companies dominated headlines and public consciousness this year, whether it was because of Nvidia CEO Jensen Huang, or record IPOs.",
+      "original_title": "The 10 companies that defined 2026",
+      "url": "https://www.businessinsider.com/companies-defined-this-year-2026-12",
+      "source": "Business Insider",
+      "domain": "businessinsider.com",
+      "published_at": "2026-12-29T12:17:01Z",
       "importance": 60,
-      "impact": "positive",
+      "impact": "negative",
       "timeframe": "short_term",
       "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
+        "HBM",
+        "記憶體"
       ],
       "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
       ],
       "related_models": [
         "003",
@@ -862,7 +938,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "31b71b8d37f7dae1",
@@ -1049,6 +1125,82 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "623b558f943959fb",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "The winners and losers of Trump’s Chinese car ban",
+      "summary": "Trump's new Chinese car ban gives Mercedes-Benz and Volvo some breathing room and puts BYD's California electric bus business at risk.",
+      "original_title": "The winners and losers of Trump’s Chinese car ban",
+      "url": "https://www.businessinsider.com/winners-losers-trump-chinese-car-ban-byd-volvo-mercedes-ford-2026-12",
+      "source": "Business Insider",
+      "domain": "businessinsider.com",
+      "published_at": "2026-12-31T12:01:58Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "a442578965f13762",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "summary": "Comments",
+      "original_title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "source": "Hacker News",
+      "domain": "news.ycombinator.com",
+      "published_at": "2026-12-31T09:58:59Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "c48bf48c22b671f1",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1085,44 +1237,6 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "aa4eb773378c0d67",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Polycab shares jump 10% as Trump's tariff move sends copper price soaring",
-      "summary": "Polycab India shares rallied around 10% to an intraday high of Rs 7,393.30 on Thursday, a day after falling 5.37%, as copper prices surged on Donald Trump's 15% tariff on refined copper imports. The tariff takes effect on January 1, 2027 and doubles to 30% a …",
-      "original_title": "Polycab shares jump 10% as Trump's tariff move sends copper price soaring",
-      "url": "https://m.economictimes.com/markets/stocks/news/polycab-shares-jump-10-as-trumps-tariff-move-sends-copper-price-soaring/articleshow/137189086.cms",
-      "source": "Economictimes.com",
-      "domain": "m.economictimes.com",
-      "published_at": "2026-12-31T05:29:50Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "67107c7ef5232142",
@@ -1315,57 +1429,19 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "f272a98d648389d9",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "How high could the Federal Reserve push interest rates in 2027?",
-      "summary": "Some economists question whether higher interest rates can actually tame inflation, while others warn of harm to the job market.",
-      "original_title": "How high could the Federal Reserve push interest rates in 2027?",
-      "url": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/",
-      "source": "CBS News",
-      "domain": "cbsnews.com",
-      "published_at": "2026-12-29T19:29:14Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "f587188f496c5a58",
+      "id": "db93b84b3a8d1f73",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
       "theme": "半導體先進製程",
-      "title": "Honor's next foldable is tipped to have an even larger battery, and it puts the iPhone Duo to shame",
-      "summary": "Honor's first wide foldable is the same size as the iPhone Duo, but with a bigger battery.",
-      "original_title": "Honor's next foldable is tipped to have an even larger battery, and it puts the iPhone Duo to shame",
-      "url": "https://www.androidcentral.com/phones/honor-phones/honors-next-foldable-is-tipped-to-have-an-even-larger-battery-and-it-puts-the-iphone-duo-to-shame",
-      "source": "Android Central",
-      "domain": "androidcentral.com",
-      "published_at": "2026-12-29T12:16:13Z",
+      "title": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more",
+      "summary": "A variety of new reports and leaks today offer updates on what to expect from the iPhone 20 Pro, iPhone Air 2, and a potential iPhone 18e upgrade.\n\n\n\n more…",
+      "original_title": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more",
+      "url": "https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more/",
+      "source": "9to5Mac",
+      "domain": "9to5mac.com",
+      "published_at": "2026-12-29T15:52:03Z",
       "importance": 55,
-      "impact": "neutral",
+      "impact": "positive",
       "timeframe": "short_term",
       "tags": [
         "半導體",
@@ -1388,159 +1464,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "5fe2763d45d8f919",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "A telescope that films the sky just kick-started a new era of astronomy",
-      "summary": "The Vera C. Rubin Observatory began a 10-year science survey this year that will shape our view of the cosmos",
-      "original_title": "A telescope that films the sky just kick-started a new era of astronomy",
-      "url": "https://www.scientificamerican.com/article/a-telescope-that-films-the-sky-just-kick-started-a-new-era-of-astronomy/",
-      "source": "Scientific American",
-      "domain": "scientificamerican.com",
-      "published_at": "2026-12-29T11:00:00Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "f3b75e00845c7b64",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Will inflation come down in 2027? Americans and Wall Street don't agree.",
-      "summary": "Wall Street and Main Street are looking at the same economy and seeing two very different 2027s. Consumers expect prices to keep rising and jobs to get harder to find. The bond market expects inflation to cool off quickly.The New York Fed's latest consumer su…",
-      "original_title": "Will inflation come down in 2027? Americans and Wall Street don't agree.",
-      "url": "https://finance.yahoo.com/economy/article/will-inflation-come-down-in-2027-why-americans-and-wall-street-dont-agree-chart-of-the-day-110000428.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-29T11:00:00Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "caaea61a039a8de2",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Social Security, Medicare and taxes: What changes for retirees in 2027",
-      "summary": "The new year will ring in a host of changes to retirees' finances, including a healthy increase in monthly Social Security benefits. But other costs are going up, especially in healthcare, where retirees spend so much of their money.Here's a roundup of what t…",
-      "original_title": "Social Security, Medicare and taxes: What changes for retirees in 2027",
-      "url": "https://finance.yahoo.com/economy/article/whats-changing-for-retirees-in-medicare-social-security-and-more-in-2027-110000546.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-29T11:00:00Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "0b8bf50f8291f8f4",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
-      "summary": "NEW DELHI, Dec 29 : Oil prices rose on Tuesday, as attacks on shipping in the Strait of Hormuz and renewed geopolitical tensions in the Gulf kept investors focused on supply risks.Brent crude futures were up $1.06, or 1.2 per cent, at $91.21 a barrel by 0459 …",
-      "original_title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
-      "url": "https://www.channelnewsasia.com/business/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concern-6740511",
-      "source": "CNA",
-      "domain": "channelnewsasia.com",
-      "published_at": "2026-12-29T01:44:44Z",
-      "importance": 55,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「半導體先進製程」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "1f203c341aff02e6",
@@ -1765,44 +1689,6 @@
       "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "cfd2f7f4a50bfcce",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "War and inflation define uncertain future prospects for Iranians",
-      "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
-      "original_title": "War and inflation define uncertain future prospects for Iranians",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians",
-      "source": "Al Jazeera English",
-      "domain": "aljazeera.com",
-      "published_at": "2026-12-26T06:26:45Z",
-      "importance": 55,
-      "impact": "negative",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "78f24ce839093853",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1839,6 +1725,158 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "f587188f496c5a58",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "Honor's next foldable is tipped to have an even larger battery, and it puts the iPhone Duo to shame",
+      "summary": "Honor's first wide foldable is the same size as the iPhone Duo, but with a bigger battery.",
+      "original_title": "Honor's next foldable is tipped to have an even larger battery, and it puts the iPhone Duo to shame",
+      "url": "https://www.androidcentral.com/phones/honor-phones/honors-next-foldable-is-tipped-to-have-an-even-larger-battery-and-it-puts-the-iphone-duo-to-shame",
+      "source": "Android Central",
+      "domain": "androidcentral.com",
+      "published_at": "2026-12-29T12:16:13Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "5fe2763d45d8f919",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "A telescope that films the sky just kick-started a new era of astronomy",
+      "summary": "The Vera C. Rubin Observatory began a 10-year science survey this year that will shape our view of the cosmos",
+      "original_title": "A telescope that films the sky just kick-started a new era of astronomy",
+      "url": "https://www.scientificamerican.com/article/a-telescope-that-films-the-sky-just-kick-started-a-new-era-of-astronomy/",
+      "source": "Scientific American",
+      "domain": "scientificamerican.com",
+      "published_at": "2026-12-29T11:00:00Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "f3b75e00845c7b64",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Will inflation come down in 2027? Americans and Wall Street don't agree.",
+      "summary": "Wall Street and Main Street are looking at the same economy and seeing two very different 2027s. Consumers expect prices to keep rising and jobs to get harder to find. The bond market expects inflation to cool off quickly.The New York Fed's latest consumer su…",
+      "original_title": "Will inflation come down in 2027? Americans and Wall Street don't agree.",
+      "url": "https://finance.yahoo.com/economy/article/will-inflation-come-down-in-2027-why-americans-and-wall-street-dont-agree-chart-of-the-day-110000428.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-29T11:00:00Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "caaea61a039a8de2",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Social Security, Medicare and taxes: What changes for retirees in 2027",
+      "summary": "The new year will ring in a host of changes to retirees' finances, including a healthy increase in monthly Social Security benefits. But other costs are going up, especially in healthcare, where retirees spend so much of their money.Here's a roundup of what t…",
+      "original_title": "Social Security, Medicare and taxes: What changes for retirees in 2027",
+      "url": "https://finance.yahoo.com/economy/article/whats-changing-for-retirees-in-medicare-social-security-and-more-in-2027-110000546.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-29T11:00:00Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "d1bfa3c36f3092fc",
@@ -2026,44 +2064,6 @@
         "010"
       ],
       "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "7cf8e9be7679a037",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Dollar demand, costlier oil pull rupee down by 56 paise to 93.49",
-      "summary": "The rupee dropped 56 paise to 93.49, its steepest daily fall since July, as month-end dollar demand, rising tensions and higher oil prices lifted the US currency. Trump said US forces struck military installations and destroyed weapons in Havana, while the do…",
-      "original_title": "Dollar demand, costlier oil pull rupee down by 56 paise to 93.49",
-      "url": "https://m.economictimes.com/markets/forex/dollar-demand-costlier-oil-pull-rupee-down-by-56-paise-to-93-49/articleshow/137124729.cms",
-      "source": "Economictimes.com",
-      "domain": "m.economictimes.com",
-      "published_at": "2026-12-29T00:48:30Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "da07bae62f37b01c",

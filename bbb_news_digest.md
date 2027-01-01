@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2027-01-01T07:46:59.820908+00:00
+> 更新時間：2027-01-01T17:07:47.447946+00:00
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
 - **題材**: `半導體先進製程` | **重要性**: `83`
@@ -127,21 +127,21 @@
 
 ---
 
+### 🚀 Oil prices spike after reports Trump considering new strikes on Iran
+- **題材**: `總體風險` | **重要性**: `65`
+- **來源**: Al Jazeera English (2026-12-31T08:39:21Z)
+- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.
+- [原文連結](https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran)
+
+---
+
 ### ⚖️ Samsung is cashing in on the AI data center boom in more ways than you think
 - **題材**: `AI伺服器` | **重要性**: `65`
 - **來源**: SamMobile (2026-12-30T05:11:41Z)
 - **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: The first things that come to mind when you think about Samsung are home appliances, smartphones, smartwatches, and TVs. In reality, the company earns most of its profit from semiconductor chips. This year alone, it is expected to post an operating profit of …
 - [原文連結](https://www.sammobile.com/news/samsung-cashing-ai-data-center-boom-more-ways-than-you-think/)
-
----
-
-### ⚠️ The 10 companies that defined 2026
-- **題材**: `HBM記憶體` | **重要性**: `65`
-- **來源**: Business Insider (2026-12-29T12:17:01Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Big Tech companies dominated headlines and public consciousness this year, whether it was because of Nvidia CEO Jensen Huang, or record IPOs.
-- [原文連結](https://www.businessinsider.com/companies-defined-this-year-2026-12)
 
 ---
 
@@ -163,21 +163,21 @@
 
 ---
 
-### 🚀 The best career advice we heard from stars in 2026, from quieting self-doubt to learning from missed chances
-- **題材**: `AI伺服器` | **重要性**: `60`
-- **來源**: Business Insider (2026-12-31T05:00:01Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: From quieting self-doubt to learning from missed chances, here's the best career advice we heard from stars in 2026.
-- [原文連結](https://www.businessinsider.com/best-career-advice-celebrities-business-leaders-athletes-workplace-2026-12)
+### ⚖️ Iran warns it is ready for return to war as Trump said to mull resuming strikes
+- **題材**: `總體風險` | **重要性**: `60`
+- **來源**: Yahoo Entertainment (2026-12-31T15:00:25Z)
+- **AI 判讀**: 屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: DUBAI, Dec 31 (Reuters) - Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action. "Do …
+- [原文連結](https://www.yahoo.com/news/articles/iran-says-us-attack-threaten-085154309.html)
 
 ---
 
-### 🚀 How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report
+### ⚠️ Wars, Hacks and the AI Race Top 2027 Geopolitical Risk Watchlist
 - **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Al Jazeera English (2026-12-30T12:53:38Z)
-- **AI 判讀**: 屬「總體風險」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.
-- [原文連結](https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report)
+- **來源**: Insurance Journal (2026-12-31T13:34:20Z)
+- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Investors are looking ahead to 2027 with a number of nagging fears: war, cyber hacks, an AI-related shock, or some other unexpected event that could upend markets. This past year’s shocks arrived in waves, the biggest of which was the …
+- [原文連結](https://www.insurancejournal.com/news/national/2026/12/31/897624.htm)
 
 ---
 
