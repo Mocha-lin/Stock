@@ -1,6 +1,6 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2027-01-01T17:07:47.447946+00:00",
+  "generated_at": "2027-01-01T20:35:32.781383+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 67,
@@ -42,44 +42,6 @@
         "010"
       ],
       "reason": "屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "ac288fb329daeb22",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "DIGITIMES Insight: Optical shortages to center on high-power lasers and 3nm DSPs from 2H27 as low-power laser prices face pressure",
-      "summary": "Shortages in the optical communications supply chain will start to diverge in the second half of 2027, easing first for 800G modules and standard continuous-wave (CW) lasers, according to DIGITIMES. Only a few vendors will still supply 400mW high-power lasers…",
-      "original_title": "DIGITIMES Insight: Optical shortages to center on high-power lasers and 3nm DSPs from 2H27 as low-power laser prices face pressure",
-      "url": "https://www.digitimes.com/news/a20261229PD228/high-power-laser-3nm-supply-chain-2027.html?chid=12",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-30T03:14:00Z",
-      "importance": 78,
-      "impact": "negative",
-      "timeframe": "short_to_mid_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。"
     },
     {
       "id": "e9e4e40fa11867cd",
@@ -346,6 +308,41 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。"
+    },
+    {
+      "id": "b740b469626a57ef",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "HBM記憶體",
+      "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+      "summary": "As the artificial intelligence (AI) inference market expands, faster memory access does not necessarily translate into greater energy efficiency. Semiconductor development is moving beyond design-technology co-optimization (DTCO) toward system-technology co-o…",
+      "original_title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+      "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-31T17:21:00Z",
+      "importance": 68,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "HBM",
+        "記憶體"
+      ],
+      "related_stocks": [
+        "南亞科",
+        "華邦電",
+        "群聯",
+        "創見"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "a74925e0a6a7de20",
@@ -676,6 +673,82 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "99a4fd953c1d171c",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "D-Link 800G Switch Packs 32 OSFP Ports Into 1RU on Broadcom Tomahawk 5 and Enterprise SONiC",
+      "summary": "D-Link has moved into 800G data center switching with the DTS-5800-32S, a 1RU switch with 32 OSFP ports built on Broadcom’s Tomahawk 5 silicon. It leads a four-model line that runs from 25G to 800G, alongside seven optical transceivers covering the same range…",
+      "original_title": "D-Link 800G Switch Packs 32 OSFP Ports Into 1RU on Broadcom Tomahawk 5 and Enterprise SONiC",
+      "url": "https://www.storagereview.com/news/d-link-800g-switch-dts-5800-32s-tomahawk-5-enterprise-sonic",
+      "source": "Storagereview.com",
+      "domain": "storagereview.com",
+      "published_at": "2026-12-31T18:11:26Z",
+      "importance": 60,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "588bd54261a7a30a",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Trump hits copper with 15% tariff, potentially adding to inflationary pressure",
+      "summary": "The Trump administration will impose a 15% tariff on refined copper imports starting Jan. 1, the White House said late Wednesday, a decision that sent copper prices soaring and could boost costs for U.S. consumers",
+      "original_title": "Trump hits copper with 15% tariff, potentially adding to inflationary pressure",
+      "url": "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211",
+      "source": "Abcnews.com",
+      "domain": "abcnews.com",
+      "published_at": "2026-12-31T18:05:07Z",
+      "importance": 60,
+      "impact": "negative",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "c03f80fe493323c4",
@@ -1014,41 +1087,6 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "40aa44bac7e2e5ac",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "HBM記憶體",
-      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-      "summary": "SEOUL, Dec 27 : South Korea's SK Hynix said on Sunday it had started mass production of its next-generation 8-layer HBM4E chips, as the Nvidia supplier seeks to fend off growing competition from rival Samsung Electronics in supplying critical components for A…",
-      "original_title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-      "url": "https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946",
-      "source": "CNA",
-      "domain": "channelnewsasia.com",
-      "published_at": "2026-12-27T00:12:14Z",
-      "importance": 60,
-      "impact": "positive",
-      "timeframe": "short_term",
-      "tags": [
-        "HBM",
-        "記憶體"
-      ],
-      "related_stocks": [
-        "南亞科",
-        "華邦電",
-        "群聯",
-        "創見"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "690541bf831f8ea9",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1123,6 +1161,44 @@
         "010"
       ],
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "c09b5490df607335",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "Oil rises and stocks fall on final trading day of 2026 over fears of renewed Iran hostilities",
+      "summary": "US stocks fell Thursday in 2026's final trading day as oil prices rose amid concerns about renewed US hostilities with Iran. The Dow Jones Industrial Average (^DJI) and S&P 500 (^GSPC) each fell by about 1%, while the tech-heavy Nasdaq Composite (^IXIC) tumbl…",
+      "original_title": "Oil rises and stocks fall on final trading day of 2026 over fears of renewed Iran hostilities",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+      "source": "Yahoo Entertainment",
+      "domain": "finance.yahoo.com",
+      "published_at": "2026-12-31T20:04:27Z",
+      "importance": 55,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "623b558f943959fb",
@@ -1689,44 +1765,6 @@
       "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "78f24ce839093853",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Building a Private AI Homelab",
-      "summary": "In August 2026 I built a private AI server around a 32 GB graphics card for about $2,590 before tax. It runs a 35-billion-parameter chat model, and my prompts and documents stay on my own hardware. This is for anyone building their first one.",
-      "original_title": "Building a Private AI Homelab",
-      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
-      "source": "Warman.life",
-      "domain": "warman.life",
-      "published_at": "2026-12-25T19:46:29Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "f587188f496c5a58",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1811,44 +1849,6 @@
       "summary": "Wall Street and Main Street are looking at the same economy and seeing two very different 2027s. Consumers expect prices to keep rising and jobs to get harder to find. The bond market expects inflation to cool off quickly.The New York Fed's latest consumer su…",
       "original_title": "Will inflation come down in 2027? Americans and Wall Street don't agree.",
       "url": "https://finance.yahoo.com/economy/article/will-inflation-come-down-in-2027-why-americans-and-wall-street-dont-agree-chart-of-the-day-110000428.html",
-      "source": "Yahoo Entertainment",
-      "domain": "finance.yahoo.com",
-      "published_at": "2026-12-29T11:00:00Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "caaea61a039a8de2",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Social Security, Medicare and taxes: What changes for retirees in 2027",
-      "summary": "The new year will ring in a host of changes to retirees' finances, including a healthy increase in monthly Social Security benefits. But other costs are going up, especially in healthcare, where retirees spend so much of their money.Here's a roundup of what t…",
-      "original_title": "Social Security, Medicare and taxes: What changes for retirees in 2027",
-      "url": "https://finance.yahoo.com/economy/article/whats-changing-for-retirees-in-medicare-social-security-and-more-in-2027-110000546.html",
       "source": "Yahoo Entertainment",
       "domain": "finance.yahoo.com",
       "published_at": "2026-12-29T11:00:00Z",
@@ -2177,44 +2177,6 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "0a54faa6224ea032",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-      "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
-      "original_title": "Wartime budget leaves Iranian workers facing runaway inflation",
-      "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation",
-      "source": "Al Jazeera English",
-      "domain": "aljazeera.com",
-      "published_at": "2026-12-27T17:54:48Z",
-      "importance": 50,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "73eb58af15c289e3",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -2400,6 +2362,44 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "78f24ce839093853",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "Building a Private AI Homelab",
+      "summary": "In August 2026 I built a private AI server around a 32 GB graphics card for about $2,590 before tax. It runs a 35-billion-parameter chat model, and my prompts and documents stay on my own hardware. This is for anyone building their first one.",
+      "original_title": "Building a Private AI Homelab",
+      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+      "source": "Warman.life",
+      "domain": "warman.life",
+      "published_at": "2026-12-25T19:46:29Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "534face562b64a10",

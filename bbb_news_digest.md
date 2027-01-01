@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2027-01-01T17:07:47.447946+00:00
+> 更新時間：2027-01-01T20:35:32.781383+00:00
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
 - **題材**: `半導體先進製程` | **重要性**: `83`
@@ -7,15 +7,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: TSMC is ending 2026 with a record share of contract chipmaking and more demand than it can meet. Samsung Electronics has turned a landmark Tesla order into a broader 2nm pipeline, while Intel has found its clearest foundry opening in advanced packaging.
 - [原文連結](https://www.digitimes.com/news/a20261223VL223/tsmc-2026-packaging-2nm-ai-chip.html)
-
----
-
-### ⚠️ DIGITIMES Insight: Optical shortages to center on high-power lasers and 3nm DSPs from 2H27 as low-power laser prices face pressure
-- **題材**: `光通訊與矽光子` | **重要性**: `78`
-- **來源**: Digitimes (2026-12-30T03:14:00Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之偏空消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: Shortages in the optical communications supply chain will start to diverge in the second half of 2027, easing first for 800G modules and standard continuous-wave (CW) lasers, according to DIGITIMES. Only a few vendors will still supply 400mW high-power lasers…
-- [原文連結](https://www.digitimes.com/news/a20261229PD228/high-power-laser-3nm-supply-chain-2027.html?chid=12)
 
 ---
 
@@ -79,6 +70,15 @@
 - **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: The capital city of Guadalajara in western Mexico is becoming a hot bed of foreign investment to build design and validation plants for companies like Intel, Micron, and more.
 - [原文連結](https://www.tomshardware.com/tech-industry/manufacturing/mexicos-ai-server-exports-surpass-vehicles-for-the-first-time-as-us-shipments-surge-over-30-percent-exports-to-us-hit-record-highs-as-mexico-doubles-down-on-server-assembly)
+
+---
+
+### ⚖️ SK Hynix looks beyond bandwidth to improve AI inference efficiency
+- **題材**: `HBM記憶體` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-31T17:21:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: As the artificial intelligence (AI) inference market expands, faster memory access does not necessarily translate into greater energy efficiency. Semiconductor development is moving beyond design-technology co-optimization (DTCO) toward system-technology co-o…
+- [原文連結](https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html)
 
 ---
 
@@ -163,21 +163,21 @@
 
 ---
 
-### ⚖️ Iran warns it is ready for return to war as Trump said to mull resuming strikes
-- **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Yahoo Entertainment (2026-12-31T15:00:25Z)
-- **AI 判讀**: 屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: DUBAI, Dec 31 (Reuters) - Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action. "Do …
-- [原文連結](https://www.yahoo.com/news/articles/iran-says-us-attack-threaten-085154309.html)
+### ⚖️ D-Link 800G Switch Packs 32 OSFP Ports Into 1RU on Broadcom Tomahawk 5 and Enterprise SONiC
+- **題材**: `光通訊與矽光子` | **重要性**: `60`
+- **來源**: Storagereview.com (2026-12-31T18:11:26Z)
+- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: D-Link has moved into 800G data center switching with the DTS-5800-32S, a 1RU switch with 32 OSFP ports built on Broadcom’s Tomahawk 5 silicon. It leads a four-model line that runs from 25G to 800G, alongside seven optical transceivers covering the same range…
+- [原文連結](https://www.storagereview.com/news/d-link-800g-switch-dts-5800-32s-tomahawk-5-enterprise-sonic)
 
 ---
 
-### ⚠️ Wars, Hacks and the AI Race Top 2027 Geopolitical Risk Watchlist
+### ⚠️ Trump hits copper with 15% tariff, potentially adding to inflationary pressure
 - **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Insurance Journal (2026-12-31T13:34:20Z)
+- **來源**: Abcnews.com (2026-12-31T18:05:07Z)
 - **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Investors are looking ahead to 2027 with a number of nagging fears: war, cyber hacks, an AI-related shock, or some other unexpected event that could upend markets. This past year’s shocks arrived in waves, the biggest of which was the …
-- [原文連結](https://www.insurancejournal.com/news/national/2026/12/31/897624.htm)
+- **摘要**: The Trump administration will impose a 15% tariff on refined copper imports starting Jan. 1, the White House said late Wednesday, a decision that sent copper prices soaring and could boost costs for U.S. consumers
+- [原文連結](https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211)
 
 ---
 
