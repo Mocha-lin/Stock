@@ -1,5 +1,14 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2027-01-01T20:35:32.781383+00:00
+> 更新時間：2027-01-02T03:05:52.629532+00:00
+
+### 🚀 Jochu bets on AI server racks to drive 2027 growth
+- **題材**: `AI伺服器` | **重要性**: `88`
+- **來源**: Digitimes (2026-12-30T07:33:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
+- **摘要**: Taiwanese component manufacturer Jochu Technology expects its server rack business to drive revenue and earnings growth in 2027 as it expands production capacity in Vietnam and converts a home furnishings production line in Taiwan to server rack manufacturing.
+- [原文連結](https://www.digitimes.com/news/a20261229PD231/2027-growth-component-revenue-production.html)
+
+---
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
 - **題材**: `半導體先進製程` | **重要性**: `83`
@@ -7,6 +16,15 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: TSMC is ending 2026 with a record share of contract chipmaking and more demand than it can meet. Samsung Electronics has turned a landmark Tesla order into a broader 2nm pipeline, while Intel has found its clearest foundry opening in advanced packaging.
 - [原文連結](https://www.digitimes.com/news/a20261223VL223/tsmc-2026-packaging-2nm-ai-chip.html)
+
+---
+
+### 🚀 America’s AI empire runs through Taiwan, and Trump’s China rhetoric is testing the partnership
+- **題材**: `半導體先進製程` | **重要性**: `75`
+- **來源**: Naturalnews.com (2026-12-30T06:00:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: The United States is racing to dominate artificial intelligence, pouring billions of dollars into advanced computing infrastructure, semiconductor development and next-generation data centers. Yet the technological foundation of that ambition rests heavily on…
+- [原文連結](https://www.naturalnews.com/2026-12-30-americas-ai-empire-runs-through-taiwan-and-trumps-china-rhetoric-is-testing-partnership.html)
 
 ---
 
@@ -127,6 +145,15 @@
 
 ---
 
+### ⚖️ SK Hynix set to spend over $10 billion on building out AI — Samsung's big rival set for major expansion, thanks to some deep pockets
+- **題材**: `HBM記憶體` | **重要性**: `65`
+- **來源**: TechRadar (2026-12-31T23:40:00Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: SK hynix plans a massive $10 billion investment as the global AI boom intensifies competition for advanced semiconductor technology
+- [原文連結](https://www.techradar.com/pro/sk-hynix-set-to-spend-over-usd10-billion-on-building-out-ai-samsungs-big-rival-set-for-major-expansion)
+
+---
+
 ### 🚀 Oil prices spike after reports Trump considering new strikes on Iran
 - **題材**: `總體風險` | **重要性**: `65`
 - **來源**: Al Jazeera English (2026-12-31T08:39:21Z)
@@ -151,33 +178,6 @@
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: The Department of Industrial Technology (DOIT) under Taiwan's Ministry of Economic Affairs (MOEA) held a press conference on December 28 to present the results of silicon photonics technology development and industry collaboration. Working with 20 Taiwan-base…
 - [原文連結](https://www.digitimes.com/news/a20261228PD228/taiwan-silicon-photonics-testing-development.html)
-
----
-
-### ⚖️ Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate
-- **題材**: `AI伺服器` | **重要性**: `62`
-- **來源**: Tom's Hardware UK (2026-12-28T13:50:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.
-- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell)
-
----
-
-### ⚖️ D-Link 800G Switch Packs 32 OSFP Ports Into 1RU on Broadcom Tomahawk 5 and Enterprise SONiC
-- **題材**: `光通訊與矽光子` | **重要性**: `60`
-- **來源**: Storagereview.com (2026-12-31T18:11:26Z)
-- **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: D-Link has moved into 800G data center switching with the DTS-5800-32S, a 1RU switch with 32 OSFP ports built on Broadcom’s Tomahawk 5 silicon. It leads a four-model line that runs from 25G to 800G, alongside seven optical transceivers covering the same range…
-- [原文連結](https://www.storagereview.com/news/d-link-800g-switch-dts-5800-32s-tomahawk-5-enterprise-sonic)
-
----
-
-### ⚠️ Trump hits copper with 15% tariff, potentially adding to inflationary pressure
-- **題材**: `總體風險` | **重要性**: `60`
-- **來源**: Abcnews.com (2026-12-31T18:05:07Z)
-- **AI 判讀**: 屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: The Trump administration will impose a 15% tariff on refined copper imports starting Jan. 1, the White House said late Wednesday, a decision that sent copper prices soaring and could boost costs for U.S. consumers
-- [原文連結](https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211)
 
 ---
 
