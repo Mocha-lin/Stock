@@ -1,5 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2027-01-02T03:05:52.629532+00:00
+> 更新時間：2027-01-02T07:22:45.751845+00:00
 
 ### 🚀 Jochu bets on AI server racks to drive 2027 growth
 - **題材**: `AI伺服器` | **重要性**: `88`
@@ -19,15 +19,6 @@
 
 ---
 
-### 🚀 America’s AI empire runs through Taiwan, and Trump’s China rhetoric is testing the partnership
-- **題材**: `半導體先進製程` | **重要性**: `75`
-- **來源**: Naturalnews.com (2026-12-30T06:00:00Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: The United States is racing to dominate artificial intelligence, pouring billions of dollars into advanced computing infrastructure, semiconductor development and next-generation data centers. Yet the technological foundation of that ambition rests heavily on…
-- [原文連結](https://www.naturalnews.com/2026-12-30-americas-ai-empire-runs-through-taiwan-and-trumps-china-rhetoric-is-testing-partnership.html)
-
----
-
 ### ⚖️ US curbs on China's advanced packaging hinge on foreign suppliers
 - **題材**: `半導體先進製程` | **重要性**: `73`
 - **來源**: Digitimes (2026-12-30T23:49:17Z)
@@ -43,15 +34,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: This report examines supply and demand factors for the CoWoS/CoWoS-like packaging market in 2027, covering packaging for high-end cloud AI accelerators and server CPUs. It analyzes TSMC's CoWoS customer demand and capacity, CoWoS-like packaging demand and
 - [原文連結](https://www.digitimes.com/reports/item.php?id=20261230RS400)
-
----
-
-### ⚖️ IDMs move to fill InP gap ahead of silicon photonics showdown; Taiwanese companies race to stake their claims
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-30T04:05:25Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: TSMC's Compact Universal Photonic Engine (COUPE) and CoWoS have become the leading high-end advanced packaging technologies. Traditional European and US integrated device manufacturers (IDMs), however, have been quietly preparing for the "silicon photonics sh…
-- [原文連結](https://www.digitimes.com/news/a20261230PD227/tsmc-inp-photonics-silicon-vpec.html)
 
 ---
 
@@ -91,12 +73,30 @@
 
 ---
 
+### 🚀 America’s AI empire runs through Taiwan, and Trump’s China rhetoric is testing the partnership
+- **題材**: `半導體先進製程` | **重要性**: `70`
+- **來源**: Naturalnews.com (2026-12-30T06:00:00Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之偏多消息。【重要動態】具備參考價值，建議列入觀測清單。
+- **摘要**: The United States is racing to dominate artificial intelligence, pouring billions of dollars into advanced computing infrastructure, semiconductor development and next-generation data centers. Yet the technological foundation of that ambition rests heavily on…
+- [原文連結](https://www.naturalnews.com/2026-12-30-americas-ai-empire-runs-through-taiwan-and-trumps-china-rhetoric-is-testing-partnership.html)
+
+---
+
 ### ⚖️ SK Hynix looks beyond bandwidth to improve AI inference efficiency
 - **題材**: `HBM記憶體` | **重要性**: `68`
 - **來源**: Digitimes (2026-12-31T17:21:00Z)
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: As the artificial intelligence (AI) inference market expands, faster memory access does not necessarily translate into greater energy efficiency. Semiconductor development is moving beyond design-technology co-optimization (DTCO) toward system-technology co-o…
 - [原文連結](https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html)
+
+---
+
+### ⚖️ IDMs move to fill InP gap ahead of silicon photonics showdown; Taiwanese companies race to stake their claims
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-30T04:05:25Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: TSMC's Compact Universal Photonic Engine (COUPE) and CoWoS have become the leading high-end advanced packaging technologies. Traditional European and US integrated device manufacturers (IDMs), however, have been quietly preparing for the "silicon photonics sh…
+- [原文連結](https://www.digitimes.com/news/a20261230PD227/tsmc-inp-photonics-silicon-vpec.html)
 
 ---
 
@@ -136,15 +136,6 @@
 
 ---
 
-### ⚖️ 2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up
-- **題材**: `HBM記憶體` | **重要性**: `68`
-- **來源**: Digitimes (2026-12-26T05:15:26Z)
-- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as HBM4 shipments accelerated, with all three major memory manufacturers, including US rival Micron Technology, sampling next-generation HBM4E by December.
-- [原文連結](https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html)
-
----
-
 ### ⚖️ SK Hynix set to spend over $10 billion on building out AI — Samsung's big rival set for major expansion, thanks to some deep pockets
 - **題材**: `HBM記憶體` | **重要性**: `65`
 - **來源**: TechRadar (2026-12-31T23:40:00Z)
@@ -163,21 +154,30 @@
 
 ---
 
-### ⚖️ Samsung is cashing in on the AI data center boom in more ways than you think
-- **題材**: `AI伺服器` | **重要性**: `65`
-- **來源**: SamMobile (2026-12-30T05:11:41Z)
-- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
-- **摘要**: The first things that come to mind when you think about Samsung are home appliances, smartphones, smartwatches, and TVs. In reality, the company earns most of its profit from semiconductor chips. This year alone, it is expected to post an operating profit of …
-- [原文連結](https://www.sammobile.com/news/samsung-cashing-ai-data-center-boom-more-ways-than-you-think/)
-
----
-
 ### ⚖️ MOEA targets 12.8Tbps SiPh module by 2029, 50% share by 2031
 - **題材**: `光通訊與矽光子` | **重要性**: `63`
 - **來源**: Digitimes (2026-12-29T03:16:53Z)
 - **AI 判讀**: 屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: The Department of Industrial Technology (DOIT) under Taiwan's Ministry of Economic Affairs (MOEA) held a press conference on December 28 to present the results of silicon photonics technology development and industry collaboration. Working with 20 Taiwan-base…
 - [原文連結](https://www.digitimes.com/news/a20261228PD228/taiwan-silicon-photonics-testing-development.html)
+
+---
+
+### ⚖️ 2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up
+- **題材**: `HBM記憶體` | **重要性**: `63`
+- **來源**: Digitimes (2026-12-26T05:15:26Z)
+- **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as HBM4 shipments accelerated, with all three major memory manufacturers, including US rival Micron Technology, sampling next-generation HBM4E by December.
+- [原文連結](https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html)
+
+---
+
+### ⚖️ Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate
+- **題材**: `AI伺服器` | **重要性**: `62`
+- **來源**: Tom's Hardware UK (2026-12-28T13:50:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.
+- [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell)
 
 ---
 
