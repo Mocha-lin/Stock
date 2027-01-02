@@ -1,14 +1,5 @@
 # 📊 bbb 投資戰情室 - 消息面摘要
-> 更新時間：2027-01-02T07:22:45.751845+00:00
-
-### 🚀 Jochu bets on AI server racks to drive 2027 growth
-- **題材**: `AI伺服器` | **重要性**: `88`
-- **來源**: Digitimes (2026-12-30T07:33:00Z)
-- **AI 判讀**: 屬「AI伺服器」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。
-- **摘要**: Taiwanese component manufacturer Jochu Technology expects its server rack business to drive revenue and earnings growth in 2027 as it expands production capacity in Vietnam and converts a home furnishings production line in Taiwan to server rack manufacturing.
-- [原文連結](https://www.digitimes.com/news/a20261229PD231/2027-growth-component-revenue-production.html)
-
----
+> 更新時間：2027-01-02T15:59:12.738055+00:00
 
 ### 🚀 2026 review: TSMC widens foundry lead as 2nm and packaging pace AI chip supply
 - **題材**: `半導體先進製程` | **重要性**: `83`
@@ -25,15 +16,6 @@
 - **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
 - **摘要**: The US Congress passed the Export Controls Modernization Act of 2026 on December 21, incorporating provisions of the Multilateral Alignment of Technology Controls on Hardware (MATCH) Act. The legislation explicitly includes advanced packaging equipment such a…
 - [原文連結](https://www.digitimes.com/news/a20261230PD241/packaging-equipment-2026.html)
-
----
-
-### ⚖️ TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity
-- **題材**: `半導體先進製程` | **重要性**: `73`
-- **來源**: Digitimes (2026-12-30T09:10:53Z)
-- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。
-- **摘要**: This report examines supply and demand factors for the CoWoS/CoWoS-like packaging market in 2027, covering packaging for high-end cloud AI accelerators and server CPUs. It analyzes TSMC's CoWoS customer demand and capacity, CoWoS-like packaging demand and
-- [原文連結](https://www.digitimes.com/reports/item.php?id=20261230RS400)
 
 ---
 
@@ -88,6 +70,15 @@
 - **AI 判讀**: 屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: As the artificial intelligence (AI) inference market expands, faster memory access does not necessarily translate into greater energy efficiency. Semiconductor development is moving beyond design-technology co-optimization (DTCO) toward system-technology co-o…
 - [原文連結](https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html)
+
+---
+
+### ⚖️ TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity
+- **題材**: `半導體先進製程` | **重要性**: `68`
+- **來源**: Digitimes (2026-12-30T09:10:53Z)
+- **AI 判讀**: 屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: This report examines supply and demand factors for the CoWoS/CoWoS-like packaging market in 2027, covering packaging for high-end cloud AI accelerators and server CPUs. It analyzes TSMC's CoWoS customer demand and capacity, CoWoS-like packaging demand and
+- [原文連結](https://www.digitimes.com/reports/item.php?id=20261230RS400)
 
 ---
 
@@ -178,6 +169,15 @@
 - **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
 - **摘要**: Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.
 - [原文連結](https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell)
+
+---
+
+### ⚖️ If Nvidia wants to course-correct its PR disaster, it needs to get the RTX 60 series right
+- **題材**: `AI伺服器` | **重要性**: `60`
+- **來源**: TechRadar (2027-01-01T12:30:00Z)
+- **AI 判讀**: 屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。
+- **摘要**: The rumored RTX 60 series is Nvidia's last shot at redeeming consumer faith and its standing in the eyes of the public. Never mind the data centers — a big-swing pro-consumer move needs to happen now.
+- [原文連結](https://www.techradar.com/computing/gpu/nvidias-woes-could-be-forgotten-in-2027-all-it-needs-to-do-is-release-new-gpus)
 
 ---
 

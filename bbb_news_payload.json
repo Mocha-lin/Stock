@@ -1,48 +1,10 @@
 {
   "schema_version": "bbb_news_payload/v1",
-  "generated_at": "2027-01-02T07:22:45.751845+00:00",
+  "generated_at": "2027-01-02T15:59:12.738055+00:00",
   "source": "NewsAPI Optimized Radar",
   "note": "AI伺服器/半導體/CPO/HBM/總體風險 國際題材掃描完成。",
   "total_count": 67,
   "items": [
-    {
-      "id": "8b1e409a4957f901",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "AI伺服器",
-      "title": "Jochu bets on AI server racks to drive 2027 growth",
-      "summary": "Taiwanese component manufacturer Jochu Technology expects its server rack business to drive revenue and earnings growth in 2027 as it expands production capacity in Vietnam and converts a home furnishings production line in Taiwan to server rack manufacturing.",
-      "original_title": "Jochu bets on AI server racks to drive 2027 growth",
-      "url": "https://www.digitimes.com/news/a20261229PD231/2027-growth-component-revenue-production.html",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-30T07:33:00Z",
-      "importance": 88,
-      "impact": "positive",
-      "timeframe": "short_to_mid_term",
-      "tags": [
-        "AI",
-        "伺服器",
-        "資料中心"
-      ],
-      "related_stocks": [
-        "台達電",
-        "廣達",
-        "緯創",
-        "緯穎",
-        "英業達",
-        "AES-KY"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「AI伺服器」題材之偏多消息。【重大事件】可能顯著影響產業評價、EPS預期或資金流向。"
-    },
     {
       "id": "0ec71746625afa42",
       "dataset": "market_news",
@@ -93,44 +55,6 @@
       "source": "Digitimes",
       "domain": "digitimes.com",
       "published_at": "2026-12-30T23:49:17Z",
-      "importance": 73,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【重要動態】具備參考價值，建議列入觀測清單。"
-    },
-    {
-      "id": "6b44c7d572165941",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity",
-      "summary": "This report examines supply and demand factors for the CoWoS/CoWoS-like packaging market in 2027, covering packaging for high-end cloud AI accelerators and server CPUs. It analyzes TSMC's CoWoS customer demand and capacity, CoWoS-like packaging demand and",
-      "original_title": "TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity",
-      "url": "https://www.digitimes.com/reports/item.php?id=20261230RS400",
-      "source": "Digitimes",
-      "domain": "digitimes.com",
-      "published_at": "2026-12-30T09:10:53Z",
       "importance": 73,
       "impact": "neutral",
       "timeframe": "short_term",
@@ -381,6 +305,44 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "6b44c7d572165941",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity",
+      "summary": "This report examines supply and demand factors for the CoWoS/CoWoS-like packaging market in 2027, covering packaging for high-end cloud AI accelerators and server CPUs. It analyzes TSMC's CoWoS customer demand and capacity, CoWoS-like packaging demand and",
+      "original_title": "TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity",
+      "url": "https://www.digitimes.com/reports/item.php?id=20261230RS400",
+      "source": "Digitimes",
+      "domain": "digitimes.com",
+      "published_at": "2026-12-30T09:10:53Z",
+      "importance": 68,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "c501e19e1a55ef57",
@@ -748,6 +710,82 @@
       "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
+      "id": "7241aafb01dd5eaa",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "AI伺服器",
+      "title": "If Nvidia wants to course-correct its PR disaster, it needs to get the RTX 60 series right",
+      "summary": "The rumored RTX 60 series is Nvidia's last shot at redeeming consumer faith and its standing in the eyes of the public. Never mind the data centers — a big-swing pro-consumer move needs to happen now.",
+      "original_title": "If Nvidia wants to course-correct its PR disaster, it needs to get the RTX 60 series right",
+      "url": "https://www.techradar.com/computing/gpu/nvidias-woes-could-be-forgotten-in-2027-all-it-needs-to-do-is-release-new-gpus",
+      "source": "TechRadar",
+      "domain": "techradar.com",
+      "published_at": "2027-01-01T12:30:00Z",
+      "importance": 60,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "AI",
+        "伺服器",
+        "資料中心"
+      ],
+      "related_stocks": [
+        "台達電",
+        "廣達",
+        "緯創",
+        "緯穎",
+        "英業達",
+        "AES-KY"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「AI伺服器」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "66f51987540899fb",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Philips 2000 Series 6.2 Litre XL Airfryer $69 with Price Check ($64 with Pay Less) + Delivery ($0 C&C) @ The Good Guys",
+      "summary": "Further price-drop from the previous deal, most likely to compete with the MYER Deal Key Features Air fryer with 6.2 Litre capacity, 800g Fries capacity Variable temperature ranges up …",
+      "original_title": "Philips 2000 Series 6.2 Litre XL Airfryer $69 with Price Check ($64 with Pay Less) + Delivery ($0 C&C) @ The Good Guys",
+      "url": "https://www.ozbargain.com.au/node/991311",
+      "source": "Ozbargain.com.au",
+      "domain": "ozbargain.com.au",
+      "published_at": "2027-01-01T07:39:47Z",
+      "importance": 60,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
       "id": "2d117c2bef3154b8",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -860,44 +898,6 @@
         "010"
       ],
       "reason": "屬「總體風險」題材之偏空消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "99a4fd953c1d171c",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "D-Link 800G Switch Packs 32 OSFP Ports Into 1RU on Broadcom Tomahawk 5 and Enterprise SONiC",
-      "summary": "D-Link has moved into 800G data center switching with the DTS-5800-32S, a 1RU switch with 32 OSFP ports built on Broadcom’s Tomahawk 5 silicon. It leads a four-model line that runs from 25G to 800G, alongside seven optical transceivers covering the same range…",
-      "original_title": "D-Link 800G Switch Packs 32 OSFP Ports Into 1RU on Broadcom Tomahawk 5 and Enterprise SONiC",
-      "url": "https://www.storagereview.com/news/d-link-800g-switch-dts-5800-32s-tomahawk-5-enterprise-sonic",
-      "source": "Storagereview.com",
-      "domain": "storagereview.com",
-      "published_at": "2026-12-31T18:11:26Z",
-      "importance": 60,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "588bd54261a7a30a",
@@ -1578,120 +1578,6 @@
       "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
-      "id": "ecbaf8a689743b44",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "光通訊與矽光子",
-      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
-      "summary": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech",
-      "original_title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
-      "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
-      "source": "Theregister.com",
-      "domain": "theregister.com",
-      "published_at": "2026-12-30T13:11:00Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "光通訊",
-        "CPO",
-        "矽光子"
-      ],
-      "related_stocks": [
-        "光聖",
-        "聯亞",
-        "IET-KY",
-        "上詮",
-        "華星光",
-        "智邦"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "536537ce30e27311",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "總體風險",
-      "title": "16 states are about to raise their minimum wages at the start of January",
-      "summary": "Over 6 million workers in the US will get a raise on January 1. Michigan's minimum wage will hit $15 an hour.",
-      "original_title": "16 states are about to raise their minimum wages at the start of January",
-      "url": "https://www.businessinsider.com/where-state-minimum-wages-are-increasing-in-2027-2026-12",
-      "source": "Business Insider",
-      "domain": "businessinsider.com",
-      "published_at": "2026-12-30T10:00:01Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "總體",
-        "利率",
-        "油價",
-        "地緣政治"
-      ],
-      "related_stocks": [
-        "大盤",
-        "0050",
-        "006208",
-        "00878",
-        "00981A"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
-      "id": "1c05f96f5be8a8ab",
-      "dataset": "market_news",
-      "schema_version": "bbb_news/v1",
-      "theme": "半導體先進製程",
-      "title": "iPhone yêu thích: iPhone 18 Pro Max",
-      "summary": "iPhone 18 Pro Max là món quà cho những ai luôn muốn thứ tốt nhất. Chip A20 Pro là chip 2nm đầu tiên trên iPhone, điểm Geekbench 6 đơn nhân cao hơn khoảng 25% so với dòng iPhone 17 Pro. Camera chính 48MP có khẩu độ biến thiên 4 nấc từ f/1.",
-      "original_title": "iPhone yêu thích: iPhone 18 Pro Max",
-      "url": "https://tinhte.vn/thread/iphone-yeu-thich-iphone-18-pro-max.4192446/",
-      "source": "Tinhte.vn",
-      "domain": "tinhte.vn",
-      "published_at": "2026-12-30T08:20:56Z",
-      "importance": 55,
-      "impact": "neutral",
-      "timeframe": "short_term",
-      "tags": [
-        "半導體",
-        "CoWoS",
-        "先進製程"
-      ],
-      "related_stocks": [
-        "台積電",
-        "日月光",
-        "精測",
-        "萬潤",
-        "弘塑",
-        "汎銓"
-      ],
-      "related_models": [
-        "003",
-        "005",
-        "006",
-        "007",
-        "009",
-        "010"
-      ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
-    },
-    {
       "id": "e56cb36cfa63d78e",
       "dataset": "market_news",
       "schema_version": "bbb_news/v1",
@@ -1950,6 +1836,120 @@
         "010"
       ],
       "reason": "屬「HBM記憶體」題材之偏多消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "ecbaf8a689743b44",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "光通訊與矽光子",
+      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+      "summary": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech",
+      "original_title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+      "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+      "source": "Theregister.com",
+      "domain": "theregister.com",
+      "published_at": "2026-12-30T13:11:00Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "光通訊",
+        "CPO",
+        "矽光子"
+      ],
+      "related_stocks": [
+        "光聖",
+        "聯亞",
+        "IET-KY",
+        "上詮",
+        "華星光",
+        "智邦"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「光通訊與矽光子」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "536537ce30e27311",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "總體風險",
+      "title": "16 states are about to raise their minimum wages at the start of January",
+      "summary": "Over 6 million workers in the US will get a raise on January 1. Michigan's minimum wage will hit $15 an hour.",
+      "original_title": "16 states are about to raise their minimum wages at the start of January",
+      "url": "https://www.businessinsider.com/where-state-minimum-wages-are-increasing-in-2027-2026-12",
+      "source": "Business Insider",
+      "domain": "businessinsider.com",
+      "published_at": "2026-12-30T10:00:01Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "總體",
+        "利率",
+        "油價",
+        "地緣政治"
+      ],
+      "related_stocks": [
+        "大盤",
+        "0050",
+        "006208",
+        "00878",
+        "00981A"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「總體風險」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+    },
+    {
+      "id": "1c05f96f5be8a8ab",
+      "dataset": "market_news",
+      "schema_version": "bbb_news/v1",
+      "theme": "半導體先進製程",
+      "title": "iPhone yêu thích: iPhone 18 Pro Max",
+      "summary": "iPhone 18 Pro Max là món quà cho những ai luôn muốn thứ tốt nhất. Chip A20 Pro là chip 2nm đầu tiên trên iPhone, điểm Geekbench 6 đơn nhân cao hơn khoảng 25% so với dòng iPhone 17 Pro. Camera chính 48MP có khẩu độ biến thiên 4 nấc từ f/1.",
+      "original_title": "iPhone yêu thích: iPhone 18 Pro Max",
+      "url": "https://tinhte.vn/thread/iphone-yeu-thich-iphone-18-pro-max.4192446/",
+      "source": "Tinhte.vn",
+      "domain": "tinhte.vn",
+      "published_at": "2026-12-30T08:20:56Z",
+      "importance": 50,
+      "impact": "neutral",
+      "timeframe": "short_term",
+      "tags": [
+        "半導體",
+        "CoWoS",
+        "先進製程"
+      ],
+      "related_stocks": [
+        "台積電",
+        "日月光",
+        "精測",
+        "萬潤",
+        "弘塑",
+        "汎銓"
+      ],
+      "related_models": [
+        "003",
+        "005",
+        "006",
+        "007",
+        "009",
+        "010"
+      ],
+      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
     },
     {
       "id": "f587188f496c5a58",
@@ -2454,7 +2454,7 @@
       "source": "Tinhte.vn",
       "domain": "tinhte.vn",
       "published_at": "2026-12-26T10:05:06Z",
-      "importance": 50,
+      "importance": 45,
       "impact": "neutral",
       "timeframe": "short_term",
       "tags": [
@@ -2478,7 +2478,7 @@
         "009",
         "010"
       ],
-      "reason": "屬「半導體先進製程」題材之中性消息。【一般資訊】可作為題材背景知識的補充。"
+      "reason": "屬「半導體先進製程」題材之中性消息。【雜訊】權重過低，暫不作為交易決策依據。"
     },
     {
       "id": "9a64be76fd7673fe",
